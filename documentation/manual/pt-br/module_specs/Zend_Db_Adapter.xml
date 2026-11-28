@@ -2185,6 +2185,12 @@ if (!is_null($version)) {
                         Client versão 9.00.3042.00.
                     </para>
                 </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> com um deslocamento usa a cláusula <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code>, que requer o <acronym>SQL</acronym> Server 2012 ou posterior. Uma consulta sem <code>ORDER BY</code> é, para isso, envolvida em uma subconsulta, portanto suas colunas precisam de nomes únicos. Um limite sem deslocamento usa <code>TOP</code>.
+                    </para>
+                </listitem>
             </itemizedlist>
         </sect3>
 
@@ -2279,6 +2285,12 @@ if (!is_null($version)) {
                         http://www.php.net/manual/en/ref.pdo-dblib.connection.php </ulink>
                         Para obter mais informações sobre os prefixos <acronym>DSN</acronym>
                         utilizados neste driver.
+                    </para>
+                </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> com um deslocamento usa a cláusula <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code>, que requer o <acronym>SQL</acronym> Server 2012 ou posterior. Uma consulta sem <code>ORDER BY</code> é, para isso, envolvida em uma subconsulta, portanto suas colunas precisam de nomes únicos. Um limite sem deslocamento usa <code>TOP</code>.
                     </para>
                 </listitem>
             </itemizedlist>

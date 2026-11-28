@@ -2063,6 +2063,12 @@ if (!is_null($version)) {
                         Client バージョン 9.00.3042.00 以降をサポートします。
                     </para>
                 </listitem>
+
+                <listitem>
+                    <para>
+                        オフセットを指定した <methodname>limit()</methodname> は <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code> 句を使用します。これには <acronym>SQL</acronym> Server 2012 以降が必要です。<code>ORDER BY</code> 句のないクエリはそのためにサブクエリで包まれるので、カラム名は一意でなければなりません。オフセットのない limit は <code>TOP</code> を使用します。
+                    </para>
+                </listitem>
             </itemizedlist>
         </sect3>
 
@@ -2157,6 +2163,12 @@ if (!is_null($version)) {
                         <ulink url="http://jp.php.net/manual/ja/ref.pdo-dblib.connection.php">
                         http://jp.php.net/manual/ja/ref.pdo-dblib.connection.php</ulink>
                         を参照ください。
+                    </para>
+                </listitem>
+
+                <listitem>
+                    <para>
+                        オフセットを指定した <methodname>limit()</methodname> は <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code> 句を使用します。これには <acronym>SQL</acronym> Server 2012 以降が必要です。<code>ORDER BY</code> 句のないクエリはそのためにサブクエリで包まれるので、カラム名は一意でなければなりません。オフセットのない limit は <code>TOP</code> を使用します。
                     </para>
                 </listitem>
             </itemizedlist>

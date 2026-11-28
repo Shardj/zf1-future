@@ -12,7 +12,7 @@
             <code>Zend_Session</code> alebo <code>Zend_Session_Namespace</code>,
             ktoré sa inicializuje pomocou <code>Zend_Session::start()</code>
             (pre viac detailov o používaní pozri
-            <link linkend="zend.session.startingasession">Zend Session</link>)
+            <link linkend="zend.session.advanced_usage.starting_a_session">Zend Session</link>)
         </para>
 
     </sect4>

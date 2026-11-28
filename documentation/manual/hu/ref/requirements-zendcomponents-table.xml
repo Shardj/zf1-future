@@ -41,34 +41,6 @@
                 <entry>–</entry>
             </row>
             <row>
-                <entry morerows="2" valign="middle">
-                    <emphasis>
-                        <ulink
-                            url="http://framework.zend.com/manual/en/zend.amf.html">
-                            <classname>Zend_Amf</classname>
-                        </ulink>
-                    </emphasis>
-                </entry>
-                <entry>Erős</entry>
-                <entry>
-                    <ulink
-                        url="http://www.php.net/manual/en/ref.datetime.php">date</ulink>
-                </entry>
-            </row>
-            <row>
-                <entry morerows="1" valign="middle">Gyenge</entry>
-                <entry>
-                    <ulink
-                        url="http://www.php.net/manual/en/ref.dom.php">dom</ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink
-                        url="http://www.php.net/manual/en/ref.simplexml.php">SimpleXML</ulink>
-                </entry>
-            </row>
-            <row>
                 <entry morerows="1" valign="middle">
                     <emphasis>
                         <ulink
@@ -844,33 +816,6 @@
                 </entry>
             </row>
             <row>
-                <entry morerows="2" valign="middle">
-                    <emphasis>
-                        <ulink
-                            url="http://framework.zend.com/manual/en/zend.service.audioscrobbler.html">
-                            <classname>Zend_Service_Audioscrobbler</classname>
-                        </ulink>
-                    </emphasis>
-                </entry>
-                <entry morerows="2" valign="middle">Erős</entry>
-                <entry>
-                    <ulink
-                        url="http://www.php.net/manual/en/ref.iconv.php">iconv</ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink
-                        url="http://www.php.net/manual/en/ref.libxml.php">libxml</ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink
-                        url="http://www.php.net/manual/en/ref.simplexml.php">SimpleXML</ulink>
-                </entry>
-            </row>
-            <row>
                 <entry morerows="1" valign="middle">
                     <emphasis>
                         <ulink
@@ -922,23 +867,6 @@
                 <entry>
                     <emphasis>
                         <ulink
-                            url="http://framework.zend.com/manual/en/zend.service.recaptcha.html">
-                            <classname>Zend_Service_ReCaptcha</classname>
-                        </ulink>
-                    </emphasis>
-                </entry>
-                <entry>Erős</entry>
-                <entry>
-                    <emphasis>
-                        <ulink
-                            url="http://www.php.net/manual/en/ref.mcrypt.php">mcrypt</ulink>
-                    </emphasis>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <emphasis>
-                        <ulink
                             url="http://framework.zend.com/manual/en/zend.service.slideshare.html">
                             <classname>Zend_Service_SlideShare</classname>
                         </ulink>
@@ -973,27 +901,6 @@
                 </entry>
                 <entry>–</entry>
                 <entry>–</entry>
-            </row>
-            <row>
-                <entry morerows="1" valign="middle">
-                    <emphasis>
-                        <ulink
-                            url="http://framework.zend.com/manual/en/zend.service.yahoo.html">
-                            <classname>Zend_Service_Yahoo</classname>
-                        </ulink>
-                    </emphasis>
-                </entry>
-                <entry morerows="1" valign="middle">Erős</entry>
-                <entry>
-                    <ulink
-                        url="http://www.php.net/manual/en/ref.dom.php">dom</ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink
-                        url="http://www.php.net/manual/en/ref.libxml.php">libxml</ulink>
-                </entry>
             </row>
             <row>
                 <entry>

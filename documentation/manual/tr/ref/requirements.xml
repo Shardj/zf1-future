@@ -122,7 +122,6 @@
                 <ulink url="http://framework.zend.com/manual/tr/zend.service.amazon.html"><code>Zend_Service_Amazon</code></ulink>,
                 <ulink url="http://framework.zend.com/manual/tr/zend.service.delicious.html"><code>Zend_Service_Delicious</code></ulink>,
                 <ulink url="http://framework.zend.com/manual/tr/zend.service.flickr.html"><code>Zend_Service_Flickr</code></ulink>,
-                <ulink url="http://framework.zend.com/manual/tr/zend.service.yahoo.html"><code>Zend_Service_Yahoo</code></ulink>,
                 <ulink url="http://framework.zend.com/manual/tr/zend.xmlrpc.html"><code>Zend_XmlRpc</code></ulink>
             </entry>
                     </row>
@@ -179,7 +178,7 @@
                     <row>
                         <entry>iconv</entry>
                         <entry>Bağımlı</entry>
-                        <entry>Zend_Locale_Format, Zend_Mime_Decode, Zend_Pdf, Zend_Search_Lucene, Zend_Service_Audioscrobbler, Zend_Service_Flickr, Zend_XmlRpc_Client</entry>
+                        <entry>Zend_Locale_Format, Zend_Mime_Decode, Zend_Pdf, Zend_Search_Lucene, Zend_Service_Flickr, Zend_XmlRpc_Client</entry>
                     </row>
                     <row>
                         <entry>imap</entry>
@@ -385,7 +384,7 @@
                     <row>
                         <entry>SimpleXML</entry>
                         <entry>Bağımlı</entry>
-                        <entry>Zend_Config_Xml, Zend_Feed, Zend_Rest_Client, Zend_Service_Audioscrobbler, Zend_XmlRpc</entry>
+                        <entry>Zend_Config_Xml, Zend_Feed, Zend_Rest_Client, Zend_XmlRpc</entry>
                     </row>
                     <row>
                         <entry>soap</entry>
@@ -434,11 +433,6 @@
                     </row>
                     <row>
                         <entry>tokenizer</entry>
-                        <entry>--</entry>
-                        <entry></entry>
-                    </row>
-                    <row>
-                        <entry>wddx</entry>
                         <entry>--</entry>
                         <entry></entry>
                     </row>

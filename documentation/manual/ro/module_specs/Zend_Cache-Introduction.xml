@@ -43,7 +43,7 @@ $cache = Zend_Cache::factory('Core', 'File', $frontendOptions, $backendOptions);
         <title>Frontend şi backend construit din mai multe cuvinte</title>
         <para>
             Numele unor interfeţe şi backend-uri este construit din mai multe
-            cuvinte, cum ar fi „ZendPlatform”. Când le specificaţi fabricii,
+            cuvinte, cum ar fi „TwoLevels”. Când le specificaţi fabricii,
             separaţi-le cu un separator cum ar fi spaţiu („ ”), liniuţă („-”)
             sau punct („.”).
         </para>

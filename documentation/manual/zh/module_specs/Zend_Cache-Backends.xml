@@ -109,6 +109,12 @@
         <para>
             此后端把缓存纪录存储到SQLite数据库中.
         </para>
+
+        <note>
+            <para>
+                此后端使用 SQLite 3 数据库，需要 <code>pdo_sqlite</code> 扩展。由 <acronym>PHP</acronym> 5 的 SQLite 2 扩展写入的缓存文件无法读取：请将其删除，后端会创建新的数据库文件。
+            </para>
+        </note>
         <para>
             可用的选项有:
         </para>
@@ -206,69 +212,6 @@
         <para>
             注意 : 使用此后端当设置"doNotTestCacheValidity=true"参数时,不支持"tags"
         </para>
-        <para>
-            此后端没有选项.
-        </para>
-    </sect2>
-        <sect2 id="zend.cache.backends.xcache">
-        <title>Zend_Cache_Backend_Xcache</title>
-        <para>
-            整个后端通过 <ulink url="http://xcache.lighttpd.net/">XCache</ulink> 扩展（它当然需要使用这个后端）
-            在共享内存里存储了缓存记录。
-        </para>
-        <para>
-            小心：用这个后端，目前不支持 ”tags“，因为 "doNotTestCacheValidity=true" 参数。
-        </para>
-        <para>
-            可用的选项如下：
-        </para>
-        <table id="zend.cache.backends.xcache.table">
-            <title>Xcache backend 选项</title>
-            <tgroup cols="4">
-                 <thead>
-                      <row>
-                        <entry>选项</entry>
-                        <entry>数据类型</entry>
-                        <entry>缺省值</entry>
-                        <entry>描述</entry>
-                    </row>
-                 </thead>
-                 <tbody>
-                      <row>
-                          <entry><code>user</code></entry>
-                          <entry><code>string</code></entry>
-                          <entry><code>null</code></entry>
-                          <entry>
-                              xcache.admin.user, necessary for the clean() method
-                          </entry>
-                      </row>
-                      <row>
-                          <entry><code>password</code></entry>
-                          <entry><code>string</code></entry>
-                          <entry><code>null</code></entry>
-                          <entry>
-                              xcache.admin.pass (in clear form, not MD5), necessary for the clean() method
-                          </entry>
-                      </row>
-                  </tbody>
-              </tgroup>
-          </table>
-    </sect2>
-    <sect2 id="zend.cache.backends.platform">
-        <title>Zend_Cache_Backend_ZendPlatform</title>
-        <para>
-            本后端使用 <ulink url="http://www.zend.com/products/platform">Zend Platform</ulink>产品的内容缓存API. 要使用此后端必须安装Zend Platform.
-        </para>
-        <para>
-    本后端支持标记(tags),但不支持 <code>CLEANING_MODE_NOT_MATCHING_TAG</code>清除模式.
-        </para>
-        <para>
-            当使用<code>Zend_Cache::factory()</code>方法时,在字 'Zend' 和 'Platform'之间使用字分隔符-- '-', '.', ' ', or '_'指定此后端:
-        </para>
-        <programlisting role="php"><![CDATA[
-$cache = Zend_Cache::factory('Core', 'Zend Platform');
-]]>
-        </programlisting>
         <para>
             此后端没有选项.
         </para>

@@ -50,7 +50,7 @@ $cache = Zend_Cache::factory('Core',
        <title>Frontendy i backendy składające się z wielu słów</title>
        <para>
             Niektóre frontendy i backendy są nazwane przy użyciu wielu słów, na
-            przykład 'ZendPlatform'. Gdy określamy ich nazwę w metodzie fabryki,
+            przykład 'TwoLevels'. Gdy określamy ich nazwę w metodzie fabryki,
             oddzielamy wyrazy używając separatora wyrazów takiego jak spacja
             (' '), myślnik ('-') lub kropka ('.').
         </para>

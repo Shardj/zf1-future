@@ -195,6 +195,10 @@ $this->headMeta()->setCharset('UTF-8'); // <meta charset="UTF-8"> のように�
 ]]></programlisting>
 
         <para>
+            <acronym>HTML</acronym>5 の doctype では、文字セット以外で content のない meta 要素は <constant>E_USER_NOTICE</constant> を発生させます。要素自体は出力されます。
+        </para>
+
+        <para>
             最後の例として、リダイレクトの前に見せるメッセージを
             "meta refresh" で指定するものを示します。
         </para>

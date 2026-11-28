@@ -101,6 +101,10 @@ $mail = new Zend_Mail_Storage_Mbox(array('filename' => '/home/test/mail/inbox'))
 $mail = new Zend_Mail_Storage_Maildir(array('dirname' => '/home/test/mail/'));]]>
         </programlisting>
 
+        <para>
+            I messaggi di una cartella Maildir sono numerati nell'ordine dei nomi dei file, che iniziano con l'ora di consegna.
+        </para>
+
         <para>Entrambi i costruttori generano un'eccezione <code>Zend_Mail_Exception</code> se l'archivio non può essere letto.</para>
 
     </sect2>

@@ -138,6 +138,12 @@
             この (拡張) バックエンドは、キャッシュレコードを
             SQLite データベースに保存します。
         </para>
+
+        <note>
+            <para>
+                このバックエンドは SQLite 3 データベースを使用し、<code>pdo_sqlite</code> 拡張モジュールが必要です。<acronym>PHP</acronym> 5 の SQLite 2 拡張モジュールで書き込まれたキャッシュファイルは読み込めません。そのファイルを削除してください。バックエンドが新しいデータベースファイルを作成します。
+            </para>
+        </note>
         <para>
             使用可能なオプションは次のとおりです。
         </para>
@@ -344,78 +350,6 @@
             注意: このバックエンドでは、今のところ "タグ" がサポートされていません。
             また、引数 "doNotTestCacheValidity=true" もサポートされていません。
         </para>
-        <para>
-            このバックエンドではオプションを使用しません。
-        </para>
-    </sect2>
-    <sect2 id="zend.cache.backends.xcache">
-        <title>Zend_Cache_Backend_Xcache</title>
-        <para>
-            このバックエンドは、キャッシュレコードを共有メモリに保存する際に
-            <ulink url="http://xcache.lighttpd.net/">XCache</ulink>
-            拡張モジュールを使用します
-            (当然、このバックエンドを使うにはこの拡張モジュールが必要となります)。
-        </para>
-        <para>
-            注意: このバックエンドでは、今のところ "タグ" がサポートされていません。
-            また、引数 "doNotTestCacheValidity=true" もサポートされていません。
-        </para>
-        <para>
-            使用可能なオプションは次のとおりです。
-        </para>
-        <table id="zend.cache.backends.xcache.table">
-            <title>Xcache バックエンドのオプション</title>
-            <tgroup cols="4">
-                 <thead>
-                      <row>
-                        <entry>オプション</entry>
-                        <entry>データ型</entry>
-                        <entry>デフォルト値</entry>
-                        <entry>説明</entry>
-                    </row>
-                 </thead>
-                 <tbody>
-                      <row>
-                          <entry><emphasis>user</emphasis></entry>
-                          <entry><type>String</type></entry>
-                          <entry><constant>NULL</constant></entry>
-                          <entry>
-                              <filename>xcache.admin.user</filename> です。
-                              <methodname>clean()</methodname> メソッドを使う際に必要です。
-                          </entry>
-                      </row>
-                      <row>
-                          <entry><emphasis>password</emphasis></entry>
-                          <entry><type>String</type></entry>
-                          <entry><constant>NULL</constant></entry>
-                          <entry>
-                              <filename>xcache.admin.pass</filename> (<acronym>MD5</acronym> ではない平文形式) です。
-                              <methodname>clean()</methodname> メソッドを使う際に必要です。
-                          </entry>
-                      </row>
-                  </tbody>
-              </tgroup>
-          </table>
-    </sect2>
-    <sect2 id="zend.cache.backends.platform">
-        <title>Zend_Cache_Backend_ZendPlatform</title>
-        <para>
-            このバックエンドは、<ulink url="http://www.zend.co.jp/product/zendplatform.html">Zend Platform</ulink>
-            製品のコンテンツキャッシング <acronym>API</acronym> を使用します。当然、このバックエンドを使用するには
-            Zend Platform をインストールする必要があります。
-        </para>
-        <para>
-            このバックエンドはタグをサポートしています。しかし、
-            クリーニングモード <constant>CLEANING_MODE_NOT_MATCHING_TAG</constant> はサポートしていません。
-        </para>
-        <para>
-            <methodname>Zend_Cache::factory()</methodname> メソッドでこのバックエンドを指定する場合は、
-            'Zend' と 'Platform' の間に区切り文字を入れます。区切り文字としては
-            '-'、'.'、' ' あるいは '_' が使用できます。
-        </para>
-        <programlisting language="php"><![CDATA[
-$cache = Zend_Cache::factory('Core', 'Zend Platform');
-]]></programlisting>
         <para>
             このバックエンドではオプションを使用しません。
         </para>

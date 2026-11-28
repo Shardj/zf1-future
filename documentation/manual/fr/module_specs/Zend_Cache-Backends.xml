@@ -138,6 +138,12 @@
             SQLite.
         </para>
 
+        <note>
+            <para>
+                Ce backend utilise une base de données SQLite 3 et nécessite l'extension <code>pdo_sqlite</code>. Un fichier de cache écrit avec l'extension SQLite 2 de <acronym>PHP</acronym> 5 ne peut pas être lu : supprimez-le, le backend crée un nouveau fichier de base de données.
+            </para>
+        </note>
+
         <para>Les options disponibles sont&#160;:</para>
 
         <table id="zend.cache.backends.sqlite.table">
@@ -347,86 +353,6 @@
             Attention: avec ce backend, les balises ("tags") ne sont pas supportées pour le
             moment comme l'argument "doNotTestCacheValidity=true".
         </para>
-
-        <para>Il n'y a pas d'options pour ce backend.</para>
-    </sect2>
-
-    <sect2 id="zend.cache.backends.xcache">
-        <title>Zend_Cache_Backend_Xcache</title>
-
-        <para>
-            Ce backend stocke ces enregistrements de cache dans la mémoire partagée à travers
-            l'extension <ulink url="http://xcache.lighttpd.net/">XCache</ulink>(qui est bien sûr
-            nécessaire pour utiliser ce backend).
-        </para>
-
-        <para>
-            Attention : avec ce backend, les balises ("tags") ne sont pas supportées pour le
-            moment comme l'argument "doNotTestCacheValidity=true".
-        </para>
-
-        <para>Les options disponibles sont&#160;:</para>
-
-        <table id="zend.cache.backends.xcache.table">
-            <title>Options du backend Xcache</title>
-
-            <tgroup cols="4">
-                <thead>
-                    <row>
-                        <entry>Option</entry>
-                        <entry>Type de données</entry>
-                        <entry>Valeur par défaut</entry>
-                        <entry>Description</entry>
-                    </row>
-                </thead>
-                <tbody>
-                    <row>
-                        <entry><emphasis>user</emphasis></entry>
-                        <entry><type>String</type></entry>
-                        <entry><constant>NULL</constant></entry>
-                        <entry>
-                            <filename>xcache.admin.user</filename>, nécessaire pour la
-                            méthode <methodname>clean()</methodname>.
-                        </entry>
-                    </row>
-                    <row>
-                        <entry><emphasis>password</emphasis></entry>
-                        <entry><type>String</type></entry>
-                        <entry><constant>NULL</constant></entry>
-                        <entry>
-                            <filename>xcache.admin.pass</filename> (en texte clair non
-                            <acronym>MD5</acronym>), nécessaire pour la méthode
-                            <methodname>clean()</methodname>.
-                        </entry>
-                    </row>
-                </tbody>
-            </tgroup>
-        </table>
-    </sect2>
-
-    <sect2 id="zend.cache.backends.platform">
-        <title>Zend_Cache_Backend_ZendPlatform</title>
-
-        <para>
-            Ce backend utilise l'<acronym>API</acronym> de cache de contenu de la
-            <ulink url="http://www.zend.com/fr/products/platform">Zend Platform</ulink>.
-            Naturellement, pour utiliser ce backend, vous devez avoir installé une Zend Platorm.
-        </para>
-
-        <para>
-            Ce backend supporte les balises ("tags") mais ne supporte pas le mode de
-            nettoyage <constant>CLEANING_MODE_NOT_MATCHING_TAG</constant>.
-        </para>
-
-        <para>
-            Spécifiez ce backend en utilisant un séparateur de mot - "-", ".", " " ou "_" -
-            entre les mots "Zend" et "Platform" quand vous utilisez la méthode
-            <methodname>Zend_Cache::factory()</methodname>&#160;:
-        </para>
-
-        <programlisting language="php"><![CDATA[
-$cache = Zend_Cache::factory('Core', 'Zend Platform');
-]]></programlisting>
 
         <para>Il n'y a pas d'options pour ce backend.</para>
     </sect2>

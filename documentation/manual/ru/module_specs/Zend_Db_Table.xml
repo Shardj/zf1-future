@@ -713,7 +713,7 @@ $table->update($data, $where);
         <para>
             Поскольку метод таблицы <code>update()</code> в свою очередь
             использует метод адаптера БД
-            <link linkend="zend.db.adapter.update"><code>update()</code></link>,
+            <link linkend="zend.db.adapter.write.update"><code>update()</code></link>,
             то второй аргумент может быть массивом SQL-выражений. Выражения
             объединяются как булевы условия через оператор <code>AND</code>.
         </para>

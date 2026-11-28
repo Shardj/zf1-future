@@ -133,7 +133,6 @@
                             <ulink url="http://framework.zend.com/manual/en/zend.service.amazon.html"><code>Zend_Service_Amazon</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.service.delicious.html"><code>Zend_Service_Delicious</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.service.flickr.html"><code>Zend_Service_Flickr</code></ulink>,
-                            <ulink url="http://framework.zend.com/manual/en/zend.service.yahoo.html"><code>Zend_Service_Yahoo</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.xmlrpc.html"><code>Zend_XmlRpc</code></ulink>
                         </entry>
                     </row>
@@ -195,7 +194,6 @@
                             <ulink url="http://framework.zend.com/manual/en/zend.mime.html"><code>Zend_Mime_Decode</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.pdf.html"><code>Zend_Pdf</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.search.lucene.html"><code>Zend_Search_Lucene</code></ulink>,
-                            <ulink url="http://framework.zend.com/manual/en/zend.service.audioscrobbler.html"><code>Zend_Service_Audioscrobbler</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.service.flickr.html"><code>Zend_Service_Flickr</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.xmlrpc.client.html"><code>Zend_XmlRpc_Client</code></ulink>
                         </entry>
@@ -415,7 +413,6 @@
                             <ulink url="http://framework.zend.com/manual/en/zend.config.adapters.xml.html"><code>Zend_Config_Xml</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.feed.html"><code>Zend_Feed</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.rest.client.html"><code>Zend_Rest_Client</code></ulink>,
-                            <ulink url="http://framework.zend.com/manual/en/zend.service.audioscrobbler.html"><code>Zend_Service_Audioscrobbler</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.xmlrpc.html"><code>Zend_XmlRpc</code></ulink>
                         </entry>
                     </row>
@@ -471,11 +468,6 @@
                     </row>
                     <row>
                         <entry><ulink url="http://www.php.net/manual/zh/ref.tokenizer.php"><code>tokenizer</code></ulink></entry>
-                        <entry>---</entry>
-                        <entry></entry>
-                    </row>
-                    <row>
-                        <entry><ulink url="http://www.php.net/manual/zh/ref.wddx.php"><code>wddx</code></ulink></entry>
                         <entry>---</entry>
                         <entry></entry>
                     </row>
@@ -818,17 +810,6 @@
                         </entry>
                     </row>
                     <row>
-                        <entry><ulink url="http://framework.zend.com/manual/en/zend.service.audioscrobbler.html"><code>Zend_Service_Audioscrobbler</code></ulink></entry>
-                        <entry>
-                            <ulink url="http://www.php.net/manual/zh/ref.iconv.php"><code>iconv</code></ulink>
-                            ( 依赖 )
-                            <ulink url="http://www.php.net/manual/zh/ref.libxml.php"><code>libxml</code></ulink>
-                            ( 依赖 )
-                            <ulink url="http://www.php.net/manual/zh/ref.simplexml.php"><code>SimpleXML</code></ulink>
-                            ( 依赖 )
-                        </entry>
-                    </row>
-                    <row>
                         <entry><ulink url="http://framework.zend.com/manual/en/zend.service.delicious.html"><code>Zend_Service_Delicious</code></ulink></entry>
                         <entry>
                             <ulink url="http://www.php.net/manual/zh/ref.dom.php"><code>dom</code></ulink>
@@ -852,15 +833,6 @@
                         <entry><ulink url="http://framework.zend.com/manual/en/zend.service.strikeiron.html"><code>Zend_Service_StrikeIron</code></ulink></entry>
                         <entry>
                             <ulink url="http://www.php.net/manual/zh/ref.soap.php"><code>soap</code></ulink>
-                            ( 依赖 )
-                        </entry>
-                    </row>
-                    <row>
-                        <entry><ulink url="http://framework.zend.com/manual/en/zend.service.yahoo.html"><code>Zend_Service_Yahoo</code></ulink></entry>
-                        <entry>
-                            <ulink url="http://www.php.net/manual/zh/ref.dom.php"><code>dom</code></ulink>
-                            ( 依赖 )
-                            <ulink url="http://www.php.net/manual/zh/ref.libxml.php"><code>libxml</code></ulink>
                             ( 依赖 )
                         </entry>
                     </row>

@@ -193,6 +193,12 @@ $this->headMeta()->setCharset('UTF-8'); // Will look like <meta charset="UTF-8">
 ]]></programlisting>
 
         <para>
+            With an <acronym>HTML</acronym>5 doctype, a meta element without content, other than the
+            character set, triggers an <constant>E_USER_NOTICE</constant>; the element is still
+            rendered.
+        </para>
+
+        <para>
             As a final example, an easy way to display a transitional message
             before a redirect is using a "meta refresh":
         </para>

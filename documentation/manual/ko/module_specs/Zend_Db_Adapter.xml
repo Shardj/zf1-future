@@ -1781,6 +1781,12 @@ $result = $db->getConnection()->exec('DROP TABLE bugs');]]>
                         for more information on the DSN prefixes used in this driver.
                     </para>
                 </listitem>
+
+                <listitem>
+                    <para>
+                        오프셋이 있는 <methodname>limit()</methodname>은 <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code> 절을 사용하며, 이는 <acronym>SQL</acronym> Server 2012 이상이 필요합니다. <code>ORDER BY</code> 절이 없는 쿼리는 이를 위해 서브쿼리로 감싸지므로 컬럼 이름이 고유해야 합니다. 오프셋이 없는 limit은 <code>TOP</code>을 사용합니다.
+                    </para>
+                </listitem>
             </itemizedlist>
         </sect3>
 

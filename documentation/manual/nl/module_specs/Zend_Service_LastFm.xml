@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reviewed: no -->
+<sect1 id="zend.service.lastfm">
+    <title>Zend_Service_LastFm</title>
+
+    <sect2 id="zend.service.lastfm.introduction">
+        <title>Inleiding</title>
+
+        <para>
+            <classname>Zend_Service_LastFm</classname> is een client voor de leesmethoden van de <ulink url="https://www.last.fm/api">Last.fm <acronym>API</acronym> 2.0</ulink>: gegevens over gebruikers, artiesten, albums, nummers, tags en hitlijsten. De <acronym>API</acronym> vereist een <acronym>API</acronym>-sleutel, die Last.fm voor een <acronym>API</acronym>-account uitgeeft.
+        </para>
+
+        <para>
+            De client somt de methoden van de <acronym>API</acronym> niet op. Elke methode <code>package.method</code> uit de <acronym>API</acronym>-documentatie kan bij haar naam worden aangeroepen, met de parameters die de documentatie ervoor geeft. De pakketten zijn <code>album</code>, <code>artist</code>, <code>chart</code>, <code>geo</code>, <code>library</code>, <code>tag</code>, <code>track</code> en <code>user</code>.
+        </para>
+
+        <note>
+            <para>
+                <classname>Zend_Service_LastFm</classname> vervangt <classname>Zend_Service_Audioscrobbler</classname>, de client voor de Audioscrobbler 1.0 webservices, die Last.fm heeft stopgezet. De methoden, hun parameters en de teruggegeven <acronym>XML</acronym> zijn die van de <acronym>API</acronym> 2.0 en verschillen van de oude klasse.
+            </para>
+        </note>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.calling">
+        <title>Een methode van de API aanroepen</title>
+
+        <para>
+            <methodname>call()</methodname> verwacht de naam van de <acronym>API</acronym>-methode en een array met haar parameters. De parameters <code>method</code> en <code>api_key</code> voegt de client toe.
+        </para>
+
+        <example id="zend.service.lastfm.calling.example-1">
+            <title>Meest beluisterde artiesten van een gebruiker</title>
+
+            <programlisting language="php"><![CDATA[
+$lastFm = new Zend_Service_LastFm('YOUR_API_KEY');
+
+$result = $lastFm->call('user.getTopArtists', array(
+    'user'   => 'rj',
+    'period' => '7day',
+    'limit'  => 10,
+));
+
+foreach ($result->topartists->artist as $artist) {
+    echo $artist->name . ': ' . $artist->playcount . "\n";
+}
+]]></programlisting>
+        </example>
+
+        <para>
+            Dezelfde aanroep kan als methode van de client worden geschreven. De naam van de methode is het pakket gevolgd door de naam van de <acronym>API</acronym>-methode: <methodname>userGetTopArtists()</methodname> roept <code>user.getTopArtists</code> aan en <methodname>artistGetSimilar()</methodname> roept <code>artist.getSimilar</code> aan. De parameters worden als array doorgegeven.
+        </para>
+
+        <example id="zend.service.lastfm.calling.example-2">
+            <title>Een API-methode als methode van de client aanroepen</title>
+
+            <programlisting language="php"><![CDATA[
+$lastFm = new Zend_Service_LastFm('YOUR_API_KEY');
+
+$result = $lastFm->artistGetSimilar(array('artist' => 'Cher', 'limit' => 5));
+
+foreach ($result->similarartists->artist as $artist) {
+    echo $artist->name . "\n";
+}
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.result">
+        <title>Het resultaat</title>
+
+        <para>
+            Beide manieren van aanroepen geven het <acronym>XML</acronym>-antwoord van de <acronym>API</acronym> terug als <classname>SimpleXMLElement</classname>. De wortel is het element <code>&lt;lfm status="ok"&gt;</code>; het element daarbinnen hangt af van de methode, zoals de documentatie van de methode toont (bijvoorbeeld <code>&lt;topartists&gt;</code> voor <code>user.getTopArtists</code>). De parameters <code>format</code>, <code>callback</code> en <code>raw</code> veranderen het formaat van het antwoord en kunnen niet worden gebruikt.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.errors">
+        <title>Fouten</title>
+
+        <para>
+            Er wordt een <classname>Zend_Service_LastFm_Exception</classname> gegooid wanneer de <acronym>API</acronym> een fout meldt; de melding is die van de <acronym>API</acronym> en de code is de foutcode van Last.fm, bijvoorbeeld 6 voor ongeldige parameters, 10 voor een ongeldige <acronym>API</acronym>-sleutel of 29 voor een overschreden aanvraaglimiet. Dezelfde exception, met code 0, wordt gegooid wanneer de <acronym>API</acronym> niet bereikbaar is, wanneer het antwoord geen antwoord van de <acronym>API</acronym> is en bij een ongeldige aanroep.
+        </para>
+
+        <example id="zend.service.lastfm.errors.example-1">
+            <title>Een fout van de API afhandelen</title>
+
+            <programlisting language="php"><![CDATA[
+try {
+    $result = $lastFm->userGetInfo(array('user' => 'no such user'));
+} catch (Zend_Service_LastFm_Exception $e) {
+    echo 'Last.fm error ' . $e->getCode() . ': ' . $e->getMessage();
+}
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.configuration">
+        <title>HTTP-client en adres van de API</title>
+
+        <para>
+            De aanvragen worden verzonden met de <classname>Zend_Http_Client</classname> van <classname>Zend_Service_Abstract</classname>; een geconfigureerde client, bijvoorbeeld met een time-out of een proxy, stelt u in met <methodname>Zend_Service_LastFm::setHttpClient()</methodname>. <methodname>setUri()</methodname> wijzigt het adres van de <acronym>API</acronym>, standaard <code>https://ws.audioscrobbler.com/2.0/</code>.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.limits">
+        <title>Schrijvende methoden</title>
+
+        <para>
+            Methoden die gegevens wijzigen, zoals <code>track.scrobble</code>, <code>track.love</code> of <code>artist.addTags</code>, en de methoden van het pakket <code>auth</code> vereisen een ondertekende aanvraag van een aangemelde gebruiker. <classname>Zend_Service_LastFm</classname> verzendt alleen niet-ondertekende <acronym>GET</acronym>-aanvragen en kan ze niet aanroepen.
+        </para>
+    </sect2>
+</sect1>

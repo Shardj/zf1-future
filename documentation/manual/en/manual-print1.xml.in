@@ -49,12 +49,6 @@
         <xi:include href="module_specs/Zend_Acl-Advanced.xml" />
     </chapter>
 
-    <chapter id="zend.amf">
-        <title>Zend_Amf</title>
-        <xi:include href="module_specs/Zend_Amf.xml" />
-        <xi:include href="module_specs/Zend_Amf-Server.xml" />
-    </chapter>
-
     <chapter id="zend.application">
         <title>Zend_Application</title>
         <xi:include href="module_specs/Zend_Application-Introduction.xml" />
@@ -75,12 +69,25 @@
         <xi:include href="module_specs/Zend_Auth_Adapter_OpenId.xml" />
     </chapter>
 
+    <chapter id="zend.barcode">
+        <title>Zend_Barcode</title>
+        <xi:include href="module_specs/Zend_Barcode-Introduction.xml" />
+        <xi:include href="module_specs/Zend_Barcode-Creation.xml" />
+        <xi:include href="module_specs/Zend_Barcode-Objects.xml">
+            <xi:fallback>
+                <xi:include href="../en/module_specs/Zend_Barcode-Objects.xml" parse="xml" />
+            </xi:fallback>
+        </xi:include>
+        <xi:include href="module_specs/Zend_Barcode-Renderers.xml" />
+    </chapter>
+
     <chapter id="zend.cache">
         <title>Zend_Cache</title>
         <xi:include href="module_specs/Zend_Cache-Introduction.xml" />
         <xi:include href="module_specs/Zend_Cache-Theory.xml" />
         <xi:include href="module_specs/Zend_Cache-Frontends.xml" />
         <xi:include href="module_specs/Zend_Cache-Backends.xml" />
+        <xi:include href="module_specs/Zend_Cache-Cache_Manager.xml" />
     </chapter>
 
     <chapter id="zend.captcha">
@@ -88,6 +95,16 @@
         <xi:include href="module_specs/Zend_Captcha.xml" />
         <xi:include href="module_specs/Zend_Captcha-Operation.xml" />
         <xi:include href="module_specs/Zend_Captcha-Adapters.xml" />
+    </chapter>
+
+    <chapter id="zend.cloud">
+        <title>SimpleCloud API: Zend_Cloud</title>
+        <xi:include href="module_specs/Zend_Cloud_DocumentService.xml" />
+        <xi:include href="module_specs/Zend_Cloud_QueueService.xml" />
+        <xi:include href="module_specs/Zend_Cloud_StorageService.xml" />
+        <xi:include href="module_specs/Zend_Cloud_Infrastructure.xml" />
+        <xi:include href="module_specs/Zend_Cloud_Infrastructure_Adapter.xml" />
+
     </chapter>
 
     <chapter id="zend.codegenerator">
@@ -102,7 +119,9 @@
         <xi:include href="module_specs/Zend_Config-Introduction.xml" />
         <xi:include href="module_specs/Zend_Config-TheoryOfOperation.xml" />
         <xi:include href="module_specs/Zend_Config_Ini.xml" />
+        <xi:include href="module_specs/Zend_Config_Json.xml" />
         <xi:include href="module_specs/Zend_Config_Xml.xml" />
+        <xi:include href="module_specs/Zend_Config_Yaml.xml" />
     </chapter>
 
     <chapter id="zend.config.writer">
@@ -124,22 +143,40 @@
         <xi:include href="module_specs/Zend_Controller-Basics.xml" />
         <xi:include href="module_specs/Zend_Controller-FrontController.xml" />
         <xi:include href="module_specs/Zend_Controller-Request.xml" />
-        <xi:include href="module_specs/Zend_Controller-Router.xml" parse="xml" />
+        <xi:include href="module_specs/Zend_Controller-Router.xml" parse="xml">
+            <xi:fallback>
+                <xi:include href="../en/module_specs/Zend_Controller-Router.xml" parse="xml" />
+            </xi:fallback>
+        </xi:include>
         <xi:include href="module_specs/Zend_Controller-Dispatcher.xml" />
         <xi:include href="module_specs/Zend_Controller-ActionController.xml" />
-        <xi:include href="module_specs/Zend_Controller-ActionHelpers.xml" parse="xml" />
+        <xi:include href="module_specs/Zend_Controller-ActionHelpers.xml" parse="xml">
+            <xi:fallback>
+                <xi:include href="../en/module_specs/Zend_Controller-ActionHelpers.xml" parse="xml" />
+            </xi:fallback>
+        </xi:include>
         <xi:include href="module_specs/Zend_Controller-Response.xml" />
-        <xi:include href="module_specs/Zend_Controller-Plugins.xml" parse="xml" />
+        <xi:include href="module_specs/Zend_Controller-Plugins.xml" parse="xml">
+            <xi:fallback>
+                <xi:include href="../en/module_specs/Zend_Controller-Plugins.xml" parse="xml" />
+            </xi:fallback>
+        </xi:include>
         <xi:include href="module_specs/Zend_Controller-Modular.xml" />
         <xi:include href="module_specs/Zend_Controller-Exceptions.xml" />
-        <xi:include href="module_specs/Zend_Controller-Migration.xml" />
     </chapter>
 
     <chapter id="zend.currency">
         <title>Zend_Currency</title>
         <xi:include href="module_specs/Zend_Currency-Introduction.xml" />
         <xi:include href="module_specs/Zend_Currency-Usage.xml" />
-        <xi:include href="module_specs/Zend_Currency-Migrating.xml" />
+        <xi:include href="module_specs/Zend_Currency-Options.xml" />
+        <xi:include href="module_specs/Zend_Currency-Description.xml" />
+        <xi:include href="module_specs/Zend_Currency-Position.xml" />
+        <xi:include href="module_specs/Zend_Currency-Number.xml" />
+        <xi:include href="module_specs/Zend_Currency-Value.xml" />
+        <xi:include href="module_specs/Zend_Currency-Calculation.xml" />
+        <xi:include href="module_specs/Zend_Currency-Exchange.xml" />
+        <xi:include href="module_specs/Zend_Currency-Additional.xml" />
     </chapter>
 
     <chapter id="zend.date">
@@ -157,12 +194,13 @@
         <title>Zend_Db</title>
         <xi:include href="module_specs/Zend_Db_Adapter.xml" />
         <xi:include href="module_specs/Zend_Db_Statement.xml" />
-        <xi:include href="module_specs/Zend_Db_Profiler.xml" parse="xml" />
+        <xi:include href="module_specs/Zend_Db_Profiler.xml" />
         <xi:include href="module_specs/Zend_Db_Select.xml" />
         <xi:include href="module_specs/Zend_Db_Table.xml" />
         <xi:include href="module_specs/Zend_Db_Table_Row.xml" />
         <xi:include href="module_specs/Zend_Db_Table_Rowset.xml" />
         <xi:include href="module_specs/Zend_Db_Table-Relationships.xml" />
+        <xi:include href="module_specs/Zend_Db_Table_Definition.xml" />
     </chapter>
 
     <chapter id="zend.debug">
@@ -174,8 +212,21 @@
         <title>Zend_Dojo</title>
         <xi:include href="module_specs/Zend_Dojo.xml" />
         <xi:include href="module_specs/Zend_Dojo-Data.xml" />
-        <xi:include href="module_specs/Zend_Dojo-View.xml" parse="xml" />
-        <xi:include href="module_specs/Zend_Dojo-Form.xml" parse="xml" />
+        <xi:include href="module_specs/Zend_Dojo-View.xml" parse="xml">
+            <xi:fallback>
+                <xi:include href="../en/module_specs/Zend_Dojo-View.xml" parse="xml" />
+            </xi:fallback>
+        </xi:include>
+        <xi:include href="module_specs/Zend_Dojo-Form.xml" parse="xml" >
+            <xi:fallback>
+                <xi:include href="../en/module_specs/Zend_Dojo-Form.xml" parse="xml" />
+            </xi:fallback>
+        </xi:include>
+        <xi:include href="module_specs/Zend_Dojo-BuildLayers.xml" parse="xml" >
+            <xi:fallback>
+                <xi:include href="../en/module_specs/Zend_Dojo-BuildLayers.xml" parse="xml" />
+            </xi:fallback>
+        </xi:include>
     </chapter>
 
     <chapter id="zend.dom">
@@ -184,9 +235,16 @@
         <xi:include href="module_specs/Zend_Dom-Query.xml" />
     </chapter>
 
+    <chapter id="zend.event-manager">
+        <title>Zend_EventManager</title>
+        <xi:include href="module_specs/Zend_EventManager-EventManager.xml" />
+    </chapter>
+
     <chapter id="zend.exception">
         <title>Zend_Exception</title>
         <xi:include href="module_specs/Zend_Exception.xml" />
+        <xi:include href="module_specs/Zend_Exception-Basic.xml" />
+        <xi:include href="module_specs/Zend_Exception-Previous.xml" />
     </chapter>
 
     <chapter id="zend.feed">
@@ -199,6 +257,9 @@
         <xi:include href="module_specs/Zend_Feed-ConsumingAtomSingle.xml" />
         <xi:include href="module_specs/Zend_Feed-ModifyingFeed.xml" />
         <xi:include href="module_specs/Zend_Feed-CustomFeed.xml" />
+        <xi:include href="module_specs/Zend_Feed_Reader.xml" />
+        <xi:include href="module_specs/Zend_Feed_Writer.xml" />
+        <xi:include href="module_specs/Zend_Feed_Pubsubhubbub.xml" />
     </chapter>
 
     <chapter id="zend.file">
@@ -206,7 +267,6 @@
         <xi:include href="module_specs/Zend_File_Transfer-Introduction.xml" />
         <xi:include href="module_specs/Zend_File_Transfer-Validators.xml" />
         <xi:include href="module_specs/Zend_File_Transfer-Filters.xml" />
-        <xi:include href="module_specs/Zend_File_Transfer-Migration.xml" />
     </chapter>
 
     <chapter id="zend.filter">
@@ -235,6 +295,7 @@
     <chapter id="zend.gdata">
         <title>Zend_Gdata</title>
         <xi:include href="module_specs/Zend_Gdata-Introduction.xml" />
+        <xi:include href="module_specs/Zend_Gdata_Analytics.xml" />
         <xi:include href="module_specs/Zend_Gdata_AuthSub.xml" />
         <xi:include href="module_specs/Zend_Gdata_Books.xml" />
         <xi:include href="module_specs/Zend_Gdata_ClientLogin.xml" />
@@ -253,6 +314,14 @@
         <xi:include href="module_specs/Zend_Http_Client-Adapters.xml" />
         <xi:include href="module_specs/Zend_Http_Cookie-Handling.xml" />
         <xi:include href="module_specs/Zend_Http_Response.xml" />
+        <xi:include href="module_specs/Zend_Http_UserAgent.xml" />
+        <xi:include href="module_specs/Zend_Http_UserAgent-Device.xml" />
+        <xi:include href="module_specs/Zend_Http_UserAgent-Features.xml" />
+        <xi:include href="module_specs/Zend_Http_UserAgent-Features_Browscap.xml" />
+        <xi:include href="module_specs/Zend_Http_UserAgent-Features_DeviceAtlas.xml" />
+        <xi:include href="module_specs/Zend_Http_UserAgent-Features_DeviceDetector.xml" />
+        <xi:include href="module_specs/Zend_Http_UserAgent-Storage.xml" />
+        <xi:include href="module_specs/Zend_Http_UserAgent-Storage_Session.xml" />
     </chapter>
 
     <chapter id="zend.json">
@@ -274,7 +343,13 @@
 
     <chapter id="zend.ldap">
         <title>Zend_Ldap</title>
-        <xi:include href="module_specs/Zend_Ldap.xml" />
+        <xi:include href="module_specs/Zend_Ldap-Introduction.xml" />
+        <xi:include href="module_specs/Zend_Ldap-API.xml" />
+        <xi:include href="module_specs/Zend_Ldap-Usage.xml" />
+        <xi:include href="module_specs/Zend_Ldap-Tools.xml" />
+        <xi:include href="module_specs/Zend_Ldap-Node.xml" />
+        <xi:include href="module_specs/Zend_Ldap-Server.xml" />
+        <xi:include href="module_specs/Zend_Ldap-LDIF.xml" />
     </chapter>
 
     <chapter id="zend.loader">
@@ -283,6 +358,11 @@
         <xi:include href="module_specs/Zend_Loader-Autoloader.xml" />
         <xi:include href="module_specs/Zend_Loader-Autoloader-Resource.xml" />
         <xi:include href="module_specs/Zend_Loader-PluginLoader.xml" />
+        <xi:include href="module_specs/Zend_Loader-SplAutoloader.xml" />
+        <xi:include href="module_specs/Zend_Loader-AutoloaderFactory.xml" />
+        <xi:include href="module_specs/Zend_Loader-StandardAutoloader.xml" />
+        <xi:include href="module_specs/Zend_Loader-ClassMapAutoloader.xml" />
+        <xi:include href="module_specs/Zend_Loader-Classmap_Generator.xml" />
     </chapter>
     
     <xi:include href="ref/requirements.xml" />

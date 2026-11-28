@@ -93,10 +93,10 @@
             <listitem>
                 <para>
                     <link
-                        linkend="zend.http.user-agent-features-tera-wurfl">Zend_Http_UserAgent_Features_Adapter_TeraWurfl</link>
-                    consumes the TeraWurfl API, which is built on top of <ulink
-                        url="http://wurfl.sourceforge.net/"><acronym>WURFL</acronym></ulink>,
-                    and aimed at providing a highly available, highly performant lookup mechanism.
+                        linkend="zend.http.user-agent-features-device-detector">Zend_Http_UserAgent_Features_Adapter_DeviceDetector</link>
+                    uses the open source library matomo/device-detector, which also reads the
+                    User-Agent Client Hints of current browsers. It is used automatically when
+                    the library is installed and no other features adapter is configured.
                 </para>
             </listitem>
 
@@ -238,6 +238,64 @@ if ($userAgent->hasFeature('mp3') && $userAgent->getFeature('mp3')) {
     // embed HTML5 audio tag...
 }
 ]]></programlisting>
+    </sect2>
+
+    <sect2 id="zend.http.user-agent.built-in-features">
+        <title>Features of the Built-in Parser</title>
+
+        <para>
+            Without a features adapter, the features of a device come from the User-Agent
+            header alone. The built-in parser recognises the current browsers and systems as
+            far as the header names them:
+        </para>
+
+        <itemizedlist>
+            <listitem>
+                <para>
+                    <property>browser_name</property> and <property>browser_version</property>:
+                    Chrome, Firefox, Safari, Edge, Opera and Samsung Internet, also on Android
+                    and iOS. Browsers send only their major version in the header.
+                </para>
+            </listitem>
+
+            <listitem>
+                <para>
+                    <property>browser_engine</property>: the rendering engine as the header
+                    names it, for example <code>AppleWebKit</code> or <code>Gecko</code>.
+                </para>
+            </listitem>
+
+            <listitem>
+                <para>
+                    <property>device_os_name</property>: <code>Windows 10</code> and the older
+                    Windows versions, <code>Android</code>, <code>iOS</code>,
+                    <code>Mac OS X</code>, <code>Linux</code> or <code>Chrome OS</code>.
+                    Windows 11 reports itself as Windows 10 in the header.
+                </para>
+            </listitem>
+
+            <listitem>
+                <para>
+                    <property>device_os_version</property>: the version of Android, iOS and
+                    Mac OS X, where the header gives one. Browsers freeze this version, so it
+                    is often not the real one.
+                </para>
+            </listitem>
+
+            <listitem>
+                <para>
+                    <property>device_os_token</property>: the part of the header that names the
+                    system, for example <code>Windows NT 10.0</code>.
+                </para>
+            </listitem>
+        </itemizedlist>
+
+        <para>
+            What the header no longer carries (the exact versions, the device model, Windows 11)
+            is available from the User-Agent Client Hints; see the <link
+                linkend="zend.http.user-agent-features-device-detector">DeviceDetector
+            features adapter</link>.
+        </para>
     </sect2>
 
     <sect2 id="zend.http.user-agent.options">

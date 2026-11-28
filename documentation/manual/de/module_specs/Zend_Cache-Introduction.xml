@@ -56,7 +56,7 @@ $cache = Zend_Cache::factory('Core',
 
         <para>
             Bei einige Frontends und Backends werden mehrere Wörter verwendet wie z.B.
-            'ZendPlatform'. Wenn diese der Fabrik spezifiziert werden, müssen diese aufgeteilt
+            'TwoLevels'. Wenn diese der Fabrik spezifiziert werden, müssen diese aufgeteilt
             werden indem man ein Trennzeichen verwendet, wie z.B. das Leerzeichen (' '), Bindestrich
             ('-'), oder den Punkt ('.').
         </para>

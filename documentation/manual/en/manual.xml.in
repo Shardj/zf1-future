@@ -322,20 +322,6 @@
             </xi:include>
         </chapter>
 
-        <chapter id="zend.amf">
-            <title>Zend_Amf</title>
-            <xi:include href="module_specs/Zend_Amf.xml">
-                <xi:fallback>
-                    <xi:include href="../en/module_specs/Zend_Amf.xml" />
-                </xi:fallback>
-            </xi:include>
-            <xi:include href="module_specs/Zend_Amf-Server.xml">
-                <xi:fallback>
-                    <xi:include href="../en/module_specs/Zend_Amf-Server.xml" />
-                </xi:fallback>
-            </xi:include>
-        </chapter>
-
         <chapter id="zend.application">
             <title>Zend_Application</title>
             <xi:include href="module_specs/Zend_Application-Introduction.xml">
@@ -1150,9 +1136,9 @@
                     <xi:include href="../en/module_specs/Zend_Http_UserAgent-Features_DeviceAtlas.xml" />
                 </xi:fallback>
             </xi:include>
-            <xi:include href="module_specs/Zend_Http_UserAgent-Features_TeraWurfl.xml">
+            <xi:include href="module_specs/Zend_Http_UserAgent-Features_DeviceDetector.xml">
                 <xi:fallback>
-                    <xi:include href="../en/module_specs/Zend_Http_UserAgent-Features_TeraWurfl.xml" />
+                    <xi:include href="../en/module_specs/Zend_Http_UserAgent-Features_DeviceDetector.xml" />
                 </xi:fallback>
             </xi:include>
             <xi:include href="module_specs/Zend_Http_UserAgent-Storage.xml">
@@ -1927,11 +1913,6 @@
                     <xi:include href="../en/module_specs/Zend_Service_Amazon_Sqs.xml" />
                 </xi:fallback>
             </xi:include>
-            <xi:include href="module_specs/Zend_Service_Audioscrobbler.xml">
-                <xi:fallback>
-                    <xi:include href="../en/module_specs/Zend_Service_Audioscrobbler.xml" />
-                </xi:fallback>
-            </xi:include>
             <xi:include href="module_specs/Zend_Service_Delicious.xml">
                 <xi:fallback>
                     <xi:include href="../en/module_specs/Zend_Service_Delicious.xml" />
@@ -1952,6 +1933,11 @@
                     <xi:include href="../en/module_specs/Zend_Service_Flickr.xml" />
                 </xi:fallback>
             </xi:include>
+            <xi:include href="module_specs/Zend_Service_LastFm.xml">
+                <xi:fallback>
+                    <xi:include href="../en/module_specs/Zend_Service_LastFm.xml" />
+                </xi:fallback>
+            </xi:include>
             <xi:include href="module_specs/Zend_Service_LiveDocx.xml">
                 <xi:fallback>
                     <xi:include href="../en/module_specs/Zend_Service_LiveDocx.xml" />
@@ -1970,11 +1956,6 @@
             <xi:include href="module_specs/Zend_Service_Rackspace_Servers.xml">
                 <xi:fallback>
                     <xi:include href="../en/module_specs/Zend_Service_Rackspace_Servers.xml" />
-                </xi:fallback>
-            </xi:include>
-            <xi:include href="module_specs/Zend_Service-ReCaptcha.xml">
-                <xi:fallback>
-                    <xi:include href="../en/module_specs/Zend_Service-ReCaptcha.xml" />
                 </xi:fallback>
             </xi:include>
             <xi:include href="module_specs/Zend_Service-SiteVerify.xml">
@@ -2035,11 +2016,6 @@
             <xi:include href="module_specs/Zend_Service_WindowsAzure_Table.xml">
                 <xi:fallback>
                     <xi:include href="../en/module_specs/Zend_Service_WindowsAzure_Table.xml" />
-                </xi:fallback>
-            </xi:include>
-            <xi:include href="module_specs/Zend_Service_Yahoo.xml">
-                <xi:fallback>
-                    <xi:include href="../en/module_specs/Zend_Service_Yahoo.xml" />
                 </xi:fallback>
             </xi:include>
         </chapter>

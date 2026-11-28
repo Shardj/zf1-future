@@ -125,6 +125,11 @@ $mail = new Zend_Mail_Storage_Maildir(array('dirname' =>
 ]]></programlisting>
 
         <para>
+            The messages of a Maildir folder are numbered in the order of their file names, which
+            begin with the delivery time.
+        </para>
+
+        <para>
             Both constructors throw a <classname>Zend_Mail_Exception</classname> if the storage
             can't be read.
         </para>

@@ -147,6 +147,12 @@
             Dieses (erweiterte) Backend speichert die Cache Datensätze in einer SQLite Datenbank.
         </para>
 
+        <note>
+            <para>
+                Dieses Backend verwendet eine SQLite-3-Datenbank und benötigt die Erweiterung <code>pdo_sqlite</code>. Eine Cache-Datei, die mit der SQLite-2-Erweiterung von <acronym>PHP</acronym> 5 geschrieben wurde, kann nicht gelesen werden: Löschen Sie sie, das Backend legt eine neue Datenbankdatei an.
+            </para>
+        </note>
+
         <para>
             Mögliche Optionen sind :
         </para>
@@ -293,95 +299,6 @@
             Vorsicht: mit diesem Backend werden "Marker" zur Zeit nicht unterstützt genauso wie das
             "doNotTestCacheValidity=true" Argument.
         </para>
-
-        <para>
-            Es gibt keine Optionen für dieses Backend.
-        </para>
-    </sect2>
-
-    <sect2 id="zend.cache.backends.xcache">
-        <title>Zend_Cache_Backend_Xcache</title>
-
-        <para>
-            Dieses Backend speichert Cache Einträge im Shared Memory durch die
-            <ulink url="http://xcache.lighttpd.net/">XCache</ulink> Erweiterung (welche natürlich
-            benötigt wird, damit dieses Backend verwendet werden kann).
-        </para>
-
-        <para>
-            Achtung: Bei diesem Backend werden "tags" aktuell nicht unterstützt sowie das
-            "doNotTestCacheValidity=true" Argument.
-        </para>
-
-        <para>
-            Mögliche Optionen sind:
-        </para>
-
-        <table id="zend.cache.backends.xcache.table">
-            <title>Xcache backend options</title>
-
-            <tgroup cols="4">
-                <thead>
-                    <row>
-                        <entry>Option</entry>
-                        <entry>Daten Typ</entry>
-                        <entry>Standardwert</entry>
-                        <entry>Beschreibung</entry>
-                    </row>
-                </thead>
-
-                <tbody>
-                    <row>
-                        <entry><emphasis>user</emphasis></entry>
-                        <entry><type>String</type></entry>
-                        <entry><constant>NULL</constant></entry>
-
-                        <entry>
-                            <filename>xcache.admin.user</filename>, notwendig für die
-                            <methodname>clean()</methodname> Methode
-                        </entry>
-                    </row>
-
-                    <row>
-                        <entry><emphasis>password</emphasis></entry>
-                        <entry><type>String</type></entry>
-                        <entry><constant>NULL</constant></entry>
-
-                        <entry>
-                            <filename>xcache.admin.pass</filename> (in offener Form, nicht
-                            <acronym>MD5</acronym>), notwendig für die
-                            <methodname>clean()</methodname> Methode
-                        </entry>
-                    </row>
-                </tbody>
-            </tgroup>
-        </table>
-    </sect2>
-
-    <sect2 id="zend.cache.backends.platform">
-        <title>Zend_Cache_Backend_ZendPlatform</title>
-
-        <para>
-            Dieses Backend verwendet die Content Caching <acronym>API</acronym> des
-            <ulink url="http://www.zend.com/en/products/platform">Zend Platform</ulink> Produktes.
-            Natürlich muss man die Zend Platform installiert haben, um dieses Backend verwenden zu
-            können.
-        </para>
-
-        <para>
-            Dieses Backend unterstützt Tags, aber nicht den
-            <constant>CLEANING_MODE_NOT_MATCHING_TAG</constant> Löschmodus.
-        </para>
-
-        <para>
-            Bei Definition dieses Backends muß ein Trennzeichen -- '-', '.', ' ', oder '_'
-            -- zwischen den Wörtern 'Zend' und 'Platform' definiert sein wenn die
-            <methodname>Zend_Cache::factory()</methodname> Methode verwendet wird:
-        </para>
-
-        <programlisting language="php"><![CDATA[
-$cache = Zend_Cache::factory('Core', 'Zend Platform');
-]]></programlisting>
 
         <para>
             Es gibt keine Optionen für dieses Backend.

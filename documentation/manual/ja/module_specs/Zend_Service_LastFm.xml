@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reviewed: no -->
+<sect1 id="zend.service.lastfm">
+    <title>Zend_Service_LastFm</title>
+
+    <sect2 id="zend.service.lastfm.introduction">
+        <title>導入</title>
+
+        <para>
+            <classname>Zend_Service_LastFm</classname> は <ulink url="https://www.last.fm/api">Last.fm <acronym>API</acronym> 2.0</ulink> の読み取りメソッド用のクライアントです。ユーザー、アーティスト、アルバム、トラック、タグ、チャートに関するデータを取得できます。<acronym>API</acronym> を使うには、Last.fm が <acronym>API</acronym> アカウントに対して発行する <acronym>API</acronym> キーが必要です。
+        </para>
+
+        <para>
+            このクライアントは <acronym>API</acronym> のメソッドを個別には定義していません。<acronym>API</acronym> ドキュメントにある <code>package.method</code> 形式のメソッドはすべて、その名前とドキュメントに記載されたパラメータで呼び出せます。パッケージは <code>album</code>、<code>artist</code>、<code>chart</code>、<code>geo</code>、<code>library</code>、<code>tag</code>、<code>track</code>、<code>user</code> です。
+        </para>
+
+        <note>
+            <para>
+                <classname>Zend_Service_LastFm</classname> は、Last.fm が停止した Audioscrobbler 1.0 ウェブサービス用のクライアント <classname>Zend_Service_Audioscrobbler</classname> に代わるものです。メソッド、そのパラメータ、返される <acronym>XML</acronym> は <acronym>API</acronym> 2.0 のものであり、以前のクラスとは異なります。
+            </para>
+        </note>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.calling">
+        <title>API のメソッドの呼び出し</title>
+
+        <para>
+            <methodname>call()</methodname> には <acronym>API</acronym> メソッドの名前とパラメータの配列を渡します。パラメータ <code>method</code> と <code>api_key</code> はクライアントが追加します。
+        </para>
+
+        <example id="zend.service.lastfm.calling.example-1">
+            <title>ユーザーのトップアーティスト</title>
+
+            <programlisting language="php"><![CDATA[
+$lastFm = new Zend_Service_LastFm('YOUR_API_KEY');
+
+$result = $lastFm->call('user.getTopArtists', array(
+    'user'   => 'rj',
+    'period' => '7day',
+    'limit'  => 10,
+));
+
+foreach ($result->topartists->artist as $artist) {
+    echo $artist->name . ': ' . $artist->playcount . "\n";
+}
+]]></programlisting>
+        </example>
+
+        <para>
+            同じ呼び出しをクライアントのメソッドとして書くこともできます。メソッド名はパッケージ名に <acronym>API</acronym> メソッド名を続けたものです。<methodname>userGetTopArtists()</methodname> は <code>user.getTopArtists</code> を、<methodname>artistGetSimilar()</methodname> は <code>artist.getSimilar</code> を呼び出します。パラメータは配列で渡します。
+        </para>
+
+        <example id="zend.service.lastfm.calling.example-2">
+            <title>API メソッドをクライアントのメソッドとして呼び出す</title>
+
+            <programlisting language="php"><![CDATA[
+$lastFm = new Zend_Service_LastFm('YOUR_API_KEY');
+
+$result = $lastFm->artistGetSimilar(array('artist' => 'Cher', 'limit' => 5));
+
+foreach ($result->similarartists->artist as $artist) {
+    echo $artist->name . "\n";
+}
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.result">
+        <title>結果</title>
+
+        <para>
+            どちらの呼び出し方でも、<acronym>API</acronym> の <acronym>XML</acronym> レスポンスが <classname>SimpleXMLElement</classname> として返されます。ルートは <code>&lt;lfm status="ok"&gt;</code> 要素で、その中の要素はメソッドによって異なり、各メソッドのドキュメントに記載されています (たとえば <code>user.getTopArtists</code> では <code>&lt;topartists&gt;</code>)。パラメータ <code>format</code>、<code>callback</code>、<code>raw</code> はレスポンスの形式を変えるため使用できません。
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.errors">
+        <title>エラー</title>
+
+        <para>
+            <acronym>API</acronym> がエラーを報告すると <classname>Zend_Service_LastFm_Exception</classname> がスローされます。メッセージは <acronym>API</acronym> のメッセージ、コードは Last.fm のエラーコードです。たとえば 6 は不正なパラメータ、10 は不正な <acronym>API</acronym> キー、29 はリクエスト制限の超過です。<acronym>API</acronym> に接続できない場合、レスポンスが <acronym>API</acronym> のレスポンスでない場合、不正な呼び出しの場合にも、同じ例外がコード 0 でスローされます。
+        </para>
+
+        <example id="zend.service.lastfm.errors.example-1">
+            <title>API のエラーの処理</title>
+
+            <programlisting language="php"><![CDATA[
+try {
+    $result = $lastFm->userGetInfo(array('user' => 'no such user'));
+} catch (Zend_Service_LastFm_Exception $e) {
+    echo 'Last.fm error ' . $e->getCode() . ': ' . $e->getMessage();
+}
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.configuration">
+        <title>HTTP クライアントと API のアドレス</title>
+
+        <para>
+            リクエストは <classname>Zend_Service_Abstract</classname> の <classname>Zend_Http_Client</classname> で送信されます。タイムアウトやプロキシなどを設定したクライアントは <methodname>Zend_Service_LastFm::setHttpClient()</methodname> で設定します。<methodname>setUri()</methodname> は <acronym>API</acronym> のアドレスを変更します。デフォルトは <code>https://ws.audioscrobbler.com/2.0/</code> です。
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.limits">
+        <title>書き込みを行うメソッド</title>
+
+        <para>
+            <code>track.scrobble</code>、<code>track.love</code>、<code>artist.addTags</code> などデータを変更するメソッドと、<code>auth</code> パッケージのメソッドには、認証済みユーザーの署名付きリクエストが必要です。<classname>Zend_Service_LastFm</classname> は署名なしの <acronym>GET</acronym> リクエストのみを送信するため、これらを呼び出すことはできません。
+        </para>
+    </sect2>
+</sect1>

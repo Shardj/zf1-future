@@ -121,6 +121,12 @@
         <para>
             Ten backend przechowuje rekordy bufora w bazie SQLite.
         </para>
+
+        <note>
+            <para>
+                Ten backend używa bazy danych SQLite 3 i wymaga rozszerzenia <code>pdo_sqlite</code>. Pliku pamięci podręcznej zapisanego przez rozszerzenie SQLite 2 z <acronym>PHP</acronym> 5 nie można odczytać: usuń go, a backend utworzy nowy plik bazy danych.
+            </para>
+        </note>
         <para>
             Dostępne opcje to:
         </para>
@@ -241,73 +247,6 @@
             Bądź odstrożny: w tym backendzie nie są obecnie obsługiwane etykiety,
             tak samo jak argument "doNotTestCacheValidity=true".
         </para>
-        <para>
-            Ten backend nie ma żadnych opcji.
-        </para>
-    </sect2>
-    <sect2 id="zend.cache.backends.xcache">
-        <title>Zend_Cache_Backend_Xcache</title>
-        <para>
-            Ten backend przechowuje rekordy buforu we współdzielonej pamięci
-            za pomocą rozszerzenia <ulink url="http://xcache.lighttpd.net/">XCache</ulink>
-            (które oczywiście jest potrzebne aby móc używać tego backendu).
-        </para>
-        <para>
-            Bądź ostrożny : ten backend obecnie nie obsługuje etykiet, podobnie jak
-            opcji "doNotTestCacheValidity=true".
-        </para>
-        <para>
-            Dostępne opcje to:
-        </para>
-        <table id="zend.cache.backends.xcache.table">
-            <title>Opcje backendu Xcache</title>
-            <tgroup cols="4">
-                 <thead>
-                      <row>
-                        <entry>Opcja</entry>
-                        <entry>Typ danych</entry>
-                        <entry>Domyślna wartość</entry>
-                        <entry>Opis</entry>
-                    </row>
-                 </thead>
-                 <tbody>
-                      <row>
-                          <entry><emphasis>user</emphasis></entry>
-                          <entry><type>string</type></entry>
-                          <entry><constant>NULL</constant></entry>
-                          <entry>
-                              xcache.admin.user, konieczna dla metody clean()
-                          </entry>
-                      </row>
-                      <row>
-                          <entry><emphasis>password</emphasis></entry>
-                          <entry><type>string</type></entry>
-                          <entry><constant>NULL</constant></entry>
-                          <entry>
-                              xcache.admin.pass (w czystej postaci, nie MD5), koieczna dla metody clean()
-                          </entry>
-                      </row>
-                  </tbody>
-              </tgroup>
-          </table>
-    </sect2>
-    <sect2 id="zend.cache.backends.platform">
-        <title>Zend_Cache_Backend_ZendPlatform</title>
-        <para>
-            Ten backend używa API produktu <ulink url="http://www.zend.com/products/platform">Zend Platform</ulink> do buforowania zawartości. Oczywiście aby użyć tego backendu, musisz mieć zainstalowaną aplikację Zend Platform.
-        </para>
-        <para>
-            Ten backend obsługuje etykiety, ale nie obsługuje trybu <constant>CLEANING_MODE_NOT_MATCHING_TAG</constant> czyszczenia bufora.
-        </para>
-        <para>
-            Gdy określasz nazwę tego backendu podczas użycia metody
-            <methodname>Zend_Cache::factory()</methodname>, wstaw pomiędzy słowami 'Zend'
-            oraz 'Platform' jeden z dozwolonych separatorów wyrazów -- '-',
-            '.', ' ', lub '_':
-        </para>
-        <programlisting language="php"><![CDATA[
-$cache = Zend_Cache::factory('Core', 'Zend Platform');
-]]></programlisting>
         <para>
             Ten backend nie ma żadnych opcji.
         </para>

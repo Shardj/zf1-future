@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reviewed: no -->
+<sect1 id="zend.service.lastfm">
+    <title>Zend_Service_LastFm</title>
+
+    <sect2 id="zend.service.lastfm.introduction">
+        <title>Introduction</title>
+
+        <para>
+            <classname>Zend_Service_LastFm</classname> is a client for the read methods of the <ulink url="https://www.last.fm/api">Last.fm <acronym>API</acronym> 2.0</ulink>: data about users, artists, albums, tracks, tags and charts. The <acronym>API</acronym> needs an <acronym>API</acronym> key, which Last.fm issues for an <acronym>API</acronym> account.
+        </para>
+
+        <para>
+            The client does not list the methods of the <acronym>API</acronym>. Every method <code>package.method</code> of the <acronym>API</acronym> documentation can be called by its name, with the parameters the documentation gives for it. The packages are <code>album</code>, <code>artist</code>, <code>chart</code>, <code>geo</code>, <code>library</code>, <code>tag</code>, <code>track</code> and <code>user</code>.
+        </para>
+
+        <note>
+            <para>
+                <classname>Zend_Service_LastFm</classname> replaces <classname>Zend_Service_Audioscrobbler</classname>, the client for the Audioscrobbler 1.0 web services, which Last.fm shut down. The methods, their parameters and the returned <acronym>XML</acronym> are those of the <acronym>API</acronym> 2.0 and differ from the old class.
+            </para>
+        </note>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.calling">
+        <title>Calling a Method of the API</title>
+
+        <para>
+            <methodname>call()</methodname> takes the name of the <acronym>API</acronym> method and an array of its parameters. The parameters <code>method</code> and <code>api_key</code> are added by the client.
+        </para>
+
+        <example id="zend.service.lastfm.calling.example-1">
+            <title>Top artists of a user</title>
+
+            <programlisting language="php"><![CDATA[
+$lastFm = new Zend_Service_LastFm('YOUR_API_KEY');
+
+$result = $lastFm->call('user.getTopArtists', array(
+    'user'   => 'rj',
+    'period' => '7day',
+    'limit'  => 10,
+));
+
+foreach ($result->topartists->artist as $artist) {
+    echo $artist->name . ': ' . $artist->playcount . "\n";
+}
+]]></programlisting>
+        </example>
+
+        <para>
+            The same call can be written as a method of the client. The name of the method is the package followed by the name of the <acronym>API</acronym> method, so <methodname>userGetTopArtists()</methodname> calls <code>user.getTopArtists</code> and <methodname>artistGetSimilar()</methodname> calls <code>artist.getSimilar</code>. The parameters are passed as an array.
+        </para>
+
+        <example id="zend.service.lastfm.calling.example-2">
+            <title>Calling an API method as a method of the client</title>
+
+            <programlisting language="php"><![CDATA[
+$lastFm = new Zend_Service_LastFm('YOUR_API_KEY');
+
+$result = $lastFm->artistGetSimilar(array('artist' => 'Cher', 'limit' => 5));
+
+foreach ($result->similarartists->artist as $artist) {
+    echo $artist->name . "\n";
+}
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.result">
+        <title>The Result</title>
+
+        <para>
+            Both ways of calling return the <acronym>XML</acronym> response of the <acronym>API</acronym> as a <classname>SimpleXMLElement</classname>. Its root is the element <code>&lt;lfm status="ok"&gt;</code>; the element inside it depends on the method, as the documentation of the method shows (<code>&lt;topartists&gt;</code> for <code>user.getTopArtists</code>, for example). The parameters <code>format</code>, <code>callback</code> and <code>raw</code> change the format of the response and cannot be used.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.errors">
+        <title>Errors</title>
+
+        <para>
+            A <classname>Zend_Service_LastFm_Exception</classname> is thrown when the <acronym>API</acronym> reports an error; its message is the message of the <acronym>API</acronym> and its code the Last.fm error code, for example 6 for invalid parameters, 10 for an invalid <acronym>API</acronym> key or 29 for an exceeded rate limit. The same exception, with the code 0, is thrown when the <acronym>API</acronym> cannot be reached, when the response is not a response of the <acronym>API</acronym>, and for a call that is not valid.
+        </para>
+
+        <example id="zend.service.lastfm.errors.example-1">
+            <title>Handling an error of the API</title>
+
+            <programlisting language="php"><![CDATA[
+try {
+    $result = $lastFm->userGetInfo(array('user' => 'no such user'));
+} catch (Zend_Service_LastFm_Exception $e) {
+    echo 'Last.fm error ' . $e->getCode() . ': ' . $e->getMessage();
+}
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.configuration">
+        <title>HTTP Client and API Address</title>
+
+        <para>
+            The requests are sent with the <classname>Zend_Http_Client</classname> of <classname>Zend_Service_Abstract</classname>; set a configured client, for example with a timeout or a proxy, with <methodname>Zend_Service_LastFm::setHttpClient()</methodname>. <methodname>setUri()</methodname> changes the address of the <acronym>API</acronym>, which is <code>https://ws.audioscrobbler.com/2.0/</code> by default.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.limits">
+        <title>Methods that Write</title>
+
+        <para>
+            Methods that change data, such as <code>track.scrobble</code>, <code>track.love</code> or <code>artist.addTags</code>, and the methods of the package <code>auth</code> need a signed request of an authenticated user. <classname>Zend_Service_LastFm</classname> sends unsigned <acronym>GET</acronym> requests only and cannot call them.
+        </para>
+    </sect2>
+</sect1>

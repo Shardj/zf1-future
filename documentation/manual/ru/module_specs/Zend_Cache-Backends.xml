@@ -138,6 +138,12 @@
         <para>
             Этот расширенный бэкэнд хранит записи кэша в базе данных SQLite.
         </para>
+
+        <note>
+            <para>
+                Этот бэкэнд использует базу данных SQLite 3 и требует расширения <code>pdo_sqlite</code>. Файл кэша, записанный расширением SQLite 2 из <acronym>PHP</acronym> 5, прочитать нельзя: удалите его, бэкэнд создаст новый файл базы данных.
+            </para>
+        </note>
         <para>
             Доступные опции:
         </para>
@@ -273,84 +279,6 @@
             не поддерживаются, то же самое и с аргументом
             "doNotTestCacheValidity=true".
         </para>
-        <para>
-            Нет специальных опций для этого бэкэнда.
-        </para>
-    </sect2>
-    <sect2 id="zend.cache.backends.xcache">
-        <title>Zend_Cache_Backend_Xcache</title>
-        <para>
-            Этот бэкэнд хранит записи кэша в совместно используемой
-            памяти через расширение
-            <ulink url="http://xcache.lighttpd.net/">XCache</ulink>, которое
-            должно быть установлено для использования данного бэкэнда.
-        </para>
-        <para>
-            Будьте осторожны: на данный момент теги для этого бэкэнда
-            не поддерживаются, то же самое и с аргументом
-            "doNotTestCacheValidity=true".
-        </para>
-        <para>
-            Доступные опции:
-        </para>
-        <table id="zend.cache.backends.xcache.table">
-            <title>Опции Zend_Cache_Backend_Xcache</title>
-            <tgroup cols="4">
-                 <thead>
-                     <row>
-                         <entry>Опция</entry>
-                         <entry>Тип данных</entry>
-                         <entry>Значение по умолчанию</entry>
-                         <entry>Описание</entry>
-                     </row>
-                 </thead>
-                 <tbody>
-                      <row>
-                          <entry><emphasis>user</emphasis></entry>
-                          <entry><type>String</type></entry>
-                          <entry><constant>NULL</constant></entry>
-                          <entry>
-                              <filename>xcache.admin.user</filename>,
-                              необходима для метода
-                              <methodname>clean()</methodname>
-                          </entry>
-                      </row>
-                      <row>
-                          <entry><emphasis>password</emphasis></entry>
-                          <entry><type>String</type></entry>
-                          <entry><constant>NULL</constant></entry>
-                          <entry>
-                              <filename>xcache.admin.pass</filename> - пароль
-                              в незашифрованном виде,
-                              необходим для метода
-                              <methodname>clean()</methodname>
-                          </entry>
-                      </row>
-                  </tbody>
-              </tgroup>
-          </table>
-    </sect2>
-    <sect2 id="zend.cache.backends.platform">
-        <title>Zend_Cache_Backend_ZendPlatform</title>
-        <para>
-            Этот бэкэнд использует <acronym>API</acronym>
-            <ulink url="http://www.zend.com/products/platform">Zend
-            Platform</ulink> для кэширования контента. Естетственно,
-            использование этого бэкэнда требует наличия установленного Zend
-            Platform.
-        </para>
-        <para>
-            Этот бэкэнд поддерживает теги, но не поддерживает режим очищения
-            <constant>CLEANING_MODE_NOT_MATCHING_TAG</constant>.
-        </para>
-        <para>
-            Указывайте этот бэкэнд, используя разделитель слов '-', '.', ' ',
-            или '_' между словами 'Zend' и 'Platform', когда используете метод
-            <methodname>Zend_Cache::factory()</methodname>:
-        </para>
-        <programlisting language="php"><![CDATA[
-$cache = Zend_Cache::factory('Core', 'Zend Platform');
-]]></programlisting>
         <para>
             Нет специальных опций для этого бэкэнда.
         </para>

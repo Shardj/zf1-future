@@ -127,6 +127,10 @@ $mail = new Zend_Mail_Storage_Maildir(array('dirname' =>
 ]]></programlisting>
 
         <para>
+            Die Nachrichten eines Maildir-Ordners werden in der Reihenfolge ihrer Dateinamen nummeriert, die mit dem Zustellzeitpunkt beginnen.
+        </para>
+
+        <para>
             Beide Konstruktoren werfen eine <classname>Zend_Mail_Exception</classname> Ausnahme
             wenn der Speicher nicht gelesen werden kann.
         </para>

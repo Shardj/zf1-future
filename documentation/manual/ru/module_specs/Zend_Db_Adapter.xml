@@ -1970,6 +1970,12 @@ $result = $db->getConnection()->exec('DROP TABLE bugs');
                         http://www.php.net/manual/en/ref.pdo-dblib.connection.php</ulink>.
                     </para>
                 </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> со смещением использует конструкцию <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code>, для которой нужен <acronym>SQL</acronym> Server 2012 или новее. Запрос без <code>ORDER BY</code> для этого оборачивается в подзапрос, поэтому его столбцы должны иметь уникальные имена. Ограничение без смещения использует <code>TOP</code>.
+                    </para>
+                </listitem>
             </itemizedlist>
         </sect3>
 

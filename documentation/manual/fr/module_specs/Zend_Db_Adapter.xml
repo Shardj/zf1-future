@@ -1989,6 +1989,12 @@ if (!is_null($version)) {
                         Client version 9.00.3042.00.
                     </para>
                 </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> avec un décalage utilise la clause <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code>, qui nécessite <acronym>SQL</acronym> Server 2012 ou une version ultérieure. Une requête sans <code>ORDER BY</code> est pour cela enveloppée dans une sous-requête ; ses colonnes doivent donc avoir des noms uniques. Une limite sans décalage utilise <code>TOP</code>.
+                    </para>
+                </listitem>
             </itemizedlist>
         </sect3>
 
@@ -2069,6 +2075,12 @@ if (!is_null($version)) {
                         url="http://www.php.net/manual/en/ref.pdo-dblib.connection.php">
                         http://www.php.net/manual/en/ref.pdo-dblib.connection.php</ulink> pour plus
                         d'informations sur les DSN pour ce driver.
+                    </para>
+                </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> avec un décalage utilise la clause <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code>, qui nécessite <acronym>SQL</acronym> Server 2012 ou une version ultérieure. Une requête sans <code>ORDER BY</code> est pour cela enveloppée dans une sous-requête ; ses colonnes doivent donc avoir des noms uniques. Une limite sans décalage utilise <code>TOP</code>.
                     </para>
                 </listitem>
             </itemizedlist>

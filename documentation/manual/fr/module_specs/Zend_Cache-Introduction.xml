@@ -57,7 +57,7 @@ $cache = Zend_Cache::factory('Core',
         <title>Frontends et Backends constitués de plusieurs mots</title>
         <para>
             Certains frontends et backends sont nommés en utilisant plusieurs mots, comme
-            "ZendPlatform". En les spécifiant à la fabrique, séparez les en utilisant
+            "TwoLevels". En les spécifiant à la fabrique, séparez les en utilisant
             un séparateur de mot, comme l'espace (" "), le tiret ("-") ou le point (".").
         </para>
     </note>

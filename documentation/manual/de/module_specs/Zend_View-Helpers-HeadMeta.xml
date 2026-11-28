@@ -162,6 +162,10 @@ $this->headMeta()->setCharset('UTF-8'); // Sieht aus wie <meta charset="UTF-8">
 ]]></programlisting>
 
         <para>
+            Bei einem <acronym>HTML</acronym>5-Doctype löst ein Meta-Element ohne Inhalt, außer dem Zeichensatz, eine <constant>E_USER_NOTICE</constant> aus; das Element wird trotzdem ausgegeben.
+        </para>
+
+        <para>
             Als letztes Beispiel, ein einfacher Weg um eine kurze Nachricht anzuzeigen bevor mit
             Hilfe eines "Meta Refreshes" weitergeleitet wird:
         </para>

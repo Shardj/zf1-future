@@ -123,6 +123,10 @@ var_dump($currency->getName('EUR'));
             <methodname>removeCache()</methodname>.
         </para>
 
+        <para>
+            <methodname>clearCache()</methodname> nimmt optional ein Tag entgegen. Bei einem Cache-Backend, das Tags unterstützt, werden nur die Einträge mit diesem Tag gelöscht, standardmäßig die mit dem Tag <code>Zend_Locale</code>; ein Backend ohne Tags wird immer vollständig geleert.
+        </para>
+
         <example id="zend.currency.additional.cache.example">
             <title>Währungen cachen</title>
 

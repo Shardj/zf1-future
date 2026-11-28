@@ -88,6 +88,12 @@
         <para>
             هذه الـ backend تقوم بحفظ الـ cache records فى قاعدة بيانات SQLite.
         </para>
+
+        <note>
+            <para>
+                يستخدم هذا الـ backend قاعدة بيانات SQLite 3 ويتطلب الامتداد <code>pdo_sqlite</code>. لا يمكن قراءة ملف cache كُتب بامتداد SQLite 2 الخاص بـ <acronym>PHP</acronym> 5: احذفه وسينشئ الـ backend ملف قاعدة بيانات جديدًا.
+            </para>
+        </note>
         <para>
             الـ options المتوفرة:
         </para>

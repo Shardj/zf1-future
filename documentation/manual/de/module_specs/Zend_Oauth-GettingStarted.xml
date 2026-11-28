@@ -216,6 +216,10 @@ if (isset($data->text)) {
 echo $result;
 ]]></programlisting>
 
+        <para>
+            <methodname>getHttpClient()</methodname> nimmt als weitere, optionale Argumente den <acronym>URI</acronym>, die Konfiguration des <acronym>HTTP</acronym>-Clients und einen Schalter entgegen. Mit <constant>FALSE</constant> als viertem Argument werden auch die Anfrageparameter in den <code>Authorization</code>-Header geschrieben; standardmäßig enthält er nur die OAuth-Parameter.
+        </para>
+
     <para>
         Als Notiz zum eigenen Client, kann dieser an den meisten Services von Zend Framework
         übergeben werden, oder an andere Klassen welche <classname>Zend_Http_Client</classname>

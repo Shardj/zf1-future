@@ -2103,6 +2103,12 @@ if (!is_null($version)) {
                         Client - wersja 9.00.3042.00.
                     </para>
                 </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> z przesunięciem używa klauzuli <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code>, która wymaga <acronym>SQL</acronym> Server 2012 lub nowszego. Zapytanie bez klauzuli <code>ORDER BY</code> jest w tym celu opakowywane w podzapytanie, więc jego kolumny muszą mieć unikalne nazwy. Limit bez przesunięcia używa <code>TOP</code>.
+                    </para>
+                </listitem>
             </itemizedlist>
         </sect3>
 
@@ -2188,6 +2194,12 @@ if (!is_null($version)) {
                         używanymi przez ten sterownik pod adresem
                         <ulink url="http://www.php.net/manual/en/ref.pdo-dblib.connection.php">
                         http://www.php.net/manual/en/ref.pdo-dblib.connection.php</ulink>
+                    </para>
+                </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> z przesunięciem używa klauzuli <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code>, która wymaga <acronym>SQL</acronym> Server 2012 lub nowszego. Zapytanie bez klauzuli <code>ORDER BY</code> jest w tym celu opakowywane w podzapytanie, więc jego kolumny muszą mieć unikalne nazwy. Limit bez przesunięcia używa <code>TOP</code>.
                     </para>
                 </listitem>
             </itemizedlist>

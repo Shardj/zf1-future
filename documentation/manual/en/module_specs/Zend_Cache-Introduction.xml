@@ -54,7 +54,7 @@ $cache = Zend_Cache::factory('Core',
 
         <para>
             Some frontends and backends are named using multiple words, such
-            as 'ZendPlatform'. When specifying them to the factory, separate
+            as 'TwoLevels'. When specifying them to the factory, separate
             them using a word separator, such as a space (' '), hyphen
             ('-'), or period ('.').
         </para>

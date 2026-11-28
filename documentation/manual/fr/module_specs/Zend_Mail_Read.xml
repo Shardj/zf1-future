@@ -127,6 +127,10 @@ $mail =
 ]]></programlisting>
 
         <para>
+            Les messages d'un dossier Maildir sont numérotés dans l'ordre de leurs noms de fichier, qui commencent par l'heure de distribution.
+        </para>
+
+        <para>
             Ces deux constructeurs lèvent une exception
             <classname>Zend_Mail_Exception</classname> si le stockage ne peut pas être lu.
         </para>

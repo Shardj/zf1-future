@@ -88,6 +88,12 @@
         <para>
             Deze backend slaat cache records op in een SQLite database.
         </para>
+
+        <note>
+            <para>
+                Deze backend gebruikt een SQLite 3-database en vereist de extensie <code>pdo_sqlite</code>. Een cachebestand dat met de SQLite 2-extensie van <acronym>PHP</acronym> 5 is geschreven, kan niet worden gelezen: verwijder het, de backend maakt een nieuw databasebestand aan.
+            </para>
+        </note>
         <para>
             Beschikbare opties zijn :
         </para>
