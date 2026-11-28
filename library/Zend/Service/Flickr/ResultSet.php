@@ -92,6 +92,7 @@ class Zend_Service_Flickr_ResultSet implements SeekableIterator
 
         $xpath = new DOMXPath($dom);
 
+        /** @var DOMElement $photos */
         $photos = $xpath->query('//photos')->item(0);
 
         $page    = $photos->getAttribute('page');

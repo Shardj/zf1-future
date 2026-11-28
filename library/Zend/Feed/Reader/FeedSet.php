@@ -62,6 +62,7 @@ class Zend_Feed_Reader_FeedSet extends ArrayObject
      */
     public function addLinks(DOMNodeList $links, $uri)
     {
+        /** @var DOMElement $link the list holds <link> elements */
         foreach ($links as $link) {
             if (strtolower($link->getAttribute('rel')) !== 'alternate'
                 || !$link->getAttribute('type') || !$link->getAttribute('href')) {

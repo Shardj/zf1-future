@@ -20,10 +20,15 @@
  */
 
 /**
+ * The registry of the framework, Zend_Tool_Framework_Registry, has more than this interface declares;
+ * the providers use these members too:
+ *
+ * @method Zend_Tool_Framework_Client_Config getConfig()
+ * @method Zend_Tool_Framework_Client_Storage getStorage()
+ * @property-read Zend_Tool_Framework_Client_Response $response
+ *
  * @category   Zend
  * @package    Zend_Tool
- * @copyright  Copyright (c) 2005-2015 Zend Technologies USA Inc. (http://www.zend.com)
- * @license    http://framework.zend.com/license/new-bsd     New BSD License
  */
 interface Zend_Tool_Framework_Registry_Interface
 {

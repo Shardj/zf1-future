@@ -1046,12 +1046,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Feed/Reader/Extension/Atom/Entry.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method DOMNode::getAttribute().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Extension/Podcast/Feed.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Binary operation "+" between string and 0 results in an error.',
 	'identifier' => 'binaryOp.invalid',
 	'count' => 1,
@@ -1098,12 +1092,6 @@ $ignoreErrors[] = [
 	'identifier' => 'return.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Feed/Reader/Feed/Rss.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method DOMNameSpaceNode|DOMNode::getAttribute().',
-	'identifier' => 'method.notFound',
-	'count' => 11,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/FeedSet.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Cannot cast tidy to string.',
@@ -2876,21 +2864,9 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Service/Console/Command/ParameterSource/Env.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method DOMNameSpaceNode|DOMNode::getAttribute().',
-	'identifier' => 'method.notFound',
-	'count' => 5,
-	'path' => __DIR__ . '/library/Zend/Service/Flickr.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Foreach value variable $extra is never read.',
 	'identifier' => 'foreach.unusedValue',
 	'count' => 3,
-	'path' => __DIR__ . '/library/Zend/Service/Flickr.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $image of class Zend_Service_Flickr_Image constructor expects DOMElement, DOMNameSpaceNode|DOMNode given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Service/Flickr.php',
 ];
 $ignoreErrors[] = [
@@ -2906,21 +2882,9 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Service/Flickr.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property DOMNameSpaceNode|DOMNode::$name.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Service/Flickr/Result.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property DOMNameSpaceNode|DOMNode::$value.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Service/Flickr/Result.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method DOMNameSpaceNode|DOMNode::getAttribute().',
-	'identifier' => 'method.notFound',
-	'count' => 4,
+	'rawMessage' => 'Binary operation "-" between string and 1 results in an error.',
+	'identifier' => 'binaryOp.invalid',
+	'count' => 2,
 	'path' => __DIR__ . '/library/Zend/Service/Flickr/ResultSet.php',
 ];
 $ignoreErrors[] = [
@@ -2952,12 +2916,6 @@ $ignoreErrors[] = [
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Service/Rackspace/Servers.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method DOMNode::getAttribute().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Service/ShortUrl/TinyUrlCom.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Call to function is_null() with mixed will always evaluate to false.',
@@ -3272,12 +3230,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/TimeSync/Protocol.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Framework_Registry_Interface::getConfig().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Tool/DatabaseSchemaProvider.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $client of method Zend_Tool_Framework_Client_Interactive_InputHandler::setClient() expects Zend_Tool_Framework_Client_Interactive_InputInterface, $this(Zend_Tool_Framework_Client_Abstract) given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -3350,12 +3302,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Tool/Framework/Registry.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Framework_Registry_Interface::getConfig().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Tool/Framework/System/Provider/Config.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Comparison operation "==" between *NEVER* and int<1, max> results in an error.',
 	'identifier' => 'equal.invalid',
 	'count' => 1,
@@ -3366,12 +3312,6 @@ $ignoreErrors[] = [
 	'identifier' => 'argument.type',
 	'count' => 2,
 	'path' => __DIR__ . '/library/Zend/Tool/Framework/System/Provider/Manifest.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Tool_Framework_Registry_Interface::$response.',
-	'identifier' => 'property.notFound',
-	'count' => 4,
-	'path' => __DIR__ . '/library/Zend/Tool/Framework/System/Provider/Version.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Tool_Project_Context_Content_Engine::getContent() should return false but returns mixed.',
@@ -3530,12 +3470,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Profile/Resource/SearchConstraints.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Framework_Registry_Interface::getStorage().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/Abstract.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Cannot call method getPath() on string|Zend_Tool_Project_Context_Interface.',
 	'identifier' => 'method.nonObject',
 	'count' => 1,
@@ -3594,12 +3528,6 @@ $ignoreErrors[] = [
 	'identifier' => 'if.alwaysFalse',
 	'count' => 3,
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/Model.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Framework_Registry_Interface::getStorage().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/Project.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'PHPDoc tag @var above a method has no effect.',
@@ -4020,12 +3948,6 @@ $ignoreErrors[] = [
 	'identifier' => 'assign.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Wildfire/Plugin/FirePhp.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property DOMNode::$entities.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Xml/Security.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_XmlRpc_Generator_GeneratorAbstract::_init().',

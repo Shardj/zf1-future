@@ -93,12 +93,14 @@ class Zend_Feed_Reader_Extension_Podcast_Feed extends Zend_Feed_Reader_Extension
         $categories = [];
 
         if ($categoryList->length > 0) {
+            /** @var DOMElement $node */
             foreach ($categoryList as $node) {
                 $children = null;
 
                 if ($node->childNodes->length > 0) {
                     $children = [];
 
+                    /** @var DOMElement $childNode */
                     foreach ($node->childNodes as $childNode) {
                         if (!($childNode instanceof DOMText)) {
                             $children[$childNode->getAttribute('text')] = null;
