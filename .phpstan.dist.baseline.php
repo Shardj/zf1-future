@@ -8,6 +8,18 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Acl.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $ruleTypeOnePrivilege is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Acl.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $ruleTypeOnePrivilege is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Acl.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_Loader_PluginLoader_Interface::getPaths().',
 	'identifier' => 'method.notFound',
 	'count' => 1,
@@ -28,6 +40,12 @@ $ignoreErrors[] = [
 $ignoreErrors[] = [
 	'rawMessage' => 'Access to an undefined property Zend_Application_Bootstrap_Bootstrapper::$frontController.',
 	'identifier' => 'property.notFound',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Application/Resource/Frontcontroller.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $bootstrap is never read.',
+	'identifier' => 'assign.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Application/Resource/Frontcontroller.php',
 ];
@@ -78,6 +96,24 @@ $ignoreErrors[] = [
 	'identifier' => 'return.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Application/Resource/View.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Offset \'code\' of array assigned to variable $result is never read before being overwritten.',
+	'identifier' => 'array.offsetOverwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Auth/Adapter/Digest.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Offset $messages[1] is assigned value \'\' but it already has that value.',
+	'identifier' => 'assign.redundant',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Auth/Adapter/Ldap.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to $messages[0] is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Auth/Adapter/Ldap.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Auth_Adapter_OpenId::$_response (Zend_Controller_Response_Abstract) does not accept string.',
@@ -212,6 +248,24 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Cache/Backend.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Variable $data is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Cache/Backend/Apc.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $data is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Cache/Backend/Libmemcached.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $data is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Cache/Backend/Memcached.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_Cache_Backend_ExtendedInterface::___expire().',
 	'identifier' => 'method.notFound',
 	'count' => 1,
@@ -284,6 +338,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Cache/Frontend/Output.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Foreach key variable $key is never read.',
+	'identifier' => 'foreach.unusedKey',
+	'count' => 2,
+	'path' => __DIR__ . '/library/Zend/Cache/Frontend/Page.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $flag of function ob_implicit_flush expects int, false given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -324,6 +384,12 @@ $ignoreErrors[] = [
 	'identifier' => 'method.nonObject',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/CodeGenerator/Php/Property.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $constName is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/CodeGenerator/Php/Property/DefaultValue.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_Controller_Dispatcher_Interface::getPathDelimiter().',
@@ -536,6 +602,18 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Crypt/Rsa.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Variable $result is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Crypt/Rsa.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Call to function is_array() with mixed will always evaluate to false.',
+	'identifier' => 'function.impossibleType',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Currency.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #3 $subject of function str_replace expects array<string>|string, float|int given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -614,10 +692,40 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Date.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $tmpdate is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Date.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Binary operation "+" between string and float results in an error.',
 	'identifier' => 'binaryOp.invalid',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Date/DateObject.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value of variable $numday after ++ is never read.',
+	'identifier' => 'preInc.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Date/DateObject.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Call to function array_key_exists() with \'autoQuoteIdentifiers\' and array{caseFolding: mixed, autoQuoteIdentifiers: mixed, fetchMode: mixed, ...} will always evaluate to true.',
+	'identifier' => 'function.alreadyNarrowedType',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Db/Adapter/Abstract.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Call to function array_key_exists() with \'caseFolding\' and array{caseFolding: mixed, autoQuoteIdentifiers: mixed, fetchMode: mixed, ...} will always evaluate to true.',
+	'identifier' => 'function.alreadyNarrowedType',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Db/Adapter/Abstract.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Call to function array_key_exists() with \'fetchMode\' and array{caseFolding: mixed, autoQuoteIdentifiers: mixed, fetchMode: mixed, ...} will always evaluate to true.',
+	'identifier' => 'function.alreadyNarrowedType',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Db/Adapter/Abstract.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Constant DB2_I5_NAMING_OFF not found.',
@@ -628,12 +736,6 @@ $ignoreErrors[] = [
 $ignoreErrors[] = [
 	'rawMessage' => 'Constant DB2_I5_NAMING_ON not found.',
 	'identifier' => 'constant.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Db/Adapter/Db2.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $value of function db2_autocommit expects 0|1, int given.',
-	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Db/Adapter/Db2.php',
 ];
@@ -668,6 +770,18 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Db/Statement.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $retval is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Db/Statement/Db2.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $stmt is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Db/Statement/Mysqli.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_Db_Adapter_Abstract::_getExecuteMode().',
 	'identifier' => 'method.notFound',
 	'count' => 1,
@@ -690,6 +804,18 @@ $ignoreErrors[] = [
 	'identifier' => 'return.void',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Db/Table/Row/Abstract.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $javascript is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Dojo/BuildLayer.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $onLoadActions is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Dojo/BuildLayer.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Dojo_Form_DisplayGroup::setView() should return Zend_Dojo_Form_DisplayGroup but returns Zend_Form_DisplayGroup.',
@@ -737,6 +863,12 @@ $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #3 $subject of function str_replace expects array<string>|string, int given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Dojo/View/Helper/Slider.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $dijit is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 2,
 	'path' => __DIR__ . '/library/Zend/Dojo/View/Helper/Slider.php',
 ];
 $ignoreErrors[] = [
@@ -812,10 +944,16 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Feed/Element.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Constructor of class Zend_Feed_Entry_Abstract has an unused parameter $uri.',
-	'identifier' => 'constructor.unusedParameter',
+	'rawMessage' => 'Value assigned to variable $elt is never read.',
+	'identifier' => 'assign.unused',
 	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Entry/Abstract.php',
+	'path' => __DIR__ . '/library/Zend/Feed/Element.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $attr is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Feed/Element.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Access to an undefined property Zend_Http_Client::$responseBody.',
@@ -875,6 +1013,12 @@ $ignoreErrors[] = [
 	'rawMessage' => 'Right side of || is always false.',
 	'identifier' => 'booleanOr.rightAlwaysFalse',
 	'count' => 3,
+	'path' => __DIR__ . '/library/Zend/Feed/Reader.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $type is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Feed/Reader.php',
 ];
 $ignoreErrors[] = [
@@ -956,6 +1100,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Feed/Reader/Feed/Rss.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Call to an undefined method DOMNameSpaceNode|DOMNode::getAttribute().',
+	'identifier' => 'method.notFound',
+	'count' => 11,
+	'path' => __DIR__ . '/library/Zend/Feed/Reader/FeedSet.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Cannot cast tidy to string.',
 	'identifier' => 'cast.string',
 	'count' => 1,
@@ -986,6 +1136,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/File/ClassFileLocator.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Variable $line is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 2,
+	'path' => __DIR__ . '/library/Zend/File/ClassFileLocator.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Variable $saveNamespace might not be defined.',
 	'identifier' => 'variable.undefined',
 	'count' => 1,
@@ -1000,6 +1156,12 @@ $ignoreErrors[] = [
 $ignoreErrors[] = [
 	'rawMessage' => 'Call to function is_int() with int will always evaluate to true.',
 	'identifier' => 'function.alreadyNarrowedType',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/File/Transfer/Adapter/Abstract.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Foreach key variable $key is never read before being overwritten.',
+	'identifier' => 'foreach.keyOverwritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/File/Transfer/Adapter/Abstract.php',
 ];
@@ -1030,6 +1192,12 @@ $ignoreErrors[] = [
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #3 $locale of static method Zend_Locale::getTranslation() expects string|Zend_Locale|null, array given.',
 	'identifier' => 'argument.type',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Filter/Boolean.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $type is never read.',
+	'identifier' => 'assign.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Filter/Boolean.php',
 ];
@@ -1088,14 +1256,44 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Filter/Input.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $type is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Filter/Null.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $fullMatch is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Filter/RealPath.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_Loader_PluginLoader_Interface::getPaths().',
 	'identifier' => 'method.notFound',
 	'count' => 2,
 	'path' => __DIR__ . '/library/Zend/Form.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Foreach key variable $key is never read before being overwritten.',
+	'identifier' => 'foreach.keyOverwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Form.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Foreach key variable $name is never read before being overwritten.',
+	'identifier' => 'foreach.keyOverwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Form.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $decorator of method Zend_Form::addDecorator() expects string|Zend_Form_Decorator_Interface, array<string, string|Zend_Form_Decorator_Interface> given.',
 	'identifier' => 'argument.type',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Form.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $enctype is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Form.php',
 ];
@@ -1118,10 +1316,40 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Form/DisplayGroup.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Http_Client_Adapter_Interface::setOutputStream().',
-	'identifier' => 'method.notFound',
+	'rawMessage' => 'Parameter #1 $stream of method Zend_Http_Client_Adapter_Stream::setOutputStream() expects resource, null given.',
+	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Http/Client.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Parameter #3 $value of function curl_setopt expects array<int, string>, array given.',
+	'identifier' => 'argument.type',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Http/Client/Adapter/Curl.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $host is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Http/Client/Adapter/Test.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $name is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Http/Cookie.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $value is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Http/Cookie.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $server is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Http/UserAgent.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Variable $path might not be defined.',
@@ -1142,22 +1370,34 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Http/UserAgent/AbstractDevice.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Offset \'browser_name\' on array{others: array{full: non-falsy-string, detail?: non-empty-list<array{non-falsy-string, string, string}>}, user_agent: string, product_name: string, browser_name: string, product_version?: non-falsy-string, browser_version?: string, comment?: array{full: string, detail: non-empty-list<string>}, compatibility_flag?: string, ...} in isset() always exists and is not nullable.',
+	'rawMessage' => 'Offset \'others\' on array{others: array{full: non-falsy-string, detail?: non-empty-list<array{mixed, mixed, mixed}>}, user_agent: string, product_name: string, browser_name: mixed, product_version?: non-falsy-string, browser_version?: mixed, comment?: array{full: string, detail: non-empty-list<string>}, compatibility_flag?: string, ...} in isset() always exists and is not nullable.',
 	'identifier' => 'isset.offset',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Http/UserAgent/AbstractDevice.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Offset \'others\' on array{others: array{full: non-falsy-string, detail?: non-empty-list<array{non-falsy-string, string, string}>}, user_agent: string, product_name: string, browser_name: string, product_version?: non-falsy-string, browser_version?: string, comment?: array{full: string, detail: non-empty-list<string>}, compatibility_flag?: string, ...} in isset() always exists and is not nullable.',
-	'identifier' => 'isset.offset',
+	'rawMessage' => 'Value assigned to $server[\'os\'] is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Http/UserAgent/AbstractDevice.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Offset 2 on array{non-falsy-string, string, string} in isset() always exists and is not nullable.',
-	'identifier' => 'isset.offset',
+	'rawMessage' => 'Value assigned to $server[\'os\'] is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 2,
+	'path' => __DIR__ . '/library/Zend/Http/UserAgent/AbstractDevice.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $last is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Http/UserAgent/AbstractDevice.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $return is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 3,
+	'path' => __DIR__ . '/library/Zend/Http/UserAgent/Mobile.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #2 $assoc of function json_decode expects bool|null, int given.',
@@ -1176,6 +1416,24 @@ $ignoreErrors[] = [
 	'identifier' => 'parameterByRef.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Json.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $name is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Json/Server/Smd/Service.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $paramInfo is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Json/Server/Smd/Service.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $inflector is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Layout.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Cannot call method setLayoutActionHelper() on array|Zend_Controller_Plugin_Abstract|false.',
@@ -1232,7 +1490,13 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Ldap/Collection/Iterator/Default.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $array of function implode expects array<string>, array<int, array|int|string> given.',
+	'rawMessage' => 'Value assigned to variable $offset is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Ldap/Converter.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Parameter #1 $str of function strtolower expects string, null given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Ldap/Dn.php',
@@ -1334,8 +1598,20 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Loader/StandardAutoloader.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Offset 0 of array assigned to variable $value is never read.',
+	'identifier' => 'array.unusedOffset',
+	'count' => 2,
+	'path' => __DIR__ . '/library/Zend/Locale/Data.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Static property Zend_Locale_Data::$_list is never read, only written.',
 	'identifier' => 'property.onlyWritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Locale/Data.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $temp is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Locale/Data.php',
 ];
@@ -1349,6 +1625,12 @@ $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $number of function number_format expects float, string given.',
 	'identifier' => 'argument.type',
 	'count' => 2,
+	'path' => __DIR__ . '/library/Zend/Locale/Math.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $digitsBeforeDot is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Locale/Math.php',
 ];
 $ignoreErrors[] = [
@@ -1488,6 +1770,12 @@ $ignoreErrors[] = [
 	'identifier' => 'method.childReturnType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Mail/Storage/Maildir.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Offset \'end\' of array assigned to variable $messagePos is never read before being overwritten.',
+	'identifier' => 'array.offsetOverwritten',
+	'count' => 2,
+	'path' => __DIR__ . '/library/Zend/Mail/Storage/Mbox.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Return type (Zend_Mail_Message_File) of method Zend_Mail_Storage_Mbox::getMessage() should be compatible with return type (Zend_Mail_Message) of method Zend_Mail_Storage_Abstract::getMessage()',
@@ -1634,6 +1922,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Oauth/Client.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $query is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Oauth/Client.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_Oauth_Http::_attemptRequest().',
 	'identifier' => 'method.notFound',
 	'count' => 1,
@@ -1670,6 +1964,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/OpenId.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Variable $query is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/OpenId.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Binary operation "+" between int<1, max> and string results in an error.',
 	'identifier' => 'binaryOp.invalid',
 	'count' => 1,
@@ -1678,6 +1978,24 @@ $ignoreErrors[] = [
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #3 $recursive of function mkdir expects bool, int given.',
 	'identifier' => 'argument.type',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/OpenId/Consumer/Storage/File.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $expires is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/OpenId/Consumer/Storage/File.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $macFunc is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/OpenId/Consumer/Storage/File.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $secret is never read.',
+	'identifier' => 'variable.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/OpenId/Consumer/Storage/File.php',
 ];
@@ -1694,8 +2012,26 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/OpenId/Provider/Storage/File.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Variable $storedPassword is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 2,
+	'path' => __DIR__ . '/library/Zend/OpenId/Provider/Storage/File.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $trusted is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 2,
+	'path' => __DIR__ . '/library/Zend/OpenId/Provider/Storage/File.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Paginator::$_pages (array) does not accept stdClass.',
 	'identifier' => 'assign.propertyType',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Paginator.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Switch condition comparison between *NEVER* and \'null\' is always false.',
+	'identifier' => 'switch.alwaysFalse',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Paginator.php',
 ];
@@ -1754,6 +2090,18 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Pdf.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Switch condition comparison between 0|0.0|\'\'|\'0\'|array{}|false|null and false is always true.',
+	'identifier' => 'switch.alwaysTrue',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Pdf.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value of variable $revisions after ++ is never read.',
+	'identifier' => 'postInc.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Pdf.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$Rect.',
 	'identifier' => 'property.notFound',
 	'count' => 1,
@@ -1808,12 +2156,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Pdf/Canvas/Abstract.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Variable $endAngle might not be defined.',
-	'identifier' => 'variable.undefined',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Canvas/Abstract.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter $box of method Zend_Pdf_Canvas_Interface::drawLayoutBox() has invalid type Zend_Pdf_Element_LayoutBox.',
 	'identifier' => 'class.notFound',
 	'count' => 1,
@@ -1850,13 +2192,7 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Pdf/Destination/Named.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'ArrayObject<*NEVER*, *NEVER*> does not accept Zend_Pdf_Element.',
-	'identifier' => 'offsetAssign.valueType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Element/Array.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Pdf_Element_Array::$items (array) does not accept ArrayObject<*NEVER*, *NEVER*>.',
+	'rawMessage' => 'Property Zend_Pdf_Element_Array::$items (array) does not accept ArrayObject<*NEVER*, Zend_Pdf_Element>.',
 	'identifier' => 'assign.propertyType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Pdf/Element/Array.php',
@@ -1870,6 +2206,18 @@ $ignoreErrors[] = [
 $ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_Pdf_Element::length().',
 	'identifier' => 'method.notFound',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Pdf/Element/Object/Stream.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $streamDictionary is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Pdf/Element/Object/Stream.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $streamValue is never read.',
+	'identifier' => 'variable.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Pdf/Element/Object/Stream.php',
 ];
@@ -2042,6 +2390,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Queue/Adapter/Array.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $timeout is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Queue/Adapter/Array.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $prefix of function uniqid expects string, int<0, max> given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -2064,6 +2418,12 @@ $ignoreErrors[] = [
 	'identifier' => 'booleanAnd.rightAlwaysTrue',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Reflection/Docblock/Tag.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $lineNum is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Reflection/File.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $input of function array_splice is passed by reference, so it expects variables only.',
@@ -2114,6 +2474,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Rest/Route.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $controllerName is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Rest/Route.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $exception_handler of function set_exception_handler expects (callable(Throwable): void)|null, array{$this(Zend_Rest_Server), \'fault\'} given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -2144,6 +2510,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Search/Lucene.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $result is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Search/Lucene.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Variable $isCompound might not be defined.',
 	'identifier' => 'variable.undefined',
 	'count' => 1,
@@ -2166,6 +2538,12 @@ $ignoreErrors[] = [
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Document/OpenXml.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Foreach key variable $sheetKey is never read.',
+	'identifier' => 'foreach.unusedKey',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Search/Lucene/Document/Xlsx.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Function bitset_empty not found.',
@@ -2222,6 +2600,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentInfo.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $delFileSize is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentInfo.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #6 $isTokenized of class Zend_Search_Lucene_Field constructor expects bool, int<0, 1> given.',
 	'identifier' => 'argument.type',
 	'count' => 2,
@@ -2252,6 +2636,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/Writer.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to $mergePool[] is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/Writer.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Variable $isCompound might not be defined.',
 	'identifier' => 'variable.undefined',
 	'count' => 1,
@@ -2268,6 +2658,24 @@ $ignoreErrors[] = [
 	'identifier' => 'assign.propertyType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Query.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Foreach value variable $prevSubquery is never read.',
+	'identifier' => 'foreach.unusedValue',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Query/Boolean.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Foreach key variable $termId is never read before being overwritten.',
+	'identifier' => 'foreach.keyOverwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Query/MultiTerm.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Foreach value variable $prevTerm is never read.',
+	'identifier' => 'foreach.unusedValue',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Query/MultiTerm.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Search_Lucene_Search_Query_Phrase::$_weights is never read, only written.',
@@ -2456,6 +2864,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Service/Console/Command.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to $argvValues[$parameter->aliases[0]] is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Service/Console/Command.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Call to function is_null() with array<string, string>|string|false will always evaluate to false.',
 	'identifier' => 'function.impossibleType',
 	'count' => 1,
@@ -2468,6 +2882,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Service/Flickr.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Foreach value variable $extra is never read.',
+	'identifier' => 'foreach.unusedValue',
+	'count' => 3,
+	'path' => __DIR__ . '/library/Zend/Service/Flickr.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $image of class Zend_Service_Flickr_Image constructor expects DOMElement, DOMNameSpaceNode|DOMNode given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -2476,6 +2896,12 @@ $ignoreErrors[] = [
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $options of class Zend_Validate_Between constructor expects array|Zend_Config, int given.',
 	'identifier' => 'argument.type',
+	'count' => 3,
+	'path' => __DIR__ . '/library/Zend/Service/Flickr.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $validExtras is never read.',
+	'identifier' => 'assign.unused',
 	'count' => 3,
 	'path' => __DIR__ . '/library/Zend/Service/Flickr.php',
 ];
@@ -2558,7 +2984,7 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/CommandLine/PackageScaffolder/PackageScaffolderAbstract.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $mode of function mkdir expects int, string given.',
+	'rawMessage' => 'Parameter #2 $permissions of function mkdir expects int, string given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/CommandLine/PackageScaffolder/PackageScaffolderAbstract.php',
@@ -2600,6 +3026,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/SessionHandler.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Cannot unset property Zend_Service_WindowsAzure_Storage_Batch::$_operations because it might have hooks in a subclass.',
+	'identifier' => 'unset.possiblyHookedProperty',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Batch.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Call to function is_null() with mixed will always evaluate to false.',
 	'identifier' => 'function.impossibleType',
 	'count' => 1,
@@ -2612,10 +3044,70 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Blob.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $fileContents is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Blob.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $xmlRanges is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Blob.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Cannot unset property Zend_Service_WindowsAzure_Storage_Blob_Stream::$_storageClient because it might have hooks in a subclass.',
+	'identifier' => 'unset.possiblyHookedProperty',
+	'count' => 3,
+	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Blob/Stream.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to $stat[\'ctime\'] is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Blob/Stream.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to $stat[\'mode\'] is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Blob/Stream.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to $stat[\'mtime\'] is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Blob/Stream.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to $stat[\'size\'] is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Blob/Stream.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Call to function is_null() with string will always evaluate to false.',
 	'identifier' => 'function.impossibleType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Queue.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to $headers[\'Content-Length\'] is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Table.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to $headers[\'Content-Type\'] is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Table.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to $headers[\'If-Match\'] is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 2,
+	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Storage/Table.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $callback of function set_error_handler expects (callable(int, string, string, int, array): bool)|null, array{\'Zend_Session…\', \'handleSessionStartE…\'} given.',
@@ -2666,6 +3158,24 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Soap/Server.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Instanceof between mixed and DOMDocumentFragment will always evaluate to false.',
+	'identifier' => 'instanceof.alwaysFalse',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Soap/Wsdl.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Instanceof between mixed and DOMElement will always evaluate to false.',
+	'identifier' => 'instanceof.alwaysFalse',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Soap/Wsdl.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $dom is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Soap/Wsdl.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Call to method get() on an unknown class WeakRef.',
 	'identifier' => 'class.notFound',
 	'count' => 1,
@@ -2708,6 +3218,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Stdlib/SplPriorityQueue.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Variable $classList is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Tag/Cloud/Decorator/HtmlTag.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Test_DbAdapter::lastInsertId() should return string but returns false.',
 	'identifier' => 'return.type',
 	'count' => 1,
@@ -2732,12 +3248,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Test/DbStatement.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to sscanf contains 11 placeholders, 7 values given.',
-	'identifier' => 'argument.sscanf',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Text/Figlet.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Variable $lastSpace might not be defined.',
 	'identifier' => 'variable.undefined',
 	'count' => 2,
@@ -2748,12 +3258,6 @@ $ignoreErrors[] = [
 	'identifier' => 'variable.undefined',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Text/Table.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $input of function array_sum expects an array of values castable to number, array given.',
-	'identifier' => 'argument.type',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Text/Table/Row.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Right side of && is always true.',
@@ -2888,6 +3392,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Filesystem/Abstract.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getName().',
+	'identifier' => 'method.notFound',
+	'count' => 3,
+	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/AbstractClassFile.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getContext().',
 	'identifier' => 'method.notFound',
 	'count' => 2,
@@ -2898,6 +3408,12 @@ $ignoreErrors[] = [
 	'identifier' => 'assign.propertyType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/ActionMethod.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to $stringValues[] is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/ApplicationConfigFile.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Cannot call method exists() on string|Zend_Tool_Project_Context_Interface.',
@@ -2958,6 +3474,12 @@ $ignoreErrors[] = [
 	'identifier' => 'method.notFound',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/ViewScriptFile.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $rii is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/ZfStandardLibraryDirectory.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Tool_Project_Profile_Resource_Container::append() invoked with 2 parameters, 1 required.',
@@ -3116,6 +3638,42 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/View.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $prev is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $temp is assigned value array{} but it already has that value.',
+	'identifier' => 'assign.redundant',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_Qt::_contentElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Qt.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_Qt::_endElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Qt.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_Qt::_startElement() has an unused parameter $attrib.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Qt.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_Qt::_startElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Qt.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Translate_Adapter_Qt::$_cleared is never read, only written.',
 	'identifier' => 'property.onlyWritten',
 	'count' => 1,
@@ -3134,16 +3692,70 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Qt.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_Tbx::_contentElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Tbx.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_Tbx::_endElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Tbx.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_Tbx::_startElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Tbx.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Translate_Adapter_Tbx::$_cleared is never read, only written.',
 	'identifier' => 'property.onlyWritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Tbx.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_Xliff::_contentElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Xliff.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_Xliff::_endElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Xliff.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_Xliff::_startElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Xliff.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Translate_Adapter_Xliff::$_cleared is never read, only written.',
 	'identifier' => 'property.onlyWritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Translate/Adapter/Xliff.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_XmlTm::_contentElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/XmlTm.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_XmlTm::_endElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/XmlTm.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Method Zend_Translate_Adapter_XmlTm::_startElement() has an unused parameter $file.',
+	'identifier' => 'method.unusedParameter',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Translate/Adapter/XmlTm.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Translate_Adapter_XmlTm::$_cleared is never read, only written.',
@@ -3284,6 +3896,12 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Validate/Isbn.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $type is never read.',
+	'identifier' => 'assign.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Validate/NotEmpty.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_View_Abstract::_run() invoked with 1 parameter, 0 required.',
 	'identifier' => 'arguments.count',
 	'count' => 1,
@@ -3306,6 +3924,18 @@ $ignoreErrors[] = [
 	'identifier' => 'method.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/View/Abstract.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $content is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/View/Helper/FormButton.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Variable $checked is assigned value false but it already has that value.',
+	'identifier' => 'assign.redundant',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/View/Helper/FormCheckbox.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Result of method Zend_View_Helper_HeadMeta::offsetSet() (void) is used.',
@@ -3362,20 +3992,32 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/View/Helper/PaginationControl.php',
 ];
 $ignoreErrors[] = [
+	'rawMessage' => 'Variable $nextIndex is never read.',
+	'identifier' => 'variable.unused',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/View/Helper/Placeholder/Container/Abstract.php',
+];
+$ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_Wildfire_Channel_Interface::getProtocol().',
 	'identifier' => 'method.notFound',
 	'count' => 3,
 	'path' => __DIR__ . '/library/Zend/Wildfire/Plugin/FirePhp.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Cannot unset offset \'File\' on array{Type: string|null, Label?: mixed}.',
+	'rawMessage' => 'Cannot unset offset \'File\' on array{Type: \'DUMP\'|\'ERROR\'|\'EXCEPTION\'|\'GROUP_END\'|\'GROUP_START\'|\'INFO\'|\'LOG\'|\'TABLE\'|\'TRACE\'|\'WARN\', Label?: mixed}.',
 	'identifier' => 'unset.offset',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Wildfire/Plugin/FirePhp.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Cannot unset offset \'Line\' on array{Type: string|null, Label?: mixed}.',
+	'rawMessage' => 'Cannot unset offset \'Line\' on array{Type: \'DUMP\'|\'ERROR\'|\'EXCEPTION\'|\'GROUP_END\'|\'GROUP_START\'|\'INFO\'|\'LOG\'|\'TABLE\'|\'TRACE\'|\'WARN\', Label?: mixed}.',
 	'identifier' => 'unset.offset',
+	'count' => 1,
+	'path' => __DIR__ . '/library/Zend/Wildfire/Plugin/FirePhp.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Value assigned to variable $raw_name is never read.',
+	'identifier' => 'assign.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Wildfire/Plugin/FirePhp.php',
 ];

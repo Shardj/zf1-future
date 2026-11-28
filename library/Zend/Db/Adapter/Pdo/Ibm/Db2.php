@@ -123,7 +123,7 @@ class Zend_Db_Adapter_Pdo_Ibm_Db2
         $tabconstype    = 10;
         $colseq         = 11;
 
-        foreach ($result as $key => $row) {
+        foreach ($result as $row) {
             [$primary, $primaryPosition, $identity] = [false, null, false];
             if ($row[$tabconstype] == 'P') {
                 $primary = true;

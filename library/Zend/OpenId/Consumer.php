@@ -571,8 +571,6 @@ class Zend_OpenId_Consumer
             return true;
         }
 
-        $params = [];
-
         if ($version >= 2.0) {
             $params = [
                 'openid.ns'           => Zend_OpenId::NS_2_0,

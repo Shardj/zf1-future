@@ -134,7 +134,7 @@ abstract class Zend_TimeSync_Protocol
     {
         if (empty($this->_info) === true) {
             $this->_write($this->_prepare());
-            $timestamp = $this->_extract($this->_read());
+            $this->_extract($this->_read());
         }
 
         return $this->_info;

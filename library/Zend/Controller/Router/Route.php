@@ -594,7 +594,7 @@ class Zend_Controller_Router_Route extends Zend_Controller_Router_Route_Abstract
                     require_once 'Zend/Registry.php';
                     $locale = Zend_Registry::get('Zend_Locale');
                 } catch (Zend_Exception $e) {
-                    $locale = null;
+                    // no locale in the registry
                 }
 
                 if ($locale !== null) {

@@ -167,7 +167,7 @@ class Zend_Loader_Autoloader_Resource implements Zend_Loader_Autoloader_Interfac
             return false;
         }
 
-        $final     = array_pop($segments);
+        array_pop($segments);
         $component = $namespace;
         $lastMatch = false;
         do {

@@ -216,7 +216,7 @@ class Zend_Service_Amazon_SimpleDb extends Zend_Service_Amazon_Abstract
         }
 
         // Exception should get thrown if there's an error
-        $response = $this->_sendRequest($params);
+        $this->_sendRequest($params);
     }
 
     /**
@@ -256,7 +256,7 @@ class Zend_Service_Amazon_SimpleDb extends Zend_Service_Amazon_Abstract
             $itemIndex++;
         }
 
-        $response = $this->_sendRequest($params);
+        $this->_sendRequest($params);
     }
 
     /**
@@ -283,7 +283,7 @@ class Zend_Service_Amazon_SimpleDb extends Zend_Service_Amazon_Abstract
             }
         }
 
-        $response = $this->_sendRequest($params);
+        $this->_sendRequest($params);
 
         return true;
     }

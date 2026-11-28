@@ -89,7 +89,7 @@ class Zend_Translate_Adapter_Gettext extends Zend_Translate_Adapter {
             throw new Zend_Translate_Exception('\'' . $filename . '\' is not a gettext file');
         }
         // read revision - not supported for now
-        $input = $this->_readMOData(1);
+        $this->_readMOData(1);
 
         // number of bytes
         $input = $this->_readMOData(1);

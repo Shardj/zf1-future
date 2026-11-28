@@ -438,7 +438,7 @@ class Zend_Http_UserAgent implements Serializable
             if (!class_exists($adapter)) {
                 $loader = $this->getPluginLoader('storage');
                 $adapter = $loader->load($adapter);
-                $loader = $this->getPluginLoader('storage');
+                $this->getPluginLoader('storage');
             }
             $options = ['browser_type' => $browser];
             if (isset($config['options'])) {

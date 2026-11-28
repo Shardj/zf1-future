@@ -127,7 +127,6 @@ final class Zend_Mail_Header_HeaderValue
         }
 
         // Determine the number of bytes in the UTF-8 character
-        $numBytes = 0;
 
         if ($byte >= 0xC2 && $byte <= 0xDF) { // 2-byte sequence
             $numBytes = 2;

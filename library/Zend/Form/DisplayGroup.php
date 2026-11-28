@@ -619,7 +619,6 @@ class Zend_Form_DisplayGroup implements Iterator,Countable
         }
         foreach ($spec as $prefix => $paths) {
             if (is_numeric($prefix) && is_array($paths)) {
-                $prefix = null;
                 if (isset($paths['prefix']) && isset($paths['path'])) {
                     $this->addPrefixPath($paths['prefix'], $paths['path']);
                 }

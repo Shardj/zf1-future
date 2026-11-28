@@ -99,7 +99,6 @@ class Zend_Service_WindowsAzure_Credentials_SharedKeyLite
 		}
 
 		// Request date
-		$requestDate = '';
 		if (isset($headers[Zend_Service_WindowsAzure_Credentials_CredentialsAbstract::PREFIX_STORAGE_HEADER . 'date'])) {
 		    $requestDate = $headers[Zend_Service_WindowsAzure_Credentials_CredentialsAbstract::PREFIX_STORAGE_HEADER . 'date'];
 		} else {

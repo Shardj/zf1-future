@@ -151,7 +151,7 @@ class Zend_Search_Lucene_Index_SegmentMerger
     {
         foreach ($this->_writer->getFieldInfos() as $fieldInfo) {
             if ($fieldInfo->isIndexed) {
-                foreach ($this->_segmentInfos as $segName => $segmentInfo) {
+                foreach ($this->_segmentInfos as $segmentInfo) {
                     if ($segmentInfo->hasDeletions()) {
                         $srcNorm = $segmentInfo->normVector($fieldInfo->name);
                         $norm    = '';
@@ -231,7 +231,7 @@ class Zend_Search_Lucene_Index_SegmentMerger
         $segmentInfoQueue = new Zend_Search_Lucene_Index_TermsPriorityQueue();
 
         $segmentStartId = 0;
-        foreach ($this->_segmentInfos as $segName => $segmentInfo) {
+        foreach ($this->_segmentInfos as $segmentInfo) {
             $segmentStartId = $segmentInfo->resetTermsStream($segmentStartId, Zend_Search_Lucene_Index_SegmentInfo::SM_MERGE_INFO);
 
             // Skip "empty" segments

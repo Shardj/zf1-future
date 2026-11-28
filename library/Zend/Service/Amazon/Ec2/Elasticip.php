@@ -79,7 +79,7 @@ class Zend_Service_Amazon_Ec2_Elasticip extends Zend_Service_Amazon_Ec2_Abstract
         $nodes  = $xpath->query('//ec2:item');
 
         $return = [];
-        foreach ($nodes as $k => $node) {
+        foreach ($nodes as $node) {
             $item = [];
             $item['publicIp']  = $xpath->evaluate('string(ec2:publicIp/text())', $node);
             $item['instanceId']   = $xpath->evaluate('string(ec2:instanceId/text())', $node);

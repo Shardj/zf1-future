@@ -152,8 +152,6 @@ class Zend_Service_LiveDocx_MailMerge extends Zend_Service_LiveDocx
         foreach ($values as $value) {
             if (is_array($value)) {
                 $method = 'multiAssocArrayToArrayOfArrayOfString';
-            } else {
-                $method = 'assocArrayToArrayOfArrayOfString';
             }
             break;
         }

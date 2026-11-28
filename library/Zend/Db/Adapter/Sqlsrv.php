@@ -487,8 +487,7 @@ class Zend_Db_Adapter_Sqlsrv extends Zend_Db_Adapter_Abstract
         }
 
         $desc = [];
-        $p    = 1;
-        foreach ($result as $key => $row) {
+        foreach ($result as $row) {
             $identity = false;
             $words    = explode(' ', $row[$type_name], 2);
             $type = $words[0];

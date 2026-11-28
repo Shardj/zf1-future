@@ -61,7 +61,6 @@ class Zend_Validate_File_IsImage extends Zend_Validate_File_MimeType
             $mimetype = $mimetype->toArray();
         }
 
-        $temp    = [];
         // http://de.wikipedia.org/wiki/Liste_von_Dateiendungen
         // http://www.iana.org/assignments/media-types/image/
         $default = [

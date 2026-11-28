@@ -43,7 +43,6 @@ class Zend_Service_WindowsAzure_RetryPolicy_NoRetry extends Zend_Service_Windows
      */
     public function execute($function, $parameters = [])
     {
-        $returnValue = null;
 
         try
         {

@@ -328,7 +328,6 @@ class Zend_Feed_Writer_Feed_FeedAbstract
     {
         if (preg_match('/^tag:(?<name>.*),(?<date>\d{4}-?\d{0,2}-?\d{0,2}):(?<specific>.*)(.*:)*$/', $id, $matches)) {
             $dvalid = false;
-            $nvalid = false;
 
             $date = $matches['date'];
             $d6 = strtotime($date);

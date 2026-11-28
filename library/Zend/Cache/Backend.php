@@ -173,7 +173,6 @@ class Zend_Cache_Backend
      */
     public function getTmpDir()
     {
-        $tmpdir = [];
         foreach ([$_ENV, $_SERVER] as $tab) {
             foreach (['TMPDIR', 'TEMP', 'TMP', 'windir', 'SystemRoot'] as $key) {
                 if (isset($tab[$key]) && is_string($tab[$key])) {

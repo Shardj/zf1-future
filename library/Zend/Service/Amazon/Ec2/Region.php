@@ -63,7 +63,7 @@ class Zend_Service_Amazon_Ec2_Region extends Zend_Service_Amazon_Ec2_Abstract
         $nodes  = $xpath->query('//ec2:item');
 
         $return = [];
-        foreach ($nodes as $k => $node) {
+        foreach ($nodes as $node) {
             $item = [];
             $item['regionName']   = $xpath->evaluate('string(ec2:regionName/text())', $node);
             $item['regionUrl']  = $xpath->evaluate('string(ec2:regionUrl/text())', $node);

@@ -90,7 +90,6 @@ class Zend_Feed_Pubsubhubbub_HttpResponse
         }
         if (!$httpCodeSent) {
             header('HTTP/1.1 ' . $this->_httpResponseCode);
-            $httpCodeSent = true;
         }
     }
 

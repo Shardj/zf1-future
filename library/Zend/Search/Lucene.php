@@ -281,7 +281,7 @@ class Zend_Search_Lucene implements Zend_Search_Lucene_Interface
             if (strpos($e->getMessage(), 'is not readable') !== false) {
                 try {
                     // Try to open old style segments file
-                    $segmentsFile = $directory->getFileObject('segments', false);
+                    $directory->getFileObject('segments', false);
 
                     // It's pre-2.1 index
                     return 0;

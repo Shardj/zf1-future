@@ -327,7 +327,6 @@ class Zend_Measure_Number extends Zend_Measure_Abstract
         $newvalue = '';
         $tempvalue = $value;
         if ($this->_units[$type][0] <= 16) {
-            $newvalue = '';
             $count    = 200;
             $base     = $this->_units[$type][0];
 

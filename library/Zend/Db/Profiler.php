@@ -414,7 +414,7 @@ class Zend_Db_Profiler
     public function getTotalElapsedSecs($queryType = null)
     {
         $elapsedSecs = 0;
-        foreach ($this->_queryProfiles as $key => $qp) {
+        foreach ($this->_queryProfiles as $qp) {
             if (null === $queryType) {
                 $condition = true;
             } else {

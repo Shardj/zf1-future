@@ -370,7 +370,7 @@ class Zend_Config implements Countable, Iterator
     public function setReadOnly()
     {
         $this->_allowModifications = false;
-        foreach ($this->_data as $key => $value) {
+        foreach ($this->_data as $value) {
             if ($value instanceof Zend_Config) {
                 $value->setReadOnly();
             }

@@ -249,7 +249,6 @@ class Zend_Http_Response
      */
     public function getBody()
     {
-        $body = '';
 
         // Decode the body if it was transfer-encoded
         switch (strtolower((string) $this->getHeader('transfer-encoding'))) {

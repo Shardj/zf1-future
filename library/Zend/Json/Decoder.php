@@ -219,7 +219,7 @@ class Zend_Json_Decoder
                 throw new Zend_Json_Exception('Missing ":" in object encoding: ' . $this->_source);
             }
 
-            $tok = $this->_getNextToken();
+            $this->_getNextToken();
             $members[$key] = $this->_decodeValue();
             $tok = $this->_token;
 
@@ -481,13 +481,11 @@ class Zend_Json_Decoder
      */
     public static function decodeUnicodeString($chrs)
     {
-        $delim       = substr($chrs, 0, 1);
         $utf8        = '';
         $strlen_chrs = strlen($chrs);
 
         for($i = 0; $i < $strlen_chrs; $i++) {
 
-            $substr_chrs_c_2 = substr($chrs, $i, 2);
             $ord_chrs_c = ord($chrs[$i]);
 
             switch (true) {

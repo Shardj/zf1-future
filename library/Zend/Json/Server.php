@@ -128,7 +128,6 @@ class Zend_Json_Server extends Zend_Server_Abstract
             }
         }
 
-        // @phpstan-ignore variable.undefined (the loop above ends with a method, or the request is answered with a fault)
         $definition = $this->_buildSignature($method);
         $this->_addMethodServiceMap($definition);
 
@@ -493,7 +492,7 @@ class Zend_Json_Server extends Zend_Server_Abstract
             $this->_smdMethods = [];
             require_once 'Zend/Json/Server/Smd.php';
             $methods = get_class_methods('Zend_Json_Server_Smd');
-            foreach ($methods as $key => $method) {
+            foreach ($methods as $method) {
                 if (!preg_match('/^(set|get)/', $method)) {
                     continue;
                 }

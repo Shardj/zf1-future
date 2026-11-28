@@ -355,7 +355,6 @@ class Zend_Application
 
         if (!class_exists($class, false)) {
             require_once $path;
-            // @phpstan-ignore booleanNot.alwaysTrue (the file loaded above may define the class)
             if (!class_exists($class, false)) {
                 require_once 'Zend/Application/Exception.php';
                 throw new Zend_Application_Exception(

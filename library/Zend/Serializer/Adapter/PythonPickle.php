@@ -492,7 +492,7 @@ class Zend_Serializer_Adapter_PythonPickle extends Zend_Serializer_Adapter_Adapt
         $this->_pickle .= self::OP_MARK . self::OP_LIST;
         $this->_momorize($value);
 
-        foreach ($value as $k => $v) {
+        foreach ($value as $v) {
             $this->_pickle .= $this->_write($v) . self::OP_APPEND;
         }
     }

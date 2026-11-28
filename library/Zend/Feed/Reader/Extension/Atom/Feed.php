@@ -114,8 +114,6 @@ class Zend_Feed_Reader_Extension_Atom_Feed
             return $this->_data['copyright'];
         }
 
-        $copyright = null;
-
         if ($this->getType() === Zend_Feed_Reader::TYPE_ATOM_03) {
             $copyright = $this->_xpath->evaluate('string(' . $this->getXpathPrefix() . '/atom:copyright)');
         } else {
@@ -199,8 +197,6 @@ class Zend_Feed_Reader_Extension_Atom_Feed
         if (array_key_exists('description', $this->_data)) {
             return $this->_data['description'];
         }
-
-        $description = null;
 
         if ($this->getType() === Zend_Feed_Reader::TYPE_ATOM_03) {
             $description = $this->_xpath->evaluate('string(' . $this->getXpathPrefix() . '/atom:tagline)'); // TODO: Is this the same as subtitle?

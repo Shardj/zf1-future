@@ -131,8 +131,6 @@ class Zend_Feed_Reader_Feed_Rss extends Zend_Feed_Reader_FeedAbstract
         if ($list->length) {
             foreach ($list as $author) {
                 $string = trim($author->nodeValue);
-                $email = null;
-                $name = null;
                 $data = [];
                 // Pretty rough parsing - but it's a catchall
                 if (preg_match("/^.*@[^ ]*/", $string, $matches)) {
@@ -218,7 +216,6 @@ class Zend_Feed_Reader_Feed_Rss extends Zend_Feed_Reader_FeedAbstract
             return $this->_data['datemodified'];
         }
 
-        $dateModified = null;
         $date = null;
 
         if ($this->getType() !== Zend_Feed_Reader::TYPE_RSS_10 &&
@@ -283,7 +280,6 @@ class Zend_Feed_Reader_Feed_Rss extends Zend_Feed_Reader_FeedAbstract
             return $this->_data['lastBuildDate'];
         }
 
-        $lastBuildDate = null;
         $date = null;
 
         if ($this->getType() !== Zend_Feed_Reader::TYPE_RSS_10 &&
@@ -317,10 +313,6 @@ class Zend_Feed_Reader_Feed_Rss extends Zend_Feed_Reader_FeedAbstract
             }
         }
 
-        if (!$date) {
-            $date = null;
-        }
-
         $this->_data['lastBuildDate'] = $date;
 
         return $this->_data['lastBuildDate'];
@@ -336,8 +328,6 @@ class Zend_Feed_Reader_Feed_Rss extends Zend_Feed_Reader_FeedAbstract
         if (array_key_exists('description', $this->_data)) {
             return $this->_data['description'];
         }
-
-        $description = null;
 
         if ($this->getType() !== Zend_Feed_Reader::TYPE_RSS_10 &&
             $this->getType() !== Zend_Feed_Reader::TYPE_RSS_090) {
@@ -508,8 +498,6 @@ class Zend_Feed_Reader_Feed_Rss extends Zend_Feed_Reader_FeedAbstract
             return $this->_data['link'];
         }
 
-        $link = null;
-
         if ($this->getType() !== Zend_Feed_Reader::TYPE_RSS_10 &&
             $this->getType() !== Zend_Feed_Reader::TYPE_RSS_090) {
             $link = $this->_xpath->evaluate('string(/rss/channel/link)');
@@ -540,8 +528,6 @@ class Zend_Feed_Reader_Feed_Rss extends Zend_Feed_Reader_FeedAbstract
         if (array_key_exists('feedlink', $this->_data)) {
             return $this->_data['feedlink'];
         }
-
-        $link = null;
 
         $link = $this->getExtension('Atom')->getFeedLink();
 
@@ -604,8 +590,6 @@ class Zend_Feed_Reader_Feed_Rss extends Zend_Feed_Reader_FeedAbstract
         if (array_key_exists('title', $this->_data)) {
             return $this->_data['title'];
         }
-
-        $title = null;
 
         if ($this->getType() !== Zend_Feed_Reader::TYPE_RSS_10 &&
             $this->getType() !== Zend_Feed_Reader::TYPE_RSS_090) {
@@ -703,7 +687,6 @@ class Zend_Feed_Reader_Feed_Rss extends Zend_Feed_Reader_FeedAbstract
      */
     protected function _indexEntries()
     {
-        $entries = [];
 
         if ($this->getType() !== Zend_Feed_Reader::TYPE_RSS_10 && $this->getType() !== Zend_Feed_Reader::TYPE_RSS_090) {
             $entries = $this->_xpath->evaluate('//item');

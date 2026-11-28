@@ -419,7 +419,6 @@ class Zend_Wildfire_Plugin_FirePhp implements Zend_Wildfire_Plugin_Interface
 
             if (!$label && $var) {
                 $label = $var;
-                $var = null;
             }
 
             $trace = $firephp->_getStackTrace(array_merge($options,

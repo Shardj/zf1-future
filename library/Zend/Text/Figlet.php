@@ -670,7 +670,6 @@ class Zend_Text_Figlet
             return false;
         }
 
-        $tempLine = '';
         for ($row = 0; $row < $this->_charHeight; $row++) {
             if ($this->_rightToLeft === 1) {
                 $tempLine = $this->_currentChar[$row];
@@ -737,7 +736,6 @@ class Zend_Text_Figlet
         }
 
         $maxSmush = $this->_currentCharWidth;
-        $amount   = $maxSmush;
 
         for ($row = 0; $row < $this->_charHeight; $row++) {
             if ($this->_rightToLeft === 1) {

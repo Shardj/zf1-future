@@ -586,7 +586,6 @@ class Zend_Locale_Format
 
         foreach($patterns as $pkey => $pattern) {
             $regex[$pkey]  = '/^';
-            $rest   = 0;
             $end    = null;
             if (strpos($pattern, '.') !== false) {
                 $end     = substr($pattern, strpos($pattern, '.') + 1);
@@ -595,7 +594,6 @@ class Zend_Locale_Format
 
             if (strpos($pattern, ',') !== false) {
                 $parts = explode(',', $pattern);
-                $count = count($parts);
                 foreach($parts as $key => $part) {
                     switch ($part) {
                         case '#':
@@ -1140,7 +1138,6 @@ class Zend_Locale_Format
         // mapping for each month number from 1 to 12.
         // If no $locale was given, or $locale was invalid, do not use this identity mapping to normalize.
         // Otherwise, translate locale aware month names in $number to their numeric equivalents.
-        $position = false;
         if ($monthlist && $monthlist[1] != 1) {
             // longest names first, so that e.g. '11月' is not matched by '1月'
             uasort($monthlist, function ($a, $b) {

@@ -268,7 +268,6 @@ class Zend_Queue_Stomp_Frame
         $command = $this->getCommand();
         $headers = $this->getHeaders();
         $body    = $this->getBody();
-        $frame   = '';
 
         // add a content-length to the SEND command.
         // @see http://stomp.codehaus.org/Protocol
@@ -325,8 +324,6 @@ class Zend_Queue_Stomp_Frame
 
         $headers = [];
         $body    = null;
-        $command = false;
-        $header  = '';
 
         // separate the headers and the body
         $match = self::EOL . self::EOL;

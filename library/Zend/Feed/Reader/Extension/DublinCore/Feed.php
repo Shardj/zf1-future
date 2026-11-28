@@ -114,7 +114,6 @@ class Zend_Feed_Reader_Extension_DublinCore_Feed
             return $this->_data['copyright'];
         }
 
-        $copyright = null;
         $copyright = $this->_xpath->evaluate('string(' . $this->getXpathPrefix() . '/dc11:rights)');
 
         if (!$copyright) {
@@ -141,7 +140,6 @@ class Zend_Feed_Reader_Extension_DublinCore_Feed
             return $this->_data['description'];
         }
 
-        $description = null;
         $description = $this->_xpath->evaluate('string(' . $this->getXpathPrefix() . '/dc11:description)');
 
         if (!$description) {
@@ -168,7 +166,6 @@ class Zend_Feed_Reader_Extension_DublinCore_Feed
             return $this->_data['id'];
         }
 
-        $id = null;
         $id = $this->_xpath->evaluate('string(' . $this->getXpathPrefix() . '/dc11:identifier)');
 
         if (!$id) {
@@ -191,7 +188,6 @@ class Zend_Feed_Reader_Extension_DublinCore_Feed
             return $this->_data['language'];
         }
 
-        $language = null;
         $language = $this->_xpath->evaluate('string(' . $this->getXpathPrefix() . '/dc11:language)');
 
         if (!$language) {
@@ -218,7 +214,6 @@ class Zend_Feed_Reader_Extension_DublinCore_Feed
             return $this->_data['title'];
         }
 
-        $title = null;
         $title = $this->_xpath->evaluate('string(' . $this->getXpathPrefix() . '/dc11:title)');
 
         if (!$title) {

@@ -382,6 +382,6 @@ class Zend_Service_Akismet extends Zend_Service_Abstract
      */
     public function submitHam($params)
     {
-        $response = $this->_makeApiCall('/1.1/submit-ham', $params);
+        $this->_makeApiCall('/1.1/submit-ham', $params);
     }
 }

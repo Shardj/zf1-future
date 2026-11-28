@@ -242,7 +242,7 @@ class Zend_TimeSync implements IteratorAggregate
     {
         require_once 'Zend/TimeSync/Exception.php';
         $masterException = new Zend_TimeSync_Exception('all timeservers are bogus');
-        foreach ($this->_timeservers as $alias => $server) {
+        foreach ($this->_timeservers as $server) {
             $this->_current = $server;
             try {
                 return $server->getDate($locale);

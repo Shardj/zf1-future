@@ -366,8 +366,6 @@ class Zend_Json
             throw new Zend_Json_Exception('Function fromXml was called with an invalid XML formatted string.');
         } // End of if ($simpleXmlElementObject == null)
 
-        $resultArray = null;
-
         // Call the recursive function to convert the XML into a PHP array.
         $resultArray = self::_processXml($simpleXmlElementObject, $ignoreXmlAttributes);
 
@@ -411,7 +409,6 @@ class Zend_Json
             default:
             case 'txt':
                 $lineBreak = "\n";
-                $ind = "\t";
                 break;
         }
 

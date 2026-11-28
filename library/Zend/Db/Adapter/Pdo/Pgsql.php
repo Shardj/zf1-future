@@ -184,7 +184,6 @@ class Zend_Db_Adapter_Pdo_Pgsql extends Zend_Db_Adapter_Pdo_Abstract
         $relname       = 2;
         $colname       = 3;
         $type          = 4;
-        $atttypemod    = 5;
         $complete_type = 6;
         $default_value = 7;
         $notnull       = 8;
@@ -193,7 +192,7 @@ class Zend_Db_Adapter_Pdo_Pgsql extends Zend_Db_Adapter_Pdo_Abstract
         $conkey        = 11;
 
         $desc = [];
-        foreach ($result as $key => $row) {
+        foreach ($result as $row) {
             $defaultValue = $row[$default_value];
             if ($row[$type] == 'varchar' || $row[$type] == 'bpchar' ) {
                 if (preg_match('/character(?: varying)?(?:\((\d+)\))?/', $row[$complete_type] ?? "", $matches)) {

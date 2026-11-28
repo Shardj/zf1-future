@@ -53,7 +53,7 @@ class Zend_Dojo_Form_Decorator_DijitForm extends Zend_Dojo_Form_Decorator_DijitC
             return $content;
         }
 
-        $dijitParams = $this->getDijitParams();
+        $this->getDijitParams();
         $attribs     = array_merge($this->getAttribs(), $this->getOptions());
 
         // Enforce id attribute of form for dojo events

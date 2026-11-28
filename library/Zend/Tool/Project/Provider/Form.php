@@ -154,7 +154,6 @@ class Zend_Tool_Project_Provider_Form extends Zend_Tool_Project_Provider_Abstrac
             $formResource = self::createResource($this->_loadedProfile, $name, $module);
 
             if ($testingEnabled) {
-                $testFormResource = null;
                 // $testFormResource = Zend_Tool_Project_Provider_Test::createApplicationResource($this->_loadedProfile, $name, 'index', $module);
             }
 

@@ -176,7 +176,7 @@ class Zend_Dojo_BuildLayer
                 require_once 'Zend/Dojo/Exception.php';
                 throw new Zend_Dojo_Exception('View object not registered; cannot retrieve dojo helper');
             }
-            $helper = $view->getHelper('dojo');
+            $view->getHelper('dojo');
             $this->setDojoHelper($view->dojo());
         }
         return $this->_dojo;

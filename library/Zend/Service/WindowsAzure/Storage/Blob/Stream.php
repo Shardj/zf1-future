@@ -422,7 +422,6 @@ class Zend_Service_WindowsAzure_Storage_Blob_Stream
         $stat['blksize'] = 0;
         $stat['blocks'] = 0;
 
-        $info = null;
         try {
             $info = $this->_getStorageClient($path)->getBlobInstance(
                         $this->_getContainerName($path),

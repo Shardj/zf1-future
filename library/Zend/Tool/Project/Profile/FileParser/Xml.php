@@ -83,7 +83,7 @@ class Zend_Tool_Project_Profile_FileParser_Xml implements Zend_Tool_Project_Prof
         $doc->formatOutput = true;
         $domnode = dom_import_simplexml($xmlElement);
         $domnode = $doc->importNode($domnode, true);
-        $domnode = $doc->appendChild($domnode);
+        $doc->appendChild($domnode);
 
         return $doc->saveXML();
     }

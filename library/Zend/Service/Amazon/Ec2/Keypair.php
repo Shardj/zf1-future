@@ -95,7 +95,7 @@ class Zend_Service_Amazon_Ec2_Keypair extends Zend_Service_Amazon_Ec2_Abstract
         $nodes  = $xpath->query('//ec2:keySet/ec2:item');
 
         $return = [];
-        foreach ($nodes as $k => $node) {
+        foreach ($nodes as $node) {
             $item = [];
             $item['keyName']          = $xpath->evaluate('string(ec2:keyName/text())', $node);
             $item['keyFingerprint']   = $xpath->evaluate('string(ec2:keyFingerprint/text())', $node);

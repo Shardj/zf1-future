@@ -393,7 +393,6 @@ class Zend_Service_SqlAzure_Management_Client
 
         if ($response->isSuccessful()) {
             $xml = $this->_parseResponse($response);
-            $xmlServices = null;
 
             if (!$xml->Server) {
                 return [];
@@ -536,7 +535,6 @@ class Zend_Service_SqlAzure_Management_Client
 
         if ($response->isSuccessful()) {
             $xml = $this->_parseResponse($response);
-            $xmlServices = null;
 
             if (!$xml->FirewallRule) {
                 return [];

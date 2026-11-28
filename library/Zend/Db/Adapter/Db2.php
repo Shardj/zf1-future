@@ -453,7 +453,7 @@ class Zend_Db_Adapter_Db2 extends Zend_Db_Adapter_Abstract
         $tabconstType   = 10;
         $colseq         = 11;
 
-        foreach ($result as $key => $row) {
+        foreach ($result as $row) {
             list ($primary, $primaryPosition, $identity) = [false, null, false];
             if ($row[$tabconstType] == 'P') {
                 $primary = true;
@@ -505,7 +505,6 @@ class Zend_Db_Adapter_Db2 extends Zend_Db_Adapter_Abstract
             $quotedSequenceName = $this->quoteIdentifier($sequenceName, true);
             $sql = 'SELECT PREVVAL FOR ' . $quotedSequenceName . ' AS VAL FROM SYSIBM.SYSDUMMY1';
         } else {
-            $quotedSequenceName = $sequenceName;
             $sql = 'SELECT PREVVAL FOR ' . $this->quoteIdentifier($sequenceName, true) . ' AS VAL FROM QSYS2.QSQPTABL';
         }
 

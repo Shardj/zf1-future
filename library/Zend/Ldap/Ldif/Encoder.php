@@ -100,7 +100,6 @@ class Zend_Ldap_Ldif_Encoder
                 } else if (count($item) > 0 && $name === 'dn') {
                     $items[] = $item;
                     $item = [];
-                    $last = null;
                 }
                 $last = [$name, $type, $value];
             } else if (trim($line) === '') {

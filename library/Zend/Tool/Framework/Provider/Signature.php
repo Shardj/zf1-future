@@ -254,7 +254,6 @@ class Zend_Tool_Framework_Provider_Signature implements Zend_Tool_Framework_Regi
      */
     protected function _processSpecialties()
     {
-        $specialties = [];
 
         if ($this->_providerReflection->hasMethod('getSpecialties')) {
             $specialties = $this->_provider->getSpecialties();
