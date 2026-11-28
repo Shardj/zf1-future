@@ -175,7 +175,6 @@ class Zend_Queue_Adapter_Db extends Zend_Queue_Adapter_AdapterAbstract
      */
     public function isExists($name)
     {
-        $id = 0;
 
         try {
             $id = $this->getQueueId($name);

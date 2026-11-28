@@ -178,7 +178,7 @@ class Zend_Service_LastFm extends Zend_Service_Abstract
             try {
                 $xml = Zend_Xml_Security::scan($body);
             } catch (Zend_Xml_Exception $e) {
-                $xml = false;
+                // not XML: reported below as a response that is no API response
             }
         }
 

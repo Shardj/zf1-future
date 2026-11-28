@@ -276,7 +276,6 @@ class Zend_OpenId_Extension_Sreg extends Zend_OpenId_Extension
     public function checkTrustData($data)
     {
         if (is_array($this->_props) && count($this->_props) > 0) {
-            $props = [];
             $name = self::class;
             if (isset($data[$name])) {
                 $props = $data[$name];

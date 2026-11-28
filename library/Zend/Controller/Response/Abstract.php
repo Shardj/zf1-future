@@ -366,7 +366,6 @@ abstract class Zend_Controller_Response_Abstract
 
         if (!$httpCodeSent) {
             header('HTTP/1.1 ' . $this->_httpResponseCode);
-            $httpCodeSent = true;
         }
 
         return $this;

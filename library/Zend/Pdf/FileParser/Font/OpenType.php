@@ -384,7 +384,7 @@ abstract class Zend_Pdf_FileParser_Font_OpenType extends Zend_Pdf_FileParser_Fon
 
         /* We can read versions 1-4 tables.
          */
-        $tableVersion = $this->_readTableVersion(1, 4);
+        $this->_readTableVersion(1, 4);
 
         $this->italicAngle = $this->readFixed(16, 16);
 
@@ -421,7 +421,7 @@ abstract class Zend_Pdf_FileParser_Font_OpenType extends Zend_Pdf_FileParser_Fon
 
         /* We can read any version 1 table.
          */
-        $tableVersion = $this->_readTableVersion(1, 1);
+        $this->_readTableVersion(1, 1);
 
         /* The typographic ascent, descent, and line gap values are Apple-
          * specific. Similar values exist in the OS/2 table. We'll use these
@@ -622,7 +622,7 @@ abstract class Zend_Pdf_FileParser_Font_OpenType extends Zend_Pdf_FileParser_Fon
             $this->isEmbeddable = true;
         }
         $this->_debugLog('Font ' . ($this->isEmbeddable ? 'may' : 'may not') . ' be embedded');
-        $isSubsettable = $this->isBitSet($embeddingFlags, 8);
+        $this->isBitSet($embeddingFlags, 8);
 
         /* Recommended size and offset for synthesized subscript characters.
          */
@@ -1007,9 +1007,8 @@ abstract class Zend_Pdf_FileParser_Font_OpenType extends Zend_Pdf_FileParser_Fon
         /* Now extract the subtable data and create a Zend_Pdf_FontCmap object.
          */
         $this->_debugLog('Using cmap type %d; offset: 0x%x; length: %d',
-                         // @phpstan-ignore variable.undefined, variable.undefined (set together with $cmapType)
+                         // @phpstan-ignore variable.undefined (set together with $cmapType)
                          $cmapType, $cmapOffset, $cmapLength);
-        // @phpstan-ignore variable.undefined (set together with $cmapType)
         $this->moveToOffset($cmapOffset);
         // @phpstan-ignore variable.undefined (set together with $cmapType)
         $cmapData = $this->readBytes($cmapLength);

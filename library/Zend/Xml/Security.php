@@ -199,7 +199,6 @@ class Zend_Xml_Security
      */
     protected static function getEntityComparison($xml)
     {
-        $encodingMap = self::getAsciiEncodingMap();
         return array_map(
             [__CLASS__, 'generateEntityComparison'],
             self::detectXmlEncoding($xml, self::detectStringEncoding($xml))

@@ -732,9 +732,6 @@ class Zend_Locale_Data
                 break;
 
             case 'field':
-                if (empty($value)) {
-                    $value = "gregorian";
-                }
                 $temp2 = self::_getFile($locale, '/ldml/dates/fields/field', 'type');
                 // $temp2 = self::_getFile($locale, '/ldml/dates/calendars/calendar[@type=\'' . $value . '\']/fields/field', 'type');
                 foreach ($temp2 as $key => $keyvalue) {
@@ -937,7 +934,6 @@ class Zend_Locale_Data
 
             case 'timezonetocity':
                 $_temp  = self::_getFile($locale, '/ldml/dates/timeZoneNames/zone', 'type');
-                $temp = [];
                 foreach($_temp as $key => $found) {
                     $temp += self::_getFile($locale, '/ldml/dates/timeZoneNames/zone[@type=\'' . $key . '\']/exemplarCity', '', $key);
                     if (!empty($temp[$key])) {

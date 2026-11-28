@@ -176,11 +176,9 @@ class Zend_Tool_Project_Context_Zf_ApplicationConfigFile extends Zend_Tool_Proje
             RecursiveIteratorIterator::SELF_FIRST
             );
 
-        $lastDepth = 0;
-
         // loop through array structure recursively to create proper keys
         foreach ($rii as $name => $value) {
-            $lastDepth = $rii->getDepth();
+            $rii->getDepth();
 
             if (is_array($value)) {
                 array_push($configKeyNames, $name);
@@ -236,11 +234,9 @@ class Zend_Tool_Project_Context_Zf_ApplicationConfigFile extends Zend_Tool_Proje
             RecursiveIteratorIterator::SELF_FIRST
             );
 
-        $lastDepth = 0;
-
         // loop through array structure recursively to create proper keys
         foreach ($rii as $name => $value) {
-            $lastDepth = $rii->getDepth();
+            $rii->getDepth();
 
             if (is_array($value)) {
                 array_push($configKeyNames, $name);
@@ -250,7 +246,7 @@ class Zend_Tool_Project_Context_Zf_ApplicationConfigFile extends Zend_Tool_Proje
             }
         }
 
-        foreach ($stringItems as $stringItemIndex => $stringItem) {
+        foreach ($stringItems as $stringItem) {
             $this->removeStringItem($stringItem, $section);
         }
 

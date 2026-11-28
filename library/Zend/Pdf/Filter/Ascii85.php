@@ -128,7 +128,6 @@ class Zend_Pdf_Filter_Ascii85 implements Zend_Pdf_Filter_Interface
         $dataLength = strlen($data);
 
         for ($i = 0; $i < $dataLength; $i += 5) {
-            $b = 0;
 
             if (substr($data, $i, 1) == "z") {
                 $i -= 4;

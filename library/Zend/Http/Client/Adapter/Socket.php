@@ -436,7 +436,6 @@ class Zend_Http_Client_Adapter_Socket implements Zend_Http_Client_Adapter_Interf
             }
 
             $current_pos = ftell($this->socket);
-            $chunk = '';
 
             for ($read_to = $current_pos + $contentLength;
                  $read_to > $current_pos;

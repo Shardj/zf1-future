@@ -1503,7 +1503,6 @@ class Zend_Form_Element implements Zend_Validate_Interface
             } elseif ($validator->isValid($value, $context)) {
                 continue;
             } else {
-                $result = false;
                 if ($this->_hasErrorMessages()) {
                     $messages = $this->_getErrorMessages();
                     $errors   = $messages;

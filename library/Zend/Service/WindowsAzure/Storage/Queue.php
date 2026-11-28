@@ -437,7 +437,6 @@ class Zend_Service_WindowsAzure_Storage_Queue extends Zend_Service_WindowsAzure_
 		        return [];
 		    }
 
-		    $xmlMessages = null;
 		    if (count($result->QueueMessage) > 1) {
     		    $xmlMessages = $result->QueueMessage;
     		} else {

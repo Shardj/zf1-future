@@ -314,7 +314,6 @@ class Zend_Cache_Frontend_Page extends Zend_Cache_Core
         if ($this->_cancel) {
             return $data;
         }
-        $contentType = null;
         $storedHeaders = [];
         $headersList = headers_list();
         foreach($this->_specificOptions['memorize_headers'] as $key=>$headerName) {

@@ -163,7 +163,7 @@ class Zend_Form_Decorator_ViewScript extends Zend_Form_Decorator_Abstract
         }
 
         $separator = $this->getSeparator();
-        $placement = $this->getPlacement();
+        $this->getPlacement();
 
         $vars              = $this->getOptions();
         $vars['element']   = $element;

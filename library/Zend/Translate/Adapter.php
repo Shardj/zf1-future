@@ -245,7 +245,6 @@ abstract class Zend_Translate_Adapter {
         $options  = $options + $this->_options;
         if (is_string($options['content']) && is_dir($options['content'])) {
             $options['content'] = realpath($options['content']);
-            $prev = '';
             $iterator = new RecursiveIteratorIterator(
                 new RecursiveRegexIterator(
                     new RecursiveDirectoryIterator($options['content'], RecursiveDirectoryIterator::KEY_AS_PATHNAME),
@@ -746,7 +745,6 @@ abstract class Zend_Translate_Adapter {
                     return $messageId;
                 }
 
-                // @phpstan-ignore variable.undefined, variable.undefined (set above together with $plural)
                 $rule = Zend_Translate_Plural::getPlural($number, $plocale);
                 if (!isset($plural[$rule])) {
                     $rule = 0;
@@ -766,7 +764,6 @@ abstract class Zend_Translate_Adapter {
                 return $this->_translate[$locale][$messageId];
             }
 
-            // @phpstan-ignore variable.undefined (set above together with $plural)
             $rule = Zend_Translate_Plural::getPlural($number, $locale);
             if (isset($this->_translate[$locale][$plural[0]][$rule])) {
                 $this->_routed = [];
@@ -783,7 +780,6 @@ abstract class Zend_Translate_Adapter {
                     return $this->_translate[$locale][$messageId];
                 }
 
-                // @phpstan-ignore variable.undefined (set above together with $plural)
                 $rule = Zend_Translate_Plural::getPlural($number, $locale);
                 if (isset($this->_translate[$locale][$plural[0]][$rule])) {
                     $this->_routed = [];
@@ -807,7 +803,6 @@ abstract class Zend_Translate_Adapter {
             return $messageId;
         }
 
-        // @phpstan-ignore variable.undefined, variable.undefined (set above together with $plural)
         $rule = Zend_Translate_Plural::getPlural($number, $plocale);
         if (!isset($plural[$rule])) {
             $rule = 0;

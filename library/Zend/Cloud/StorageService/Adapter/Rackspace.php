@@ -58,7 +58,7 @@ class Zend_Cloud_StorageService_Adapter_Rackspace
      * @param  array|Traversable $options
      * @return void
      */
-    function __construct($options = [])
+    public function __construct($options = [])
     {
         trigger_error(get_class($this) . ' is deprecated and will be removed in a future version', E_USER_DEPRECATED);
 

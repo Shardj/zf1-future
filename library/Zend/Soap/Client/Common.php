@@ -51,7 +51,7 @@ class Zend_Soap_Client_Common extends SoapClient
      * @param string $wsdl
      * @param array $options
      */
-    function __construct($doRequestCallback, $wsdl, $options)
+    public function __construct($doRequestCallback, $wsdl, $options)
     {
         $this->_doRequestCallback = $doRequestCallback;
 
@@ -71,7 +71,7 @@ class Zend_Soap_Client_Common extends SoapClient
      * @return mixed
      */
     #[\ReturnTypeWillChange]
-    function __doRequest($request, $location, $action, $version, $one_way = null, $uriParserClass = null)
+    public function __doRequest($request, $location, $action, $version, $one_way = null, $uriParserClass = null)
     {
         $this->_uriParserClass = $uriParserClass;
 

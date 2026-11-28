@@ -181,7 +181,7 @@ class Zend_Queue_Message_Iterator implements Iterator, Countable
 
         // @todo This works only if we have iterated through
         // the result set once to instantiate the rows.
-        foreach ($this->_data as $i => $message) {
+        foreach ($this->_data as $message) {
             $this->_connected = $this->_connected || $message->setQueue($queue);
         }
 

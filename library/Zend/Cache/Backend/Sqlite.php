@@ -591,7 +591,7 @@ class Zend_Cache_Backend_Sqlite extends Zend_Cache_Backend implements Zend_Cache
      * @return boolean True if no problem
      */
     protected function _registerTag($id, $tag) {
-        $res = $this->_query("DELETE FROM TAG WHERE name=" . $this->_quote($tag) . " AND id=" . $this->_quote($id));
+        $this->_query("DELETE FROM TAG WHERE name=" . $this->_quote($tag) . " AND id=" . $this->_quote($id));
         $res = $this->_query("INSERT INTO tag (name, id) VALUES (" . $this->_quote($tag) . ", " . $this->_quote($id) . ")");
         if (!$res) {
             $this->_log("Zend_Cache_Backend_Sqlite::_registerTag() : impossible to register tag=$tag on id=$id");

@@ -104,3 +104,15 @@ The scripts in `documentation/manual/en/tools` help with it (Python 3, no depend
 * `manual_remove.py documentation/manual spec.json` removes a component from every language: its chapter files and includes, links to it, sections by id, and its rows in the requirement tables. The format of the spec is described at the top of the script; `--dry-run` only lists what would change.
 * `manual_table_spans.py documentation/manual` recomputes the row spans of the requirement tables that the check reports.
 * `manual_print_volumes.py documentation/manual/en` rebuilds the chapter lists of the two print volumes (`manual-print1.xml.in`, `manual-print2.xml.in`) from `manual.xml.in`; run it after adding or removing a chapter or an include.
+
+# Static analysis
+
+PHPStan runs with the version locked in `composer.lock`, on PHP 8.5, for the PHP versions set as `phpVersion` in `.phpstan.dist.neon`. Known findings are in `.phpstan.dist.baseline.php`; the analysis has to report nothing else, and no baseline entry may be left unmatched.
+
+The experimental CI job "Analyze with the latest PHPStan" runs the same analysis with the newest PHPStan release. It does not fail the workflow; it shows what the next update will report.
+
+To move to a newer PHPStan:
+
+1. `composer update phpstan/phpstan phpstan/phpstan-phpunit`. Rector uses PHPStan internally, so check `composer rector:test` as well and update `rector/rector` together with it when it stops working.
+2. Fix what is worth fixing, remove `@phpstan-ignore` comments that are reported as unmatched, then `composer phpstan:baseline`.
+3. Commit `composer.lock` and the baseline in one pull request.

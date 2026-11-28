@@ -62,8 +62,7 @@ class Zend_Form_Decorator_PrepareElements extends Zend_Form_Decorator_FormElemen
     protected function _recursivelyPrepareForm(Zend_Form $form)
     {
         $belongsTo      = $form->getElementsBelongTo();
-        $elementContent = '';
-        $separator      = $this->getSeparator();
+        $this->getSeparator();
         $translator     = $form->getTranslator();
         $view           = $form->getView();
 

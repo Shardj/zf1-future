@@ -1,0 +1,7 @@
+# The analysis of .phpstan.dist.neon with the latest PHPStan release instead of the locked one, run as an
+# experimental CI job: it shows what the next PHPStan update will report.
+includes:
+    - .phpstan.dist.neon
+parameters:
+    # entries of the baseline that a newer PHPStan no longer reports
+    reportUnmatchedIgnoredErrors: false

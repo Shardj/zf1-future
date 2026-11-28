@@ -160,7 +160,7 @@ abstract class Zend_Pdf_Canvas_Abstract implements Zend_Pdf_Canvas_Interface
             $this->scale($xScale, $yScale);
         }
 
-        $contentsToDraw = $canvas->getContents();
+        $canvas->getContents();
         /** @todo implementation */
 
         $this->restoreGS();

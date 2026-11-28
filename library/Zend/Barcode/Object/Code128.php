@@ -275,13 +275,10 @@ class Zend_Barcode_Object_Code128 extends Zend_Barcode_Object_ObjectAbstract
         }
 
         $currentCharset = null;
-        $sum = 0;
-        $fak = 0;
         $result = [];
 
         for ($pos = 0; $pos < strlen($string); $pos++) {
             $char = $string[$pos];
-            $code = null;
 
             if (self::_isDigit($string, $pos, 4) && $currentCharset != 'C'
              || self::_isDigit($string, $pos, 2) && $currentCharset == 'C') {

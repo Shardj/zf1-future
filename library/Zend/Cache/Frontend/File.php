@@ -208,7 +208,6 @@ class Zend_Cache_Frontend_File extends Zend_Cache_Core
                 }
             } else {
                 // MODE_OR
-                $res = true;
                 foreach($this->_masterFile_mtimes as $masterFileMTime) {
                     if ($masterFileMTime) {
                         if ($lastModified <= $masterFileMTime) {

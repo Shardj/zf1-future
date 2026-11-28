@@ -215,8 +215,6 @@ class Zend_Ldap
         $message = '';
         if ($errorCode > 0) {
             $message = '0x' . dechex($errorCode) . ' ';
-        } else {
-            $message = '';
         }
         if (count($errorMessages) > 0) {
             $message .= '(' . implode('; ', $errorMessages) . ')';

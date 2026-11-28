@@ -763,7 +763,6 @@ class Zend_Paginator implements Countable, IteratorAggregate
      */
     public function getItemCount($items)
     {
-        $itemCount = 0;
 
         if (is_array($items) || $items instanceof Countable) {
             $itemCount = count($items);

@@ -144,7 +144,6 @@ class Zend_Oauth_Http_Utility
     public function sign(
         array $params, $signatureMethod, $consumerSecret, $tokenSecret = null, $method = null, $url = null
     ) {
-        $className = '';
         $hashAlgo  = null;
         $parts     = explode('-', $signatureMethod);
         if (count($parts) > 1) {

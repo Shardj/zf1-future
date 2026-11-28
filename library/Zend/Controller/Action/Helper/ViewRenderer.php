@@ -633,7 +633,7 @@ class Zend_Controller_Action_Helper_ViewRenderer extends Zend_Controller_Action_
         $replacePattern = ['/[^a-z0-9]+$/i', '/^[^a-z0-9]+/i'];
         $vars['action'] = preg_replace($replacePattern, '', $vars['action']);
 
-        $inflector = $this->getInflector();
+        $this->getInflector();
         if ($this->getNoController() || $this->getNeverController()) {
             $this->_setInflectorTarget($this->getViewScriptPathNoControllerSpec());
         } else {
@@ -887,11 +887,9 @@ class Zend_Controller_Action_Helper_ViewRenderer extends Zend_Controller_Action_
         $filtered = $inflector->filter($params);
 
         if (isset($params['suffix'])) {
-            // @phpstan-ignore variable.undefined (set above under the same condition)
             $this->setViewSuffix($origSuffix);
         }
         if (isset($params['moduleDir'])) {
-            // @phpstan-ignore variable.undefined (set above under the same condition)
             $this->_setModuleDir($origModuleDir);
         }
 

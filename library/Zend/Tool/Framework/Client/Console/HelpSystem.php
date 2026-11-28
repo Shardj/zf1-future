@@ -61,7 +61,6 @@ class Zend_Tool_Framework_Client_Console_HelpSystem
     public function respondWithErrorMessage($errorMessage, ?Exception $exception = null)
     {
         // break apart the message into wrapped chunks
-        $errorMessages = explode(PHP_EOL, wordwrap($errorMessage, 70, PHP_EOL, false));
 
         $text = 'An Error Has Occurred';
         $this->_response->appendContent($text, ['color' => ['hiWhite', 'bgRed'], 'aligncenter' => true]);
@@ -313,7 +312,6 @@ class Zend_Tool_Framework_Client_Console_HelpSystem
                 }
 
                 // reset the special flag for single provider action with specialty
-                $isSingleSpecialProviderAction = false;
 
                 if (!$includeAllSpecialties && count($actionableGlobalMetadatas) > 1) {
                     $this->_response->appendContent('    Note: There are specialties, use ', ['color' => 'yellow', 'separator' => false]);

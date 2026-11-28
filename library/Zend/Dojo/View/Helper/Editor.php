@@ -105,7 +105,7 @@ class Zend_Dojo_View_Helper_Editor extends Zend_Dojo_View_Helper_Dijit
         }
         $hiddenId = $this->_normalizeId($hiddenId);
 
-        $textareaName = $this->_normalizeEditorName($hiddenName);
+        $this->_normalizeEditorName($hiddenName);
         $textareaId   = $hiddenId . '-Editor';
 
         $hiddenAttribs = [

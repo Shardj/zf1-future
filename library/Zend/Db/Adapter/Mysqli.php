@@ -235,7 +235,7 @@ class Zend_Db_Adapter_Mysqli extends Zend_Db_Adapter_Abstract
         ];
         $i = 1;
         $p = 1;
-        foreach ($result as $key => $row) {
+        foreach ($result as $row) {
             $row = array_merge($row_defaults, $row);
             if (preg_match('/unsigned/', $row['Type'])) {
                 $row['Unsigned'] = true;

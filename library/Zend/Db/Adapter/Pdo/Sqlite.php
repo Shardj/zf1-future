@@ -230,7 +230,7 @@ class Zend_Db_Adapter_Pdo_Sqlite extends Zend_Db_Adapter_Pdo_Abstract
         $desc = [];
 
         $p = 1;
-        foreach ($result as $key => $row) {
+        foreach ($result as $row) {
             list($length, $scale, $precision, $primary, $primaryPosition, $identity) =
                 [null, null, null, false, null, false];
             if (preg_match('/^((?:var)?char)\((\d+)\)/i', $row[$type], $matches)) {

@@ -62,7 +62,7 @@ class Zend_Service_Amazon_Ec2_Availabilityzones extends Zend_Service_Amazon_Ec2_
         $nodes  = $xpath->query('//ec2:item');
 
         $return = [];
-        foreach ($nodes as $k => $node) {
+        foreach ($nodes as $node) {
             $item = [];
             $item['zoneName']   = $xpath->evaluate('string(ec2:zoneName/text())', $node);
             $item['zoneState']  = $xpath->evaluate('string(ec2:zoneState/text())', $node);

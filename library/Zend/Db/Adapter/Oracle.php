@@ -417,7 +417,7 @@ class Zend_Db_Adapter_Oracle extends Zend_Db_Adapter_Abstract
         $position        = 11;
 
         $desc = [];
-        foreach ($result as $key => $row) {
+        foreach ($result as $row) {
             list ($primary, $primaryPosition, $identity) = [false, null, false];
             if ($row[$constraint_type] == 'P') {
                 $primary = true;
@@ -425,7 +425,6 @@ class Zend_Db_Adapter_Oracle extends Zend_Db_Adapter_Abstract
                 /**
                  * Oracle does not support auto-increment keys.
                  */
-                $identity = false;
             }
             $desc[$this->foldCase($row[$column_name])] = [
                 'SCHEMA_NAME'      => $this->foldCase($row[$owner]),

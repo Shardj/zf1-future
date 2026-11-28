@@ -111,7 +111,7 @@ class Zend_Db_Adapter_Pdo_Ibm_Ids
 
         $primaryCols = null;
 
-        foreach ($result as $key => $row) {
+        foreach ($result as $row) {
             $primary = false;
             $primaryPosition = null;
 
@@ -228,7 +228,7 @@ class Zend_Db_Adapter_Pdo_Ibm_Ids
 
         $position = 0;
 
-        foreach ($row as $key => $colno) {
+        foreach ($row as $colno) {
             $position++;
 
             if ($colno == 0) {

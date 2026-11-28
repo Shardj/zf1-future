@@ -110,7 +110,6 @@ class Zend_Text_MultiByte
      */
     public static function strPad($input, $padLength, $padString = ' ', $padType = STR_PAD_RIGHT, $charset = 'utf-8')
     {
-        $return          = '';
         $lengthOfPadding = $padLength - iconv_strlen($input, $charset);
         $padStringLength = iconv_strlen($padString, $charset);
 
@@ -120,8 +119,6 @@ class Zend_Text_MultiByte
             $repeatCount = (int) floor($lengthOfPadding / $padStringLength);
 
             if ($padType === STR_PAD_BOTH) {
-                $lastStringLeft  = '';
-                $lastStringRight = '';
                 $repeatCountLeft = $repeatCountRight = ($repeatCount - $repeatCount % 2) / 2;
 
                 $lastStringLength       = $lengthOfPadding - 2 * $repeatCountLeft * $padStringLength;

@@ -53,7 +53,7 @@ class Zend_Application_Module_Autoloader extends Zend_Loader_Autoloader_Resource
      */
     public function initDefaultResourceTypes()
     {
-        $basePath = $this->getBasePath();
+        $this->getBasePath();
         $this->addResourceTypes(
             [
                 'dbtable'    => [

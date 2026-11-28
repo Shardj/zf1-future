@@ -152,7 +152,6 @@ class Zend_Service_WindowsAzure_Storage_Table
 		        return [];
 		    }
 
-		    $entries = null;
 		    if (count($result->entry) > 1) {
 		        $entries = $result->entry;
 		    } else {
@@ -335,7 +334,6 @@ class Zend_Service_WindowsAzure_Storage_Table
         $headers['Content-Type'] = 'application/atom+xml';
 
 		// Perform request
-	    $response = null;
 	    if ($this->isInBatch()) {
 		    $this->getCurrentBatch()->enlistOperation($tableName, '', Zend_Http_Client::POST, $headers, true, $requestBody);
 		    return null;
@@ -396,7 +394,6 @@ class Zend_Service_WindowsAzure_Storage_Table
         }
 
 		// Perform request
-	    $response = null;
 	    if ($this->isInBatch()) {
 		    $this->getCurrentBatch()->enlistOperation($tableName . '(PartitionKey=\'' . $entity->getPartitionKey() . '\', RowKey=\'' . $entity->getRowKey() . '\')', '', Zend_Http_Client::DELETE, $headers, true, null);
 		    return null;
@@ -557,7 +554,6 @@ class Zend_Service_WindowsAzure_Storage_Table
 		}
 
 		// Perform request
-	    $response = null;
 	    if ($this->isInBatch() && $this->getCurrentBatch()->getOperationCount() == 0) {
 		    $this->getCurrentBatch()->enlistOperation($tableName, $queryString, Zend_Http_Client::GET, [], true, null);
 		    $response = $this->getCurrentBatch()->commit();
@@ -578,7 +574,6 @@ class Zend_Service_WindowsAzure_Storage_Table
 		        return [];
 		    }
 
-		    $entries = null;
 		    if ($result->entry) {
     		    if (count($result->entry) > 1) {
     		        $entries = $result->entry;
@@ -665,7 +660,6 @@ class Zend_Service_WindowsAzure_Storage_Table
 	 */
 	public function mergeEntity($tableName = '', ?Zend_Service_WindowsAzure_Storage_TableEntity $entity = null, $verifyEtag = false, $properties = [])
 	{
-		$mergeEntity = null;
 		if (is_array($properties) && count($properties) > 0) {
 
 			// Build a new object
@@ -673,7 +667,7 @@ class Zend_Service_WindowsAzure_Storage_Table
 
 			// Keep only values mentioned in $properties
 			$azureValues = $entity->getAzureValues();
-			foreach ($azureValues as $key => $value) {
+			foreach ($azureValues as $value) {
 				if (in_array($value->Name, $properties)) {
 					$mergeEntity->setAzureProperty($value->Name, $value->Value, $value->Type);
 				}
@@ -769,7 +763,6 @@ class Zend_Service_WindowsAzure_Storage_Table
         }
 
 		// Perform request
-		$response = null;
 	    if ($this->isInBatch()) {
 		    $this->getCurrentBatch()->enlistOperation($tableName . '(PartitionKey=\'' . $entity->getPartitionKey() . '\', RowKey=\'' . $entity->getRowKey() . '\')', '', $httpVerb, $headers, true, $requestBody);
 		    return null;

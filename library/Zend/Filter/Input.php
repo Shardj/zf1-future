@@ -1086,7 +1086,7 @@ class Zend_Filter_Input
                 $validatorChain->addValidator($validatorRule[self::VALIDATOR_CHAIN]);
             }
 
-            foreach ($field as $key => $value) {
+            foreach ($field as $value) {
                 if ($validatorRule[self::ALLOW_EMPTY]  &&  !$notEmptyValidator->isValid($value)) {
                     // Field is empty AND it's allowed. Do nothing.
                     continue;
@@ -1145,7 +1145,7 @@ class Zend_Filter_Input
      * @return false|Zend_Validate_NotEmpty false if none is found, Zend_Validate_NotEmpty instance if found
      */
     protected function _getNotEmptyValidatorInstance($validatorRule) {
-        foreach ($validatorRule as $rule => $value) {
+        foreach ($validatorRule as $value) {
             if (is_object($value) && $value instanceof Zend_Validate_NotEmpty) {
                 return $value;
             }

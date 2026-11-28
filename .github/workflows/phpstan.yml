@@ -8,10 +8,12 @@ jobs:
     runs-on: ubuntu-26.04
 
     steps:
+      # The analysed PHP versions are set in .phpstan.dist.neon (phpVersion). On PHP 7.4, PHPStan reports
+      # the methods with #[\ReturnTypeWillChange] as method.tentativeReturnType.
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: 7.4
+          php-version: 8.5
 
       - uses: actions/checkout@v5
 
@@ -46,15 +48,14 @@ jobs:
         with:
           path: .phpstan.cache
           key: phpstan-result-cache-${{ github.run_id }}
-  phpstan-php86:
-    name: Analyze for PHP 8.6 (experimental)
+  phpstan-latest:
+    name: Analyze with the latest PHPStan (experimental)
     runs-on: ubuntu-26.04
 
-    # Runs the latest PHPStan release, which knows PHP 8.6; a failing job does not fail the workflow
+    # Shows what the next PHPStan update will report; a failing job does not fail the workflow
     continue-on-error: true
 
     steps:
-      # On PHP 7.4, PHPStan reports the methods with #[\ReturnTypeWillChange] as method.tentativeReturnType
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
@@ -69,4 +70,4 @@ jobs:
         run: composer update phpstan/phpstan phpstan/phpstan-phpunit --prefer-dist --no-progress --ignore-platform-req=ext-*
 
       - name: PHPStan Static Analysis
-        run: XDEBUG_MODE=off php bin/phpstan.phar analyze --configuration .phpstan.php86.neon
+        run: XDEBUG_MODE=off php bin/phpstan.phar analyze --configuration .phpstan.latest.neon
