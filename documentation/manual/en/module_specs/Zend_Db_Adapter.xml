@@ -2174,6 +2174,17 @@ if (!is_null($version)) {
                         Client version 9.00.3042.00.
                     </para>
                 </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> with an offset uses the
+                        <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code> clause, which needs
+                        <acronym>SQL</acronym> Server 2012 or later. A query without an
+                        <code>ORDER BY</code> clause is wrapped into a subquery for it, so its
+                        columns need unique names. A limit without an offset uses
+                        <code>TOP</code>.
+                    </para>
+                </listitem>
             </itemizedlist>
         </sect3>
 
@@ -2270,6 +2281,17 @@ if (!is_null($version)) {
                         http://www.php.net/manual/en/ref.pdo-dblib.connection.php</ulink>
                         for more information on the <acronym>DSN</acronym> prefixes used in this
                         driver.
+                    </para>
+                </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> with an offset uses the
+                        <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code> clause, which needs
+                        <acronym>SQL</acronym> Server 2012 or later. A query without an
+                        <code>ORDER BY</code> clause is wrapped into a subquery for it, so its
+                        columns need unique names. A limit without an offset uses
+                        <code>TOP</code>.
                     </para>
                 </listitem>
             </itemizedlist>

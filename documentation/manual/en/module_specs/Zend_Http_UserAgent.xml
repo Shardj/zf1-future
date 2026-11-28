@@ -93,10 +93,10 @@
             <listitem>
                 <para>
                     <link
-                        linkend="zend.http.user-agent-features-tera-wurfl">Zend_Http_UserAgent_Features_Adapter_TeraWurfl</link>
-                    consumes the TeraWurfl API, which is built on top of <ulink
-                        url="http://wurfl.sourceforge.net/"><acronym>WURFL</acronym></ulink>,
-                    and aimed at providing a highly available, highly performant lookup mechanism.
+                        linkend="zend.http.user-agent-features-device-detector">Zend_Http_UserAgent_Features_Adapter_DeviceDetector</link>
+                    uses the open source library matomo/device-detector, which also reads the
+                    User-Agent Client Hints of current browsers. It is used automatically when
+                    the library is installed and no other features adapter is configured.
                 </para>
             </listitem>
 

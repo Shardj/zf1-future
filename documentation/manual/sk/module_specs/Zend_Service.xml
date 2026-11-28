@@ -46,11 +46,6 @@
                 <link linkend="zend.service.strikeiron">StrikeIron</link>
             </para>
         </listitem>
-        <listitem>
-            <para>
-                <link linkend="zend.service.yahoo">Yahoo!</link>
-            </para>
-        </listitem>
     </itemizedlist>
 
     <para>

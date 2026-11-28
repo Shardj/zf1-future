@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reviewed: no -->
+<sect1 id="zend.http.user-agent-features-device-detector">
+    <title>The DeviceDetector UserAgent Features Adapter</title>
+
+    <sect2 id="zend.http.user-agent-features-device-detector.intro">
+        <title>Overview</title>
+
+        <para>
+            <ulink url="https://github.com/matomo-org/device-detector">matomo/device-detector</ulink>
+            is an open source library that recognises browsers, operating systems, devices and
+            bots from the User-Agent header and from the User-Agent Client Hints
+            (<code>Sec-CH-UA-*</code> headers) of a request.
+            <classname>Zend_Http_UserAgent_Features_Adapter_DeviceDetector</classname> returns
+            its results as features of the device.
+        </para>
+
+        <para>
+            Current browsers send a reduced User-Agent header: the version of the operating
+            system is frozen and only the major version of the browser is given. The client
+            hints carry the rest, when the server asks for them with the
+            <code>Accept-CH</code> response header. With them the adapter tells, for example,
+            Windows 11 from Windows 10, which is not possible from the User-Agent header alone.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.http.user-agent-features-device-detector.quick-start">
+        <title>Quick Start</title>
+
+        <para>
+            The library is not shipped with Zend Framework. Install it with Composer:
+        </para>
+
+        <programlisting language="sh"><![CDATA[
+composer require matomo/device-detector
+]]></programlisting>
+
+        <para>
+            Nothing else is needed: once the library can be loaded,
+            <classname>Zend_Http_UserAgent</classname> uses the adapter for every browser type
+            that has no <property>features</property> configuration. A features adapter
+            configured for a browser type is used as configured.
+        </para>
+
+        <para>
+            To keep the features of the built-in parser for a browser type although the library
+            is installed, set its <property>features</property> option to
+            <constant>FALSE</constant>:
+        </para>
+
+        <programlisting language="php"><![CDATA[
+$userAgent = new Zend_Http_UserAgent(array(
+    'desktop' => array('features' => false),
+));
+]]></programlisting>
+
+        <para>
+            The adapter can also be named explicitly, like any other features adapter:
+        </para>
+
+        <programlisting language="ini"><![CDATA[
+resources.useragent.mobile.features.classname = "Zend_Http_UserAgent_Features_Adapter_DeviceDetector"
+]]></programlisting>
+    </sect2>
+
+    <sect2 id="zend.http.user-agent-features-device-detector.features">
+        <title>Features</title>
+
+        <para>
+            The features of the adapter replace those of the built-in parser with the same
+            name. Their values are the names the library uses, which differ from the names of
+            the built-in parser: <code>Microsoft Edge</code> instead of <code>Edge</code>, for
+            example, or <code>Windows</code> with the version <code>10</code> instead of
+            <code>Windows 10</code>.
+        </para>
+
+        <table id="zend.http.user-agent-features-device-detector.features.table">
+            <title>Features of the DeviceDetector adapter</title>
+
+            <tgroup cols="2">
+                <thead>
+                    <row>
+                        <entry>Feature</entry>
+                        <entry>Description</entry>
+                    </row>
+                </thead>
+
+                <tbody>
+                    <row>
+                        <entry><property>is_bot</property></entry>
+                        <entry>
+                            <constant>TRUE</constant> for a bot. For a bot, only
+                            <property>bot_name</property> and <property>bot_category</property>
+                            are set besides it.
+                        </entry>
+                    </row>
+
+                    <row>
+                        <entry>
+                            <property>browser_name</property>,
+                            <property>browser_version</property>
+                        </entry>
+                        <entry>
+                            Name and version of the browser or other client;
+                            <property>mobile_browser</property> and
+                            <property>mobile_browser_version</property> hold the same values.
+                        </entry>
+                    </row>
+
+                    <row>
+                        <entry>
+                            <property>browser_engine</property>,
+                            <property>browser_engine_version</property>
+                        </entry>
+                        <entry>Rendering engine, for example <code>Blink</code></entry>
+                    </row>
+
+                    <row>
+                        <entry><property>client_type</property></entry>
+                        <entry>Kind of client, for example <code>browser</code></entry>
+                    </row>
+
+                    <row>
+                        <entry>
+                            <property>device_os_name</property>,
+                            <property>device_os_version</property>
+                        </entry>
+                        <entry>
+                            Operating system and its version;
+                            <property>device_os</property> holds the name too.
+                        </entry>
+                    </row>
+
+                    <row>
+                        <entry><property>device_type</property></entry>
+                        <entry>
+                            Kind of device, for example <code>desktop</code>,
+                            <code>smartphone</code> or <code>tablet</code>
+                        </entry>
+                    </row>
+
+                    <row>
+                        <entry><property>is_tablet</property></entry>
+                        <entry><constant>TRUE</constant> for a tablet</entry>
+                    </row>
+
+                    <row>
+                        <entry>
+                            <property>brand_name</property>,
+                            <property>model_name</property>
+                        </entry>
+                        <entry>Brand and model of the device, when the library knows them</entry>
+                    </row>
+                </tbody>
+            </tgroup>
+        </table>
+    </sect2>
+</sect1>

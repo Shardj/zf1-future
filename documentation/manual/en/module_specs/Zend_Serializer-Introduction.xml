@@ -52,14 +52,14 @@ try {
     </para>
 
     <programlisting language="php"><![CDATA[
-$serializer = Zend_Serializer::factory('Wddx', array(
-    'comment' => 'serialized by Zend_Serializer',
+$serializer = Zend_Serializer::factory('PythonPickle', array(
+    'protocol' => 1,
 ));
 
 try {
     $serialized = $serializer->serialize(
         $data,
-        array('comment' => 'change comment')
+        array('protocol' => 2)
     );
 
     $unserialized = $serializer->unserialize(

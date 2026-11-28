@@ -54,66 +54,6 @@
         </para>
     </sect2>
 
-    <sect2 id="zend.serializer.adapter.wddx">
-        <title>Zend_Serializer_Adapter_Wddx</title>
-
-        <para>
-            <ulink url="http://wikipedia.org/wiki/WDDX">WDDX</ulink> (Web Distributed Data eXchange)
-            est à la fois un langage de programmation, une plateforme et un mecanisme de transport
-            de données entre différents environnements.
-        </para>
-
-        <para>
-            Cet adaptateur utilise simplement les fonctions PHP
-            <ulink url="http://php.net/manual/book.wddx.php">wddx_*()</ulink>. Veuillez lire
-            le manuel PHP afin de vérifier la disponibilité et l'installation de ces fonctions.
-        </para>
-
-        <para>
-            Aussi, l'extension PHP <ulink
-                url="http://php.net/manual/book.simplexml.php">SimpleXML</ulink> est utilisée
-            pour vérifier si une valeur <constant>NULL</constant> retournée par
-            <methodname>wddx_unserialize()</methodname> est basée sur une donnée sérialisée
-            <constant>NULL</constant> ou au contraire des données non valides
-        </para>
-
-        <para>
-            Les options disponibles sont:
-        </para>
-
-        <table id="zend.serializer.adapter.wddx.table.options">
-            <title>Options Zend_Serializer_Adapter_Wddx</title>
-
-            <tgroup cols="4">
-                 <thead>
-                      <row>
-                          <entry>Option</entry>
-
-                          <entry>Type de donnée</entry>
-
-                          <entry>Valeur par défaut</entry>
-
-                          <entry>Description</entry>
-                    </row>
-                 </thead>
-
-                 <tbody>
-                      <row>
-                          <entry><emphasis>comment</emphasis></entry>
-
-                          <entry><type>chaine</type></entry>
-
-                          <entry></entry>
-
-                          <entry>
-                            Un commentaire qui apparait dans l'en-tête du paquet.
-                          </entry>
-                      </row>
-                  </tbody>
-             </tgroup>
-        </table>
-    </sect2>
-
     <sect2 id="zend.serializer.adapter.json">
         <title>Zend_Serializer_Adapter_Json</title>
 
@@ -185,22 +125,6 @@
                   </tbody>
              </tgroup>
         </table>
-    </sect2>
-
-    <sect2 id="zend.serializer.adapter.amf03">
-        <title>Zend_Serializer_Adapter_Amf 0 et 3</title>
-
-        <para>
-            Les adaptateurs <acronym>AMF</acronym>, <classname>Zend_Serializer_Adapter_Amf0</classname>
-            et <classname>Zend_Serializer_Adapter_Amf3</classname>, sont un pont vers le sérialiseur
-            du composant <classname>Zend_Amf</classname>. Veuillez lire la documentation de <link
-                linkend= "zend.amf.introduction">Zend_Amf documentation</link> pour plus
-            d'informations.
-        </para>
-
-        <para>
-            Aucune option de configuration n'existe pour cet adaptateur.
-        </para>
     </sect2>
 
     <sect2 id="zend.serializer.adapter.pythonpickle">

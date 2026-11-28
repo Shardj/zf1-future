@@ -233,61 +233,6 @@
         </para>
     </sect2>
 
-    <sect2 id="zend.captcha.adapters.recaptcha">
-        <title>Zend_Captcha_ReCaptcha</title>
-
-        <para>
-            <classname>Zend_Captcha_ReCaptcha</classname> アダプタは、<link
-                linkend="zend.service.recaptcha">Zend_Service_ReCaptcha</link>
-            を使用して <acronym>CAPTCHA</acronym> の生成と検証を行います。
-            次のメソッドを公開しています。
-        </para>
-
-        <itemizedlist>
-            <listitem><para>
-                <methodname>setPrivKey($key)</methodname> と <methodname>getPrivKey()</methodname>
-                で、ReCaptcha サービスで使用する秘密鍵を指定します。
-                これはオブジェクトの作成時に指定する必要がありますが、
-                その後いつでも上書きできます。
-            </para></listitem>
-
-            <listitem><para>
-                <methodname>setPubKey($key)</methodname> と <methodname>getPubKey()</methodname>
-                で、ReCaptcha サービスで使用する公開鍵を指定します。
-                これはオブジェクトの作成時に指定する必要がありますが、
-                その後いつでも上書きできます。
-            </para></listitem>
-
-            <listitem><para>
-                <methodname>setService(Zend_Service_ReCaptcha $service)</methodname> と
-                <methodname>getService()</methodname> で、
-                ReCaptcha サービスオブジェクトを取得したり取得したりします。
-            </para></listitem>
-
-            <!-- TODO : to be translated -->
-            <listitem>
-                <para>
-                    <methodname>isValid($value, $context = null)</methodname> validates the user's
-                    input against the ReCaptcha service.  <varname>$value</varname> is an array with the following
-                    keys:
-                    <itemizedlist>
-                        <listitem>
-                            <para>
-                                <varname>recaptcha_challenge_field</varname> - Value of the ReCaptcha widget's 
-                                challenge field (hidden)
-                            </para>
-                        </listitem>
-                        <listitem>
-                            <para>
-                                <varname>recaptcha_response_field</varname> - Value of the ReCaptcha widget's
-                                user input field
-                            </para>
-                        </listitem>
-                    </itemizedlist>
-                </para>
-            </listitem>
-        </itemizedlist>
-    </sect2>
 </sect1>
 <!--
 vim:se ts=4 sw=4 et:

@@ -171,19 +171,6 @@
             <row>
                 <entry>
                     <emphasis>
-                        <ulink url="http://www.php.net/manual/en/ref.datetime.php">date</ulink>
-                    </emphasis>
-                </entry>
-                <entry>Débil</entry>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.amf.html">
-                        <classname>Zend_Amf</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <emphasis>
                         <ulink url="http://www.php.net/manual/en/ref.dba.php">dba</ulink>
                     </emphasis>
                 </entry>
@@ -200,19 +187,12 @@
                 <entry>---</entry>
             </row>
             <row>
-                <entry morerows="13" valign="middle">
+                <entry morerows="11" valign="middle">
                     <emphasis>
                         <ulink url="http://www.php.net/manual/en/ref.dom.php">dom</ulink>
                     </emphasis>
                 </entry>
-                <entry morerows="13" valign="middle">Hard</entry>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.amf.html">
-                        <classname>Zend_Amf</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
+                <entry morerows="11" valign="middle">Hard</entry>
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.dom.html">
                         <classname>Zend_Dom</classname>
@@ -279,13 +259,6 @@
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.service.flickr.html">
                         <classname>Zend_Service_Flickr</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.service.yahoo.html">
-                        <classname>Zend_Service_Yahoo</classname>
                     </ulink>
                 </entry>
             </row>
@@ -541,19 +514,6 @@
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.feed.html">
                         <classname>Zend_Feed</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <emphasis>
-                        <ulink url="http://www.php.net/manual/en/ref.mcrypt.php">mcrypt</ulink>
-                    </emphasis>
-                </entry>
-                <entry>Fuerte</entry>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.service.recaptcha.html">
-                        <classname>Zend_Service_ReCaptcha</classname>
                     </ulink>
                 </entry>
             </row>
@@ -948,7 +908,7 @@
                 <entry>---</entry>
             </row>
             <row>
-                <entry morerows="6" valign="middle">
+                <entry morerows="5" valign="middle">
                     <emphasis>
                         <ulink url="http://www.php.net/manual/en/ref.simplexml.php">SimpleXML</ulink>
                     </emphasis>
@@ -992,14 +952,6 @@
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.xmlrpc.html">
                         <classname>Zend_XmlRpc</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>Débil</entry>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.amf.html">
-                        <classname>Zend_Amf</classname>
                     </ulink>
                 </entry>
             </row>
@@ -1104,15 +1056,6 @@
                 <entry>
                     <emphasis>
                         <ulink url="http://www.php.net/manual/en/ref.tokenizer.php">tokenizer</ulink>
-                    </emphasis>
-                </entry>
-                <entry>---</entry>
-                <entry>---</entry>
-            </row>
-            <row>
-                <entry>
-                    <emphasis>
-                        <ulink url="http://www.php.net/manual/en/ref.wddx.php">wddx</ulink>
                     </emphasis>
                 </entry>
                 <entry>---</entry>

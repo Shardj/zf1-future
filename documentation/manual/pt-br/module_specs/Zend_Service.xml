@@ -67,12 +67,6 @@
 
         <listitem>
             <para>
-                <link linkend="zend.service.recaptcha">ReCaptcha</link>
-            </para>
-        </listitem>
-
-        <listitem>
-            <para>
                 <link linkend="zend.service.short-url">ShortUrl</link>
             </para>
         </listitem>
@@ -101,11 +95,6 @@
             </para>
         </listitem>
 
-        <listitem>
-            <para>
-                <link linkend="zend.service.yahoo">Yahoo!</link>
-            </para>
-        </listitem>
     </itemizedlist>
 
     <para>

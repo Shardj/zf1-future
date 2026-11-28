@@ -144,8 +144,16 @@
         <title>Zend_Cache_Backend_Sqlite</title>
 
         <para>
-            This (extended) backends stores cache records into a SQLite database.
+            This (extended) backends stores cache records into a SQLite 3 database. It needs
+            the <code>pdo_sqlite</code> extension.
         </para>
+
+        <note>
+            <para>
+                A cache file written with the SQLite 2 extension of <acronym>PHP</acronym> 5
+                cannot be read. Delete it; the backend creates a new database file.
+            </para>
+        </note>
 
         <para>
             Available options are :
@@ -374,94 +382,6 @@
 
         <para>
             There is no option for this backend.
-        </para>
-    </sect2>
-
-    <sect2 id="zend.cache.backends.xcache">
-        <title>Zend_Cache_Backend_Xcache</title>
-
-        <para>
-            This backends stores cache records in shared memory through
-            the <ulink url="http://xcache.lighttpd.net/">XCache</ulink> extension
-            (which is of course need for using this backend).
-        </para>
-
-        <para>
-            Be careful : with this backend, "tags" are not supported for the moment as
-            the "doNotTestCacheValidity=true" argument.
-        </para>
-
-        <para>
-            Available options are :
-        </para>
-
-        <table id="zend.cache.backends.xcache.table">
-            <title>Xcache Backend Options</title>
-
-            <tgroup cols="4">
-                <thead>
-                    <row>
-                        <entry>Option</entry>
-                        <entry>Data Type</entry>
-                        <entry>Default Value</entry>
-                        <entry>Description</entry>
-                    </row>
-                </thead>
-
-                <tbody>
-                    <row>
-                        <entry><emphasis>user</emphasis></entry>
-                        <entry><type>String</type></entry>
-                        <entry><constant>NULL</constant></entry>
-
-                        <entry>
-                            <filename>xcache.admin.user</filename>, necessary for the
-                            <methodname>clean()</methodname> method
-                        </entry>
-                    </row>
-
-                    <row>
-                        <entry><emphasis>password</emphasis></entry>
-                        <entry><type>String</type></entry>
-                        <entry><constant>NULL</constant></entry>
-
-                        <entry>
-                            <filename>xcache.admin.pass</filename> (in clear form, not
-                            <acronym>MD5</acronym>), necessary for the
-                            <methodname>clean()</methodname> method
-                        </entry>
-                    </row>
-                </tbody>
-            </tgroup>
-        </table>
-    </sect2>
-
-    <sect2 id="zend.cache.backends.platform">
-        <title>Zend_Cache_Backend_ZendPlatform</title>
-
-        <para>
-            This backend uses content caching <acronym>API</acronym> of the <ulink
-                url="http://www.zend.com/en/products/platform/">Zend Platform</ulink> product.
-            Naturally, to use this backend you need to have Zend Platform installed.
-        </para>
-
-        <para>
-            This backend supports tags, but does not support
-            <constant>CLEANING_MODE_NOT_MATCHING_TAG</constant> cleaning mode.
-        </para>
-
-        <para>
-            Specify this backend using a word separator -- '-', '.', ' ', or '_'
-            -- between the words 'Zend' and 'Platform' when using the
-            <methodname>Zend_Cache::factory()</methodname> method:
-        </para>
-
-        <programlisting language="php"><![CDATA[
-$cache = Zend_Cache::factory('Core', 'Zend Platform');
-]]></programlisting>
-
-        <para>
-            There are no options for this backend.
         </para>
     </sect2>
 

@@ -130,7 +130,6 @@
                             <ulink url="http://framework.zend.com/manual/en/zend.service.amazon.html"><code>Zend_Service_Amazon</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.service.delicious.html"><code>Zend_Service_Delicious</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.service.flickr.html"><code>Zend_Service_Flickr</code></ulink>,
-                            <ulink url="http://framework.zend.com/manual/en/zend.service.yahoo.html"><code>Zend_Service_Yahoo</code></ulink>,
                             <ulink url="http://framework.zend.com/manual/en/zend.xmlrpc.html"><code>Zend_XmlRpc</code></ulink>
                         </entry>
                     </row>
@@ -468,11 +467,6 @@
                     </row>
                     <row>
                         <entry><ulink url="http://www.php.net/manual/en/ref.tokenizer.php"><code>tokenizer</code></ulink></entry>
-                        <entry>---</entry>
-                        <entry></entry>
-                    </row>
-                    <row>
-                        <entry><ulink url="http://www.php.net/manual/en/ref.wddx.php"><code>wddx</code></ulink></entry>
                         <entry>---</entry>
                         <entry></entry>
                     </row>
@@ -853,15 +847,6 @@
                         <entry><ulink url="http://framework.zend.com/manual/en/zend.service.strikeiron.html"><code>Zend_Service_StrikeIron</code></ulink></entry>
                         <entry>
                             <ulink url="http://www.php.net/manual/en/ref.soap.php"><code>soap</code></ulink>
-                            ( Závislost )
-                        </entry>
-                    </row>
-                    <row>
-                        <entry><ulink url="http://framework.zend.com/manual/en/zend.service.yahoo.html"><code>Zend_Service_Yahoo</code></ulink></entry>
-                        <entry>
-                            <ulink url="http://www.php.net/manual/en/ref.dom.php"><code>dom</code></ulink>
-                            ( Závislost )
-                            <ulink url="http://www.php.net/manual/en/ref.libxml.php"><code>libxml</code></ulink>
                             ( Závislost )
                         </entry>
                     </row>

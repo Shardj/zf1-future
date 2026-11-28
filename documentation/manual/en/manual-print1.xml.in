@@ -49,12 +49,6 @@
         <xi:include href="module_specs/Zend_Acl-Advanced.xml" />
     </chapter>
 
-    <chapter id="zend.amf">
-        <title>Zend_Amf</title>
-        <xi:include href="module_specs/Zend_Amf.xml" />
-        <xi:include href="module_specs/Zend_Amf-Server.xml" />
-    </chapter>
-
     <chapter id="zend.application">
         <title>Zend_Application</title>
         <xi:include href="module_specs/Zend_Application-Introduction.xml" />
