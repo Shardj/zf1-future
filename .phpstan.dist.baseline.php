@@ -1382,12 +1382,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Http/UserAgent/AbstractDevice.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Value assigned to variable $return is never read before being overwritten.',
-	'identifier' => 'assign.overwritten',
-	'count' => 3,
-	'path' => __DIR__ . '/library/Zend/Http/UserAgent/Mobile.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #2 $assoc of function json_decode expects bool|null, int given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
