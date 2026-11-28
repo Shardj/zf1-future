@@ -112,6 +112,7 @@ class Zend_Xml_Security
             if (!self::isPhpFpm()) {
                 foreach ($dom->childNodes as $child) {
                     if ($child->nodeType === XML_DOCUMENT_TYPE_NODE) {
+                        /** @var DOMDocumentType $child */
                         if ($child->entities->length > 0) {
                             require_once 'Exception.php';
                             require_once 'Zend/Xml/Exception.php';

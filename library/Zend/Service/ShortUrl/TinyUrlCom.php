@@ -93,6 +93,9 @@ class Zend_Service_ShortUrl_TinyUrlCom extends Zend_Service_ShortUrl_AbstractSho
         $results = $dom->query('a#redirecturl');
 
         //get href URL
-        return $results->current()->getAttribute('href');
+        /** @var DOMElement $link */
+        $link = $results->current();
+
+        return $link->getAttribute('href');
     }
 }
