@@ -1891,6 +1891,12 @@ if (!is_null($version)) {
                         is 1.0.1924.0. and the <acronym>MSSQL</acronym> Server
                         Native Client version 9.00.3042.00. </para>
                 </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> con un desplazamiento utiliza la cláusula <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code>, que requiere <acronym>SQL</acronym> Server 2012 o posterior. Una consulta sin <code>ORDER BY</code> se envuelve para ello en una subconsulta, por lo que sus columnas necesitan nombres únicos. Un límite sin desplazamiento utiliza <code>TOP</code>.
+                    </para>
+                </listitem>
             </itemizedlist>
         </sect3>
 
@@ -1971,6 +1977,12 @@ if (!is_null($version)) {
                             http://www.php.net/manual/en/ref.pdo-dblib.connection.php</ulink>
                         for more information on the DSN prefixes used in this
                         driver. </para>
+                </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> con un desplazamiento utiliza la cláusula <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code>, que requiere <acronym>SQL</acronym> Server 2012 o posterior. Una consulta sin <code>ORDER BY</code> se envuelve para ello en una subconsulta, por lo que sus columnas necesitan nombres únicos. Un límite sin desplazamiento utiliza <code>TOP</code>.
+                    </para>
                 </listitem>
             </itemizedlist>
         </sect3>

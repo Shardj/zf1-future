@@ -121,6 +121,12 @@
         <para>
             Ten backend przechowuje rekordy bufora w bazie SQLite.
         </para>
+
+        <note>
+            <para>
+                Ten backend używa bazy danych SQLite 3 i wymaga rozszerzenia <code>pdo_sqlite</code>. Pliku pamięci podręcznej zapisanego przez rozszerzenie SQLite 2 z <acronym>PHP</acronym> 5 nie można odczytać: usuń go, a backend utworzy nowy plik bazy danych.
+            </para>
+        </note>
         <para>
             Dostępne opcje to:
         </para>

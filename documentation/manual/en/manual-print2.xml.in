@@ -49,15 +49,15 @@
         <xi:include href="module_specs/Zend_Locale-Parsing.xml" />
         <xi:include href="module_specs/Zend_Locale-DatesTimes.xml" />
         <xi:include href="module_specs/Zend_Locale-AppendixLanguages.xml" />
-        <xi:include href="module_specs/Zend_Locale-Migration.xml" />
     </chapter>
 
     <chapter id="zend.log">
         <title>Zend_Log</title>
         <xi:include href="module_specs/Zend_Log-Overview.xml" />
-        <xi:include href="module_specs/Zend_Log-Writers.xml" parse="xml" />
+        <xi:include href="module_specs/Zend_Log-Writers.xml" />
         <xi:include href="module_specs/Zend_Log-Formatters.xml" />
         <xi:include href="module_specs/Zend_Log-Filters.xml" />
+        <xi:include href="module_specs/Zend_Log-Factory.xml" />
     </chapter>
 
     <chapter id="zend.mail">
@@ -76,6 +76,14 @@
         <xi:include href="module_specs/Zend_Mail-SmtpAuthentication.xml" />
         <xi:include href="module_specs/Zend_Mail-SmtpSecure.xml" />
         <xi:include href="module_specs/Zend_Mail_Read.xml" />
+    </chapter>
+
+    <chapter id="zend.markup">
+        <title>Zend_Markup</title>
+        <xi:include href="module_specs/Zend_Markup.xml" />
+        <xi:include href="module_specs/Zend_Markup-Getting-Started.xml" />
+        <xi:include href="module_specs/Zend_Markup-Parsers.xml" />
+        <xi:include href="module_specs/Zend_Markup-Renderers.xml" />
     </chapter>
 
     <chapter id="zend.measure">
@@ -101,11 +109,24 @@
         <xi:include href="module_specs/Zend_Mime_Part.xml" />
     </chapter>
 
+    <chapter id="zend.mobile.push">
+        <title>Zend_Mobile_Push</title>
+        <xi:include href="module_specs/Zend_Mobile_Push-Introduction.xml" />
+        <xi:include href="module_specs/Zend_Mobile_Push-Apns.xml" />
+        <xi:include href="module_specs/Zend_Mobile_Push-Gcm.xml" />
+        <xi:include href="module_specs/Zend_Mobile_Push-Mpns.xml" />
+    </chapter>
+
     <chapter id="zend.navigation">
         <title>Zend_Navigation</title>
         <xi:include href="module_specs/Zend_Navigation-Introduction.xml" />
         <xi:include href="module_specs/Zend_Navigation-Pages.xml" />
         <xi:include href="module_specs/Zend_Navigation-Containers.xml" />
+    </chapter>
+
+    <chapter id="zend.oauth">
+        <title>Zend_Oauth</title>
+        <xi:include href="module_specs/Zend_Oauth-Introduction.xml" />
     </chapter>
 
     <chapter id="zend.openid">
@@ -130,6 +151,7 @@
         <xi:include href="module_specs/Zend_Pdf-Save.xml" />
         <xi:include href="module_specs/Zend_Pdf-Pages.xml" />
         <xi:include href="module_specs/Zend_Pdf-Drawing.xml" />
+        <xi:include href="module_specs/Zend_Pdf-InteractiveFeatures.xml" />
         <xi:include href="module_specs/Zend_Pdf-Properties.xml" />
         <xi:include href="module_specs/Zend_Pdf-Usage.xml" />
     </chapter>
@@ -137,6 +159,16 @@
     <chapter id="zend.progressbar">
         <title>Zend_ProgressBar</title>
         <xi:include href="module_specs/Zend_ProgressBar.xml" />
+    </chapter>
+
+    <chapter id="zend.queue">
+        <title>Zend_Queue</title>
+        <xi:include href="module_specs/Zend_Queue-Introduction.xml" />
+        <xi:include href="module_specs/Zend_Queue-Example.xml" />
+        <xi:include href="module_specs/Zend_Queue-Framework.xml" />
+        <xi:include href="module_specs/Zend_Queue-Adapters.xml" />
+        <xi:include href="module_specs/Zend_Queue-Custom.xml" />
+        <xi:include href="module_specs/Zend_Queue-Stomp.xml" />
     </chapter>
 
     <chapter id="zend.reflection">
@@ -172,6 +204,23 @@
         <xi:include href="module_specs/Zend_Search_Lucene-BestPractice.xml" />
     </chapter>
 
+    <chapter id="zend.serializer">
+        <title>Zend_Serializer</title>
+        <xi:include href="module_specs/Zend_Serializer-Introduction.xml">
+            <xi:fallback>
+                <xi:include
+                    href="../en/module_specs/Zend_Serializer-Introduction.xml" />
+            </xi:fallback>
+        </xi:include>
+
+        <xi:include href="module_specs/Zend_Serializer-Adapter.xml">
+            <xi:fallback>
+                <xi:include
+                    href="../en/module_specs/Zend_Serializer-Adapter.xml" />
+            </xi:fallback>
+        </xi:include>
+    </chapter>
+
     <chapter id="zend.server">
         <title>Zend_Server</title>
         <xi:include href="module_specs/Zend_Server.xml" />
@@ -185,6 +234,9 @@
         <xi:include href="module_specs/Zend_Service_Amazon.xml" />
         <xi:include href="module_specs/Zend_Service_Amazon_Ec2.xml" />
         <xi:include href="module_specs/Zend_Service_Amazon_Ec2-Instance.xml" />
+        <xi:include href="module_specs/Zend_Service_Amazon_Ec2-WindowsInstance.xml" />
+        <xi:include href="module_specs/Zend_Service_Amazon_Ec2-ReservedInstance.xml" />
+        <xi:include href="module_specs/Zend_Service_Amazon_Ec2-CloudWatch.xml" />
         <xi:include href="module_specs/Zend_Service_Amazon_Ec2-Image.xml" />
         <xi:include href="module_specs/Zend_Service_Amazon_Ec2-Ebs.xml" />
         <xi:include href="module_specs/Zend_Service_Amazon_Ec2-Elasticip.xml" />
@@ -192,14 +244,32 @@
         <xi:include href="module_specs/Zend_Service_Amazon_Ec2-RegionsAndAvalibilityZones.xml" />
         <xi:include href="module_specs/Zend_Service_Amazon_Ec2-Securitygroups.xml" />
         <xi:include href="module_specs/Zend_Service_Amazon_S3.xml" />
-        <xi:include href="module_specs/Zend_Service_Audioscrobbler.xml" />
+        <xi:include href="module_specs/Zend_Service_Amazon_Sqs.xml" />
         <xi:include href="module_specs/Zend_Service_Delicious.xml" />
+        <xi:include href="module_specs/Zend_Service_Ebay.xml" />
+        <xi:include href="module_specs/Zend_Service_Ebay_Finding.xml" />
         <xi:include href="module_specs/Zend_Service_Flickr.xml" />
+        <xi:include href="module_specs/Zend_Service_LastFm.xml" />
+        <xi:include href="module_specs/Zend_Service_LiveDocx.xml" />
+        <xi:include href="module_specs/Zend_Service_Rackspace.xml" />
+        <xi:include href="module_specs/Zend_Service_Rackspace_Files.xml" />
+        <xi:include href="module_specs/Zend_Service_Rackspace_Servers.xml" />
+        <xi:include href="module_specs/Zend_Service-SiteVerify.xml" />
+        <xi:include href="module_specs/Zend_Service_ShortUrl.xml" />
         <xi:include href="module_specs/Zend_Service_SlideShare.xml" />
         <xi:include href="module_specs/Zend_Service_StrikeIron-Overview.xml" />
         <xi:include href="module_specs/Zend_Service_StrikeIron-BundledServices.xml" />
         <xi:include href="module_specs/Zend_Service_StrikeIron-AdvancedUses.xml" />
-        <xi:include href="module_specs/Zend_Service_Twitter.xml" parse="xml" />
+        <xi:include href="module_specs/Zend_Service_Twitter.xml" parse="xml">
+            <xi:fallback>
+                <xi:include href="../en/module_specs/Zend_Service_Twitter.xml" parse="xml" />
+            </xi:fallback>
+        </xi:include>
+        <xi:include href="module_specs/Zend_Service_WindowsAzure.xml" />
+        <xi:include href="module_specs/Zend_Service_WindowsAzure_Blob.xml" />
+        <xi:include href="module_specs/Zend_Service_WindowsAzure_Manager.xml" />
+        <xi:include href="module_specs/Zend_Service_WindowsAzure_Queue.xml" />
+        <xi:include href="module_specs/Zend_Service_WindowsAzure_Table.xml" />
     </chapter>
 
     <chapter id="zend.session">
@@ -228,7 +298,8 @@
     <chapter id="zend.test">
         <title>Zend_Test</title>
         <xi:include href="module_specs/Zend_Test.xml" />
-        <xi:include href="module_specs/Zend_Test-PHPUnit.xml" parse="xml" />
+        <xi:include href="module_specs/Zend_Test-PHPUnit.xml" />
+        <xi:include href="module_specs/Zend_Test-PHPUnit-Db.xml" />
     </chapter>
 
     <chapter id="zend.text">
@@ -243,6 +314,12 @@
         <xi:include href="module_specs/Zend_TimeSync-Working.xml" />
     </chapter>
 
+    <chapter id="zend.tool">
+        <title>Zend_Tool</title>
+        <xi:include href="module_specs/Zend_Tool-Usage-CLI.xml" />
+        <xi:include href="module_specs/Zend_Tool-Extending.xml" />
+    </chapter>
+
     <chapter id="zend.tool.framework">
         <title>Zend_Tool_Framework</title>
         <xi:include href="module_specs/Zend_Tool_Framework-Introduction.xml" />
@@ -250,6 +327,7 @@
         <xi:include href="module_specs/Zend_Tool_Framework-Architecture.xml" />
         <xi:include href="module_specs/Zend_Tool_Framework-WritingProviders.xml" />
         <xi:include href="module_specs/Zend_Tool_Framework-SystemProviders.xml" />
+        <xi:include href="module_specs/Zend_Tool_Framework-Extending.xml" />
     </chapter>
 
     <chapter id="zend.tool.project">
@@ -265,12 +343,16 @@
         <xi:include href="module_specs/Zend_Translate-Introduction.xml" />
         <xi:include href="module_specs/Zend_Translate-Adapters.xml" />
         <xi:include href="module_specs/Zend_Translate-Using.xml" />
-        <xi:include href="module_specs/Zend_Translate-Migration.xml" />
+        <xi:include href="module_specs/Zend_Translate-SourceCreation.xml" />
+        <xi:include href="module_specs/Zend_Translate-Additional.xml" />
+        <xi:include href="module_specs/Zend_Translate-Plurals.xml" />
     </chapter>
+
     <chapter id="zend.uri">
         <title>Zend_Uri</title>
         <xi:include href="module_specs/Zend_Uri.xml" />
     </chapter>
+
     <chapter id="zend.validate">
         <title>Zend_Validate</title>
         <xi:include href="module_specs/Zend_Validate.xml" />
@@ -279,23 +361,30 @@
         <xi:include href="module_specs/Zend_Validate-WritingValidators.xml" />
         <xi:include href="module_specs/Zend_Validate-Messages.xml" />
     </chapter>
+
     <chapter id="zend.version">
         <title>Zend_Version</title>
         <xi:include href="module_specs/Zend_Version.xml" />
     </chapter>
+
     <chapter id="zend.view">
         <title>Zend_View</title>
         <xi:include href="module_specs/Zend_View-Introduction.xml" />
         <xi:include href="module_specs/Zend_View-Controllers.xml" />
         <xi:include href="module_specs/Zend_View-Scripts.xml" />
-        <xi:include href="module_specs/Zend_View-Helpers.xml" parse="xml" />
+        <xi:include href="module_specs/Zend_View-Helpers.xml" parse="xml">
+            <xi:fallback>
+                <xi:include href="../en/module_specs/Zend_View-Helpers.xml" parse="xml" />
+            </xi:fallback>
+        </xi:include>
         <xi:include href="module_specs/Zend_View-Abstract.xml" />
-        <xi:include href="module_specs/Zend_View-Migration.xml" />
     </chapter>
+
     <chapter id="zend.wildfire">
         <title>Zend_Wildfire</title>
         <xi:include href="module_specs/Zend_Wildfire.xml" />
     </chapter>
+
     <chapter id="zend.xmlrpc">
         <title>Zend_XmlRpc</title>
         <xi:include href="module_specs/Zend_XmlRpc.xml" />

@@ -2014,6 +2014,12 @@ if (!is_null($version)) {
                         Native Clients 9.00.3042.00.
                     </para>
                 </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> mit einem Offset verwendet die Klausel <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code>, die <acronym>SQL</acronym> Server 2012 oder neuer voraussetzt. Eine Abfrage ohne <code>ORDER BY</code> wird dafür in eine Unterabfrage verpackt, ihre Spalten brauchen daher eindeutige Namen. Ein Limit ohne Offset verwendet <code>TOP</code>.
+                    </para>
+                </listitem>
             </itemizedlist>
         </sect3>
 
@@ -2225,6 +2231,12 @@ if (!is_null($version)) {
                             url="http://www.php.net/manual/de/ref.pdo-dblib.connection.php">http://www.php.net/manual/de/ref.pdo-dblib.connection.php</ulink>
                         für weitere Informationen über die <acronym>DNS</acronym> Prefixe die von
                         diesem Treiber verwendet werden.
+                    </para>
+                </listitem>
+
+                <listitem>
+                    <para>
+                        <methodname>limit()</methodname> mit einem Offset verwendet die Klausel <code>OFFSET ... ROWS FETCH NEXT ... ROWS ONLY</code>, die <acronym>SQL</acronym> Server 2012 oder neuer voraussetzt. Eine Abfrage ohne <code>ORDER BY</code> wird dafür in eine Unterabfrage verpackt, ihre Spalten brauchen daher eindeutige Namen. Ein Limit ohne Offset verwendet <code>TOP</code>.
                     </para>
                 </listitem>
             </itemizedlist>

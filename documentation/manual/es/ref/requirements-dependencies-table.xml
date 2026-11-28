@@ -35,7 +35,7 @@
                 </entry>
             </row>
             <row>
-                <entry morerows="24" valign="middle">
+                <entry morerows="23" valign="middle">
                     <emphasis>
                         <ulink url="http://framework.zend.com/manual/en/zend.auth.html">
                             <classname>Zend_Auth</classname>
@@ -50,7 +50,7 @@
                 </entry>
             </row>
             <row>
-                <entry morerows="4" valign="middle">Soft</entry>
+                <entry morerows="3" valign="middle">Soft</entry>
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.db.html">
                         <classname>Zend_Db</classname>
@@ -1522,7 +1522,7 @@
                 </entry>
             </row>
             <row>
-                <entry morerows="7" valign="middle">
+                <entry morerows="8" valign="middle">
                     <emphasis>
                         <ulink url="http://framework.zend.com/manual/en/zend.http.html">
                             <classname>Zend_Http</classname>
@@ -1566,7 +1566,7 @@
                 </entry>
             </row>
             <row>
-                <entry morerows="2" valign="middle">Sub</entry>
+                <entry morerows="3" valign="middle">Sub</entry>
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.date.html">
                         <classname>Zend_Date</classname>
@@ -3252,81 +3252,6 @@
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.service.html">
                         <classname>Zend_Service</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.uri.html">
-                        <classname>Zend_Uri</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.validate.html">
-                        <classname>Zend_Validate</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry morerows="2" valign="middle">Sub</entry>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.date.html">
-                        <classname>Zend_Date</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.filter.html">
-                        <classname>Zend_Filter</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.registry.html">
-                        <classname>Zend_Registry</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry morerows="8" valign="middle">
-                    <emphasis>
-                        <ulink
-                            url="http://framework.zend.com/manual/en/zend.service.audioscrobbler.html"
-                        >
-                            <classname>Zend_Service_Audioscrobbler</classname>
-                        </ulink>
-                    </emphasis>
-                </entry>
-                <entry morerows="1" valign="middle">Hard</entry>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.exception.html">
-                        <classname>Zend_Exception</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.http.html">
-                        <classname>Zend_Http</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry morerows="3" valign="middle">Fix</entry>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.loader.html">
-                        <classname>Zend_Loader</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.locale.html">
-                        <classname>Zend_Locale</classname>
                     </ulink>
                 </entry>
             </row>

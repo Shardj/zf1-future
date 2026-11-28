@@ -31,11 +31,6 @@
         </listitem>
         <listitem>
             <para>
-                <link linkend="zend.service.audioscrobbler">Audioscrobbler</link>
-            </para>
-        </listitem>
-        <listitem>
-            <para>
                 <link linkend="zend.service.delicious">Del.icio.us</link>
             </para>
         </listitem>
@@ -50,6 +45,12 @@
         <listitem>
             <para>
                 <link linkend="zend.service.flickr">Flickr</link>
+            </para>
+        </listitem>
+
+        <listitem>
+            <para>
+                <link linkend="zend.service.lastfm">Last.fm</link>
             </para>
         </listitem>
 

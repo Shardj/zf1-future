@@ -178,7 +178,7 @@
                     <row>
                         <entry>iconv</entry>
                         <entry>Bağımlı</entry>
-                        <entry>Zend_Locale_Format, Zend_Mime_Decode, Zend_Pdf, Zend_Search_Lucene, Zend_Service_Audioscrobbler, Zend_Service_Flickr, Zend_XmlRpc_Client</entry>
+                        <entry>Zend_Locale_Format, Zend_Mime_Decode, Zend_Pdf, Zend_Search_Lucene, Zend_Service_Flickr, Zend_XmlRpc_Client</entry>
                     </row>
                     <row>
                         <entry>imap</entry>
@@ -384,7 +384,7 @@
                     <row>
                         <entry>SimpleXML</entry>
                         <entry>Bağımlı</entry>
-                        <entry>Zend_Config_Xml, Zend_Feed, Zend_Rest_Client, Zend_Service_Audioscrobbler, Zend_XmlRpc</entry>
+                        <entry>Zend_Config_Xml, Zend_Feed, Zend_Rest_Client, Zend_XmlRpc</entry>
                     </row>
                     <row>
                         <entry>soap</entry>

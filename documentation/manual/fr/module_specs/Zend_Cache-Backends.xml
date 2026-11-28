@@ -138,6 +138,12 @@
             SQLite.
         </para>
 
+        <note>
+            <para>
+                Ce backend utilise une base de données SQLite 3 et nécessite l'extension <code>pdo_sqlite</code>. Un fichier de cache écrit avec l'extension SQLite 2 de <acronym>PHP</acronym> 5 ne peut pas être lu : supprimez-le, le backend crée un nouveau fichier de base de données.
+            </para>
+        </note>
+
         <para>Les options disponibles sont&#160;:</para>
 
         <table id="zend.cache.backends.sqlite.table">

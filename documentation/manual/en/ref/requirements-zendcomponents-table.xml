@@ -873,8 +873,8 @@
                 <entry morerows="2" valign="middle">
                     <emphasis>
                         <ulink
-                            url="&zf.manual.link;/zend.service.audioscrobbler.html">
-                            <classname>Zend_Service_Audioscrobbler</classname>
+                            url="&zf.manual.link;/zend.service.lastfm.html">
+                            <classname>Zend_Service_LastFm</classname>
                         </ulink>
                     </emphasis>
                 </entry>

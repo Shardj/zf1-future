@@ -25,12 +25,14 @@
     <itemizedlist>
         <listitem><para><link linkend="zend.service.akismet">Akismet</link></para></listitem>
         <listitem><para><link linkend="zend.service.amazon">Amazon</link></para></listitem>
-        <listitem>
-            <para><link linkend="zend.service.audioscrobbler">Audioscrobbler</link></para>
-        </listitem>
-
         <listitem><para><link linkend="zend.service.delicious">Del.icio.us</link></para></listitem>
         <listitem><para><link linkend="zend.service.flickr">Flickr</link></para></listitem>
+
+        <listitem>
+            <para>
+                <link linkend="zend.service.lastfm">Last.fm</link>
+            </para>
+        </listitem>
         <listitem><para><link linkend="zend.service.livedocx">LiveDocx</link></para></listitem>
         <listitem><para><link linkend="zend.service.slideshare">SlideShare</link></para></listitem>
         <listitem><para><link linkend="zend.service.strikeiron">StrikeIron</link></para></listitem>

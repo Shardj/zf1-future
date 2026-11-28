@@ -119,6 +119,10 @@ $mail = new Zend_Mail_Storage_Maildir(array('dirname' =>
 ]]></programlisting>
 
         <para>
+            Maildir フォルダのメッセージには、配送時刻で始まるファイル名の順に番号が付けられます。
+        </para>
+
+        <para>
          どちらのコンストラクタも、もし読み込めなかった場合は
          <classname>Zend_Mail_Exception</classname> をスローします。
         </para>

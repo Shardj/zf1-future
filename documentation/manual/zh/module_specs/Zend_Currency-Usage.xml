@@ -177,7 +177,7 @@ echo $currency->toCurrency(1000, array('script' => 'Arab'));
                     <emphasis role="strong">Script</emphasis>:
                 </para>
                 <para>
-                    Script 用来显示数字，它的详细用法可以从 <code>Zend_Locale</code> 的文档 <link linkend="zend.locale.appendix.numberscripts.supported"> 被支持的数字 scripts</link>找到。
+                    Script 用来显示数字，它的详细用法可以从 <code>Zend_Locale</code> 的文档 <link linkend="zend.locale.numbersystems"> 被支持的数字 scripts</link>找到。
                 </para>
             </listitem>
             <listitem>
@@ -202,7 +202,7 @@ echo $currency->toCurrency(1000, array('script' => 'Arab'));
             </listitem>
             <listitem>
                 <para>
-                    <emphasis role="strong">script</emphasis>: 定义哪个 script 被用来显示数字，大部分地方的缺省的 script 是 <emphasis role="strong">'Latn'</emphasis> ，它包括数字 0 到 9 。并且其它的 scripts 如 'Arab'(Arabian) 也可以用。所有被支持的 scipts 可以从 <link linkend="zend.locale.appendix.numberscripts.supported">this table</link> 找到。
+                    <emphasis role="strong">script</emphasis>: 定义哪个 script 被用来显示数字，大部分地方的缺省的 script 是 <emphasis role="strong">'Latn'</emphasis> ，它包括数字 0 到 9 。并且其它的 scripts 如 'Arab'(Arabian) 也可以用。所有被支持的 scipts 可以从 <link linkend="zend.locale.numbersystems">this table</link> 找到。
                 </para>
             </listitem>
             <listitem>

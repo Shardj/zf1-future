@@ -219,13 +219,13 @@
                 <entry>---</entry>
             </row>
             <row>
-                <entry morerows="11" valign="middle">
+                <entry morerows="10" valign="middle">
                     <emphasis>
                         <ulink
                             url="&php.manual.link;/ref.dom.php">dom</ulink>
                     </emphasis>
                 </entry>
-                <entry morerows="11" valign="middle">&requirements.hard;</entry>
+                <entry morerows="10" valign="middle">&requirements.hard;</entry>
                 <entry>
                     <ulink
                         url="&zf.manual.link;/zend.dom.html">
@@ -486,8 +486,8 @@
             <row>
                 <entry>
                     <ulink
-                        url="&zf.manual.link;/zend.service.audioscrobbler.html">
-                        <classname>Zend_Service_Audioscrobbler</classname>
+                        url="&zf.manual.link;/zend.service.lastfm.html">
+                        <classname>Zend_Service_LastFm</classname>
                     </ulink>
                 </entry>
             </row>
@@ -1103,8 +1103,8 @@
             <row>
                 <entry>
                     <ulink
-                        url="&zf.manual.link;/zend.service.audioscrobbler.html">
-                        <classname>Zend_Service_Audioscrobbler</classname>
+                        url="&zf.manual.link;/zend.service.lastfm.html">
+                        <classname>Zend_Service_LastFm</classname>
                     </ulink>
                 </entry>
             </row>

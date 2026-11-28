@@ -26,14 +26,14 @@
             Когда запрашивается первое пространство имен, то автоматически
             запустится Zend_Session, если только оно не было запущено ранее
             через метод
-            <link linkend="zend.session.startingasession"><code>Zend_Session::start()</code></link>.
+            <link linkend="zend.session.advanced_usage.starting_a_session"><code>Zend_Session::start()</code></link>.
             Встроенный в PHP механизм сессий будет использовать принятые по
             умолчанию настройки из Zend_Session, пока они не будут изменены
             через метод <code>Zend_Session::setOptions()</code>.
 <!--
             When the first session namespace is requested, Zend_Session will autostart itself, unless already started
             explicitly by using
-            <link linkend="zend.session.startingasession"><code>Zend_Session::start()</code>
+            <link linkend="zend.session.advanced_usage.starting_a_session"><code>Zend_Session::start()</code>
             </link>
             . The underlying PHP session will use defaults from Zend_Session, unless modified first by
             <code>Zend_Session::setOptions()</code>.

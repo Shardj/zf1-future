@@ -595,6 +595,10 @@ Zend_Locale_Format::setOptions(array('locale' => Zend_Locale_Format::STANDARD,
         </para>
 
         <para>
+            <methodname>clearCache()</methodname> nimmt optional ein Tag entgegen. Bei einem Cache-Backend, das Tags unterstützt, werden nur die Einträge mit diesem Tag gelöscht, standardmäßig die mit dem Tag <code>Zend_Locale</code>; ein Backend ohne Tags wird immer vollständig geleert.
+        </para>
+
+        <para>
             Wenn kein Cache gesetzt wird, dann setzt <classname>Zend_Locale</classname> automatisch
             von selbst einen Cache. Manchmal ist es gewünscht zu verhindern, dass ein Cache gesetzt
             wird, selbst wenn das die Performance verringert. In diesem Fall sollte die statische

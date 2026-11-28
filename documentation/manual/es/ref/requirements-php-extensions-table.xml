@@ -187,12 +187,12 @@
                 <entry>---</entry>
             </row>
             <row>
-                <entry morerows="11" valign="middle">
+                <entry morerows="10" valign="middle">
                     <emphasis>
                         <ulink url="http://www.php.net/manual/en/ref.dom.php">dom</ulink>
                     </emphasis>
                 </entry>
-                <entry morerows="11" valign="middle">Hard</entry>
+                <entry morerows="10" valign="middle">Hard</entry>
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.dom.html">
                         <classname>Zend_Dom</classname>
@@ -379,12 +379,12 @@
                 </entry>
             </row>
             <row>
-                <entry morerows="7" valign="middle">
+                <entry morerows="6" valign="middle">
                     <emphasis>
                         <ulink url="http://www.php.net/manual/en/ref.iconv.php">iconv</ulink>
                     </emphasis>
                 </entry>
-                <entry morerows="7" valign="middle">Hard</entry>
+                <entry morerows="6" valign="middle">Hard</entry>
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.currency.html">
                         <classname>Zend_Currency</classname>
@@ -416,13 +416,6 @@
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.search.lucene.html">
                         <classname>Zend_Search_Lucene</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.service.audioscrobbler.html">
-                        <classname>Zend_Service_Audioscrobbler</classname>
                     </ulink>
                 </entry>
             </row>
@@ -908,12 +901,12 @@
                 <entry>---</entry>
             </row>
             <row>
-                <entry morerows="5" valign="middle">
+                <entry morerows="4" valign="middle">
                     <emphasis>
                         <ulink url="http://www.php.net/manual/en/ref.simplexml.php">SimpleXML</ulink>
                     </emphasis>
                 </entry>
-                <entry morerows="5" valign="middle">Hard</entry>
+                <entry morerows="4" valign="middle">Hard</entry>
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.config.adapters.xml.html">
                         <classname>Zend_Config_Xml</classname>
@@ -931,13 +924,6 @@
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.rest.client.html">
                         <classname>Zend_Rest_Client</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.service.audioscrobbler.html">
-                        <classname>Zend_Service_Audioscrobbler</classname>
                     </ulink>
                 </entry>
             </row>

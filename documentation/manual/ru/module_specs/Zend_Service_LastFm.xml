@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reviewed: no -->
+<sect1 id="zend.service.lastfm">
+    <title>Zend_Service_LastFm</title>
+
+    <sect2 id="zend.service.lastfm.introduction">
+        <title>Введение</title>
+
+        <para>
+            <classname>Zend_Service_LastFm</classname> — клиент для методов чтения <ulink url="https://www.last.fm/api"><acronym>API</acronym> Last.fm 2.0</ulink>: данные о пользователях, исполнителях, альбомах, композициях, тегах и чартах. Для <acronym>API</acronym> нужен ключ <acronym>API</acronym>, который Last.fm выдаёт для учётной записи <acronym>API</acronym>.
+        </para>
+
+        <para>
+            Клиент не перечисляет методы <acronym>API</acronym>. Любой метод <code>package.method</code> из документации <acronym>API</acronym> можно вызвать по имени с параметрами, указанными в документации. Пакеты: <code>album</code>, <code>artist</code>, <code>chart</code>, <code>geo</code>, <code>library</code>, <code>tag</code>, <code>track</code> и <code>user</code>.
+        </para>
+
+        <note>
+            <para>
+                <classname>Zend_Service_LastFm</classname> заменяет <classname>Zend_Service_Audioscrobbler</classname>, клиент веб-сервисов Audioscrobbler 1.0, которые Last.fm отключил. Методы, их параметры и возвращаемый <acronym>XML</acronym> соответствуют <acronym>API</acronym> 2.0 и отличаются от старого класса.
+            </para>
+        </note>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.calling">
+        <title>Вызов метода API</title>
+
+        <para>
+            <methodname>call()</methodname> принимает имя метода <acronym>API</acronym> и массив его параметров. Параметры <code>method</code> и <code>api_key</code> добавляет клиент.
+        </para>
+
+        <example id="zend.service.lastfm.calling.example-1">
+            <title>Самые прослушиваемые исполнители пользователя</title>
+
+            <programlisting language="php"><![CDATA[
+$lastFm = new Zend_Service_LastFm('YOUR_API_KEY');
+
+$result = $lastFm->call('user.getTopArtists', array(
+    'user'   => 'rj',
+    'period' => '7day',
+    'limit'  => 10,
+));
+
+foreach ($result->topartists->artist as $artist) {
+    echo $artist->name . ': ' . $artist->playcount . "\n";
+}
+]]></programlisting>
+        </example>
+
+        <para>
+            Тот же вызов можно записать как метод клиента. Имя метода — это пакет, за которым следует имя метода <acronym>API</acronym>: <methodname>userGetTopArtists()</methodname> вызывает <code>user.getTopArtists</code>, а <methodname>artistGetSimilar()</methodname> вызывает <code>artist.getSimilar</code>. Параметры передаются в виде массива.
+        </para>
+
+        <example id="zend.service.lastfm.calling.example-2">
+            <title>Вызов метода API как метода клиента</title>
+
+            <programlisting language="php"><![CDATA[
+$lastFm = new Zend_Service_LastFm('YOUR_API_KEY');
+
+$result = $lastFm->artistGetSimilar(array('artist' => 'Cher', 'limit' => 5));
+
+foreach ($result->similarartists->artist as $artist) {
+    echo $artist->name . "\n";
+}
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.result">
+        <title>Результат</title>
+
+        <para>
+            Оба способа вызова возвращают <acronym>XML</acronym>-ответ <acronym>API</acronym> в виде <classname>SimpleXMLElement</classname>. Его корень — элемент <code>&lt;lfm status="ok"&gt;</code>; вложенный элемент зависит от метода и описан в документации метода (например, <code>&lt;topartists&gt;</code> для <code>user.getTopArtists</code>). Параметры <code>format</code>, <code>callback</code> и <code>raw</code> меняют формат ответа, и их использовать нельзя.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.errors">
+        <title>Ошибки</title>
+
+        <para>
+            Если <acronym>API</acronym> сообщает об ошибке, выбрасывается <classname>Zend_Service_LastFm_Exception</classname>; его сообщение — сообщение <acronym>API</acronym>, а код — код ошибки Last.fm, например 6 для неверных параметров, 10 для неверного ключа <acronym>API</acronym> или 29 при превышении лимита запросов. То же исключение с кодом 0 выбрасывается, когда <acronym>API</acronym> недоступен, когда ответ не является ответом <acronym>API</acronym> и при недопустимом вызове.
+        </para>
+
+        <example id="zend.service.lastfm.errors.example-1">
+            <title>Обработка ошибки API</title>
+
+            <programlisting language="php"><![CDATA[
+try {
+    $result = $lastFm->userGetInfo(array('user' => 'no such user'));
+} catch (Zend_Service_LastFm_Exception $e) {
+    echo 'Last.fm error ' . $e->getCode() . ': ' . $e->getMessage();
+}
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.configuration">
+        <title>HTTP-клиент и адрес API</title>
+
+        <para>
+            Запросы отправляются через <classname>Zend_Http_Client</classname> из <classname>Zend_Service_Abstract</classname>; настроенный клиент, например с тайм-аутом или прокси, задаётся методом <methodname>Zend_Service_LastFm::setHttpClient()</methodname>. <methodname>setUri()</methodname> меняет адрес <acronym>API</acronym>, по умолчанию <code>https://ws.audioscrobbler.com/2.0/</code>.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.limits">
+        <title>Методы записи</title>
+
+        <para>
+            Методам, изменяющим данные, таким как <code>track.scrobble</code>, <code>track.love</code> или <code>artist.addTags</code>, а также методам пакета <code>auth</code> нужен подписанный запрос аутентифицированного пользователя. <classname>Zend_Service_LastFm</classname> отправляет только неподписанные запросы <acronym>GET</acronym> и вызвать их не может.
+        </para>
+    </sect2>
+</sect1>

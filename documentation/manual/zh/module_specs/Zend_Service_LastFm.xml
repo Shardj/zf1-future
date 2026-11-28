@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reviewed: no -->
+<sect1 id="zend.service.lastfm">
+    <title>Zend_Service_LastFm</title>
+
+    <sect2 id="zend.service.lastfm.introduction">
+        <title>简介</title>
+
+        <para>
+            <classname>Zend_Service_LastFm</classname> 是 <ulink url="https://www.last.fm/api">Last.fm <acronym>API</acronym> 2.0</ulink> 读取方法的客户端：可获取用户、艺术家、专辑、曲目、标签和排行榜的数据。使用 <acronym>API</acronym> 需要 <acronym>API</acronym> 密钥，由 Last.fm 为 <acronym>API</acronym> 账户签发。
+        </para>
+
+        <para>
+            客户端不逐一列出 <acronym>API</acronym> 的方法。<acronym>API</acronym> 文档中的每个 <code>package.method</code> 方法都可以按名称调用，并使用文档给出的参数。包有 <code>album</code>、<code>artist</code>、<code>chart</code>、<code>geo</code>、<code>library</code>、<code>tag</code>、<code>track</code> 和 <code>user</code>。
+        </para>
+
+        <note>
+            <para>
+                <classname>Zend_Service_LastFm</classname> 取代了 <classname>Zend_Service_Audioscrobbler</classname>，后者是 Last.fm 已关闭的 Audioscrobbler 1.0 网络服务的客户端。方法、参数和返回的 <acronym>XML</acronym> 均为 <acronym>API</acronym> 2.0 的，与旧类不同。
+            </para>
+        </note>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.calling">
+        <title>调用 API 的方法</title>
+
+        <para>
+            <methodname>call()</methodname> 接受 <acronym>API</acronym> 方法的名称和参数数组。参数 <code>method</code> 和 <code>api_key</code> 由客户端添加。
+        </para>
+
+        <example id="zend.service.lastfm.calling.example-1">
+            <title>用户最常听的艺术家</title>
+
+            <programlisting language="php"><![CDATA[
+$lastFm = new Zend_Service_LastFm('YOUR_API_KEY');
+
+$result = $lastFm->call('user.getTopArtists', array(
+    'user'   => 'rj',
+    'period' => '7day',
+    'limit'  => 10,
+));
+
+foreach ($result->topartists->artist as $artist) {
+    echo $artist->name . ': ' . $artist->playcount . "\n";
+}
+]]></programlisting>
+        </example>
+
+        <para>
+            同一调用也可以写成客户端的方法。方法名为包名后接 <acronym>API</acronym> 方法名：<methodname>userGetTopArtists()</methodname> 调用 <code>user.getTopArtists</code>，<methodname>artistGetSimilar()</methodname> 调用 <code>artist.getSimilar</code>。参数以数组形式传递。
+        </para>
+
+        <example id="zend.service.lastfm.calling.example-2">
+            <title>将 API 方法作为客户端的方法调用</title>
+
+            <programlisting language="php"><![CDATA[
+$lastFm = new Zend_Service_LastFm('YOUR_API_KEY');
+
+$result = $lastFm->artistGetSimilar(array('artist' => 'Cher', 'limit' => 5));
+
+foreach ($result->similarartists->artist as $artist) {
+    echo $artist->name . "\n";
+}
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.result">
+        <title>结果</title>
+
+        <para>
+            两种调用方式都以 <classname>SimpleXMLElement</classname> 返回 <acronym>API</acronym> 的 <acronym>XML</acronym> 响应。其根元素为 <code>&lt;lfm status="ok"&gt;</code>；其中的元素取决于方法，见各方法的文档（例如 <code>user.getTopArtists</code> 为 <code>&lt;topartists&gt;</code>）。参数 <code>format</code>、<code>callback</code> 和 <code>raw</code> 会改变响应格式，不能使用。
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.errors">
+        <title>错误</title>
+
+        <para>
+            当 <acronym>API</acronym> 报告错误时，会抛出 <classname>Zend_Service_LastFm_Exception</classname>；其消息为 <acronym>API</acronym> 的消息，代码为 Last.fm 的错误代码，例如 6 表示参数无效，10 表示 <acronym>API</acronym> 密钥无效，29 表示超出请求频率限制。当无法连接 <acronym>API</acronym>、响应不是 <acronym>API</acronym> 的响应或调用无效时，会抛出代码为 0 的同一异常。
+        </para>
+
+        <example id="zend.service.lastfm.errors.example-1">
+            <title>处理 API 的错误</title>
+
+            <programlisting language="php"><![CDATA[
+try {
+    $result = $lastFm->userGetInfo(array('user' => 'no such user'));
+} catch (Zend_Service_LastFm_Exception $e) {
+    echo 'Last.fm error ' . $e->getCode() . ': ' . $e->getMessage();
+}
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.configuration">
+        <title>HTTP 客户端和 API 地址</title>
+
+        <para>
+            请求通过 <classname>Zend_Service_Abstract</classname> 的 <classname>Zend_Http_Client</classname> 发送；可用 <methodname>Zend_Service_LastFm::setHttpClient()</methodname> 设置已配置的客户端，例如带超时或代理的客户端。<methodname>setUri()</methodname> 更改 <acronym>API</acronym> 的地址，默认为 <code>https://ws.audioscrobbler.com/2.0/</code>。
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.lastfm.limits">
+        <title>写入方法</title>
+
+        <para>
+            修改数据的方法（如 <code>track.scrobble</code>、<code>track.love</code> 或 <code>artist.addTags</code>）以及 <code>auth</code> 包的方法需要已认证用户的签名请求。<classname>Zend_Service_LastFm</classname> 只发送未签名的 <acronym>GET</acronym> 请求，无法调用它们。
+        </para>
+    </sect2>
+</sect1>

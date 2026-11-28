@@ -186,6 +186,10 @@ $this->headMeta()->setCharset('UTF-8');
 ]]></programlisting>
 
         <para>
+            Avec un doctype <acronym>HTML</acronym>5, un élément meta sans contenu, autre que le jeu de caractères, déclenche une <constant>E_USER_NOTICE</constant> ; l'élément est tout de même rendu.
+        </para>
+
+        <para>
             Et comme exemple final, une manière simple d'afficher un message de transition
             avant une redirection est d'utiliser une métadonnée "refresh" :
         </para>

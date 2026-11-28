@@ -42,7 +42,7 @@
                 </entry>
             </row>
             <row>
-                <entry morerows="24" valign="middle">
+                <entry morerows="23" valign="middle">
                     <emphasis>
                         <ulink
                             url="&zf.manual.link;/zend.auth.html">
@@ -1731,7 +1731,7 @@
                 </entry>
             </row>
             <row>
-                <entry morerows="7" valign="middle">
+                <entry morerows="8" valign="middle">
                     <emphasis>
                         <ulink
                             url="&zf.manual.link;/zend.http.html">
@@ -1781,7 +1781,7 @@
                 </entry>
             </row>
             <row>
-                <entry morerows="2" valign="middle">&requirements.sub;</entry>
+                <entry morerows="3" valign="middle">&requirements.sub;</entry>
                 <entry>
                     <ulink
                         url="&zf.manual.link;/zend.date.html">
@@ -3783,8 +3783,8 @@
                 <entry morerows="8" valign="middle">
                     <emphasis>
                         <ulink
-                            url="&zf.manual.link;/zend.service.audioscrobbler.html">
-                            <classname>Zend_Service_Audioscrobbler</classname>
+                            url="&zf.manual.link;/zend.service.lastfm.html">
+                            <classname>Zend_Service_LastFm</classname>
                         </ulink>
                     </emphasis>
                 </entry>

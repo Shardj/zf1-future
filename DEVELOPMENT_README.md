@@ -93,3 +93,14 @@ Changes that break backward compatibility are described in `BREAKING-CHANGES.md`
 - Wait for all workflows (PHPUnit, PHPStan, PHPCS, PHP-CS-Fixer, Rector, Standalone load, Database drivers) to pass and merge the pull request.
 - Tag the merge commit as `release-x.y.z` and push the tag.
 - Publish the GitHub release for the tag with the section of `CHANGELOG.md` as its notes.
+
+# The manual
+
+The manual in `documentation/manual` is kept in sync with the library: a pull request that adds, removes or changes the behaviour of a component changes the manual too. English (`en`) is the source; a translation that has the changed section gets the change as well, and a language without a file falls back to the English one.
+
+The scripts in `documentation/manual/en/tools` help with it (Python 3, no dependencies):
+
+* `manual_check.py documentation/manual` reports includes of missing files, links to unknown ids and requirement tables whose row spans do not add up. It has to report no problems.
+* `manual_remove.py documentation/manual spec.json` removes a component from every language: its chapter files and includes, links to it, sections by id, and its rows in the requirement tables. The format of the spec is described at the top of the script; `--dry-run` only lists what would change.
+* `manual_table_spans.py documentation/manual` recomputes the row spans of the requirement tables that the check reports.
+* `manual_print_volumes.py documentation/manual/en` rebuilds the chapter lists of the two print volumes (`manual-print1.xml.in`, `manual-print2.xml.in`) from `manual.xml.in`; run it after adding or removing a chapter or an include.

@@ -577,6 +577,10 @@ Zend_Locale_Format::setOptions(array('locale' => Zend_Locale_Format::STANDARD,
         </para>
 
         <para>
+            <methodname>clearCache()</methodname> にはオプションでタグを渡せます。タグをサポートするキャッシュバックエンドでは、そのタグ (デフォルトは <code>Zend_Locale</code>) の付いたエントリだけが消去されます。タグをサポートしないバックエンドは常にすべて消去されます。
+        </para>
+
+        <para>
             キャッシュを設定しなかった場合は、<classname>Zend_Locale</classname>
             が自動的にキャッシュを設定します。
             時には、パフォーマンスが低下するのを承知のうえで

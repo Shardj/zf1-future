@@ -582,6 +582,10 @@ Zend_Locale_Format::setOptions(array('locale' => Zend_Locale_Format::STANDARD,
         </para>
 
         <para>
+            <methodname>clearCache()</methodname> przyjmuje opcjonalny tag. W backendzie obsługującym tagi czyszczone są tylko wpisy z tym tagiem, domyślnie z tagiem <code>Zend_Locale</code>; backend bez tagów jest zawsze czyszczony w całości.
+        </para>
+
+        <para>
             Jeśli deweloper nie ustawi własnoręcznie cache'u <classname>Zend_Locale</classname>
             automatycznie zrobi to za niego. W niektórych sytuacjach może zajść potrzeba rezygnacji
             z użycia cache'u, nawet za cenę wydajności. Wtedy należy użyć statycznej metody

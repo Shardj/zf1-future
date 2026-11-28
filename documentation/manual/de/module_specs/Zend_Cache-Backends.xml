@@ -147,6 +147,12 @@
             Dieses (erweiterte) Backend speichert die Cache Datensätze in einer SQLite Datenbank.
         </para>
 
+        <note>
+            <para>
+                Dieses Backend verwendet eine SQLite-3-Datenbank und benötigt die Erweiterung <code>pdo_sqlite</code>. Eine Cache-Datei, die mit der SQLite-2-Erweiterung von <acronym>PHP</acronym> 5 geschrieben wurde, kann nicht gelesen werden: Löschen Sie sie, das Backend legt eine neue Datenbankdatei an.
+            </para>
+        </note>
+
         <para>
             Mögliche Optionen sind :
         </para>

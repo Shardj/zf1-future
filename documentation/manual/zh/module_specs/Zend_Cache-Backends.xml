@@ -109,6 +109,12 @@
         <para>
             此后端把缓存纪录存储到SQLite数据库中.
         </para>
+
+        <note>
+            <para>
+                此后端使用 SQLite 3 数据库，需要 <code>pdo_sqlite</code> 扩展。由 <acronym>PHP</acronym> 5 的 SQLite 2 扩展写入的缓存文件无法读取：请将其删除，后端会创建新的数据库文件。
+            </para>
+        </note>
         <para>
             可用的选项有:
         </para>
