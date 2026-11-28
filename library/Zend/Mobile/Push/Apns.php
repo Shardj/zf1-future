@@ -177,7 +177,7 @@ class Zend_Mobile_Push_Apns extends Zend_Mobile_Push_Abstract
             ));
         }
 
-        stream_set_blocking($this->_socket, 0);
+        stream_set_blocking($this->_socket, false);
         stream_set_write_buffer($this->_socket, 0);
         return true;
     }

@@ -69,7 +69,7 @@ class Zend_OpenId_Consumer_Storage_File extends Zend_OpenId_Consumer_Storage
         }
         $this->_dir = $dir;
         if (!is_dir($this->_dir)) {
-            if (!@mkdir($this->_dir, 0700, 1)) {
+            if (!@mkdir($this->_dir, 0700, true)) {
                 /**
                  * @see Zend_OpenId_Exception
                  */

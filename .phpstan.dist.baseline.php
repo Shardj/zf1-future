@@ -236,18 +236,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Barcode/Renderer/Pdf.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $value of method DOMElement::setAttribute() expects string, int given.',
-	'identifier' => 'argument.type',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Barcode/Renderer/Svg.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $prefix of function uniqid expects string, int<0, max> given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Cache/Backend.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Variable $data is never read.',
 	'identifier' => 'variable.unused',
 	'count' => 1,
@@ -980,12 +968,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Feed/Pubsubhubbub.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $prefix of function uniqid expects string, int<0, max> given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Pubsubhubbub/Subscriber.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $haystack of function stripos expects string, bool given.',
 	'identifier' => 'argument.type',
 	'count' => 5,
@@ -1155,12 +1137,6 @@ $ignoreErrors[] = [
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $filter of method Zend_File_Transfer_Adapter_Abstract::addFilter() expects array|string, Zend_Filter_Interface given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/File/Transfer/Adapter/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $prefix of function uniqid expects string, int<0, max> given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/File/Transfer/Adapter/Abstract.php',
@@ -1676,18 +1652,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Locale/Math/PhpMath.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $stack of function array_shift expects array, string given.',
-	'identifier' => 'argument.type',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Log.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $var of function count expects array|Countable, string given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Log.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #2 $version2 of function version_compare expects string, int given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -1826,12 +1790,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Memory/Value.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $get_as_float of function microtime expects bool, int given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Mime.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter &$headers by-ref type of method Zend_Mime_Decode::splitMessage() expects array, array|false given.',
 	'identifier' => 'parameterByRef.type',
 	'count' => 1,
@@ -1842,12 +1800,6 @@ $ignoreErrors[] = [
 	'identifier' => 'parameterByRef.type',
 	'count' => 4,
 	'path' => __DIR__ . '/library/Zend/Mime/Decode.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $mode of function stream_set_blocking expects bool, int given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Mobile/Push/Apns.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #4 $timeout of function stream_socket_client expects float, string given.',
@@ -1916,12 +1868,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Oauth/Http.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $prefix of function uniqid expects string, int<0, max> given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Oauth/Http/Utility.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #2 $privateKey of method Zend_Crypt_Rsa::sign() expects Zend_Crypt_Rsa_Key_Private|null, string given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -1958,12 +1904,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/OpenId/Consumer.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #3 $recursive of function mkdir expects bool, int given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/OpenId/Consumer/Storage/File.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Variable $expires is never read.',
 	'identifier' => 'variable.unused',
 	'count' => 1,
@@ -1986,12 +1926,6 @@ $ignoreErrors[] = [
 	'identifier' => 'binaryOp.invalid',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/OpenId/Provider.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #3 $recursive of function mkdir expects bool, int given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/OpenId/Provider/Storage/File.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Variable $storedPassword is never read.',
@@ -2055,12 +1989,6 @@ $ignoreErrors[] = [
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $factory of method Zend_Pdf_Action::dumpAction() expects Zend_Pdf_ElementFactory, Zend_Pdf_ElementFactory_Interface given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $prefix of function uniqid expects string, int<0, max> given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Pdf.php',
@@ -2210,15 +2138,9 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Pdf/ElementFactory.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $num of function array_fill expects int, float given.',
-	'identifier' => 'argument.type',
+	'rawMessage' => 'Value assigned to $lastSample[$count2 %% $bytesPerSample] is never read before being overwritten.',
+	'identifier' => 'assign.overwritten',
 	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Pdf/Filter/Compression.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #3 $length of function substr expects int, float given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Pdf/Filter/Compression.php',
 ];
 $ignoreErrors[] = [
@@ -2360,34 +2282,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/ProgressBar/Adapter/Console.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $multiplier of function str_repeat expects int, float given.',
-	'identifier' => 'argument.type',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/ProgressBar/Adapter/Console.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $prefix of function uniqid expects string, int<0, max> given.',
-	'identifier' => 'argument.type',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Queue/Adapter/Array.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Value assigned to variable $timeout is never read.',
 	'identifier' => 'assign.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Queue/Adapter/Array.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $prefix of function uniqid expects string, int<0, max> given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Queue/Adapter/Db.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $mode of function stream_set_blocking expects bool, int given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Queue/Stomp/Client/Connection.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Reflector::getStartLine().',
@@ -2558,24 +2456,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentInfo.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $number of function base_convert expects string, int given.',
-	'identifier' => 'argument.type',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentInfo.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $number of function base_convert expects string, int<min, -1>|int<1, max> given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentInfo.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $multiplier of function str_repeat expects int, float given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentInfo.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Search_Lucene_Index_SegmentInfo::$_usesSharedDocStore (bool) is never assigned false so the property type can be changed to true.',
 	'identifier' => 'property.tooWideBool',
 	'count' => 1,
@@ -2608,12 +2488,6 @@ $ignoreErrors[] = [
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Search_Lucene_Storage_Directory::createFile() invoked with 2 parameters, 1 required.',
 	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/Writer.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $number of function base_convert expects string, int given.',
-	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/Writer.php',
 ];
@@ -2928,18 +2802,6 @@ $ignoreErrors[] = [
 	'identifier' => 'argument.type',
 	'count' => 2,
 	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/CommandLine/Package.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $mode of function chmod expects int, string given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/CommandLine/PackageScaffolder/PackageScaffolderAbstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $permissions of function mkdir expects int, string given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/CommandLine/PackageScaffolder/PackageScaffolderAbstract.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Negated boolean expression is always true.',
@@ -3300,12 +3162,6 @@ $ignoreErrors[] = [
 	'identifier' => 'equal.invalid',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Tool/Framework/System/Provider/Config.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $prefix of function http_build_query expects string, null given.',
-	'identifier' => 'argument.type',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Tool/Framework/System/Provider/Manifest.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Tool_Project_Context_Content_Engine::getContent() should return false but returns mixed.',
@@ -3896,12 +3752,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/View/Helper/InlineScript.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $cycleCheck of static method Zend_Json::encode() expects bool, null given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/View/Helper/Json.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_Uri_Exception::setView().',
 	'identifier' => 'method.notFound',
 	'count' => 1,
@@ -3972,12 +3822,6 @@ $ignoreErrors[] = [
 	'identifier' => 'instanceof.invalidExprType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/XmlRpc/Server/Fault.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $return of function var_export expects bool, int given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/XmlRpc/Server/System.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Call to an undefined method Zend_XmlRpc_Value::_generateXml().',

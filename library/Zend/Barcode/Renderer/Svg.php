@@ -164,8 +164,8 @@ class Zend_Barcode_Renderer_Svg extends Zend_Barcode_Renderer_RendererAbstract
             $this->_rootElement = $this->_resource->createElement('svg');
             $this->_rootElement->setAttribute('xmlns', "http://www.w3.org/2000/svg");
             $this->_rootElement->setAttribute('version', '1.1');
-            $this->_rootElement->setAttribute('width', $width);
-            $this->_rootElement->setAttribute('height', $height);
+            $this->_rootElement->setAttribute('width', (string) $width);
+            $this->_rootElement->setAttribute('height', (string) $height);
 
             $this->_appendRootElement('title',
                                       [],

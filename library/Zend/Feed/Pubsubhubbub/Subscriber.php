@@ -795,7 +795,7 @@ class Zend_Feed_Pubsubhubbub_Subscriber
         if (!empty($this->_testStaticToken)) {
             return $this->_testStaticToken;
         }
-        return uniqid(rand(), true) . time();
+        return uniqid((string) rand(), true) . time();
     }
 
     /**
