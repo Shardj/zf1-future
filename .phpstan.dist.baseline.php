@@ -2,18 +2,6 @@
 
 $ignoreErrors = [];
 $ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Acl::_roleDFSAllPrivileges() invoked with 3 parameters, 1-2 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Acl.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Loader_PluginLoader_Interface::load() invoked with 2 parameters, 1 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Application/Bootstrap/BootstrapAbstract.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Value assigned to variable $bootstrap is never read.',
 	'identifier' => 'assign.unused',
 	'count' => 1,
@@ -24,12 +12,6 @@ $ignoreErrors[] = [
 	'identifier' => 'varTag.misplaced',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Application/Resource/Multidb.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Application_Resource_View::getView() should return Zend_View but returns Zend_View_Interface.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Application/Resource/View.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Offset \'code\' of array assigned to variable $result is never read before being overwritten.',
@@ -50,30 +32,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Auth/Adapter/Ldap.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Auth_Adapter_OpenId::$_response (Zend_Controller_Response_Abstract) does not accept string.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Auth/Adapter/OpenId.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "%%" between string and 4 results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Barcode/Object/Ean2.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Barcode_Object_Error::_calculateBarcodeWidth() should be compatible with return type (int) of method Zend_Barcode_Object_ObjectAbstract::_calculateBarcodeWidth()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Barcode/Object/Error.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Barcode_Object_Error::_prepareBarcode() should be compatible with return type (array) of method Zend_Barcode_Object_ObjectAbstract::_prepareBarcode()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Barcode/Object/Error.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Comparison operation "<=" between *NEVER* and 5 results in an error.',
 	'identifier' => 'smallerOrEqual.invalid',
 	'count' => 1,
@@ -86,30 +44,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Barcode/Object/ObjectAbstract.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "*" between string and 0.5 results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Barcode/Object/Postnet.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "%%" between string and 2 results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Barcode/Object/Royalmail.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Function imagefilledpolygon invoked with 3 parameters, 4 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Barcode/Renderer/Image.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Function imagepolygon invoked with 3 parameters, 4 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Barcode/Renderer/Image.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Cache_Backend_TwoLevels::$_fastBackend (Zend_Cache_Backend_ExtendedInterface) does not accept Zend_Cache_Backend.',
 	'identifier' => 'assign.propertyType',
 	'count' => 1,
@@ -120,12 +54,6 @@ $ignoreErrors[] = [
 	'identifier' => 'assign.propertyType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Cache/Backend/TwoLevels.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Cache_Backend_Interface::save() invoked with 5 parameters, 2-4 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Cache/Core.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Cache_Core::$_backend (Zend_Cache_Backend_Interface) does not accept Zend_Cache_Backend.',
@@ -194,58 +122,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Controller/Action.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Controller_Action_Helper_ActionStack::$_actionStack (Zend_Controller_Plugin_ActionStack) does not accept array|Zend_Controller_Plugin_Abstract|false.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Action/Helper/ActionStack.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Controller_Action_HelperBroker::getPluginLoader() should return Zend_Loader_PluginLoader but returns Zend_Loader_PluginLoader_Interface.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Action/HelperBroker.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Controller_Action_HelperBroker_PriorityStack::__unset() with return type void returns Zend_Controller_Action_HelperBroker_PriorityStack but should not return anything.',
 	'identifier' => 'return.void',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Controller/Action/HelperBroker/PriorityStack.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Controller_Dispatcher_Interface::getControllerDirectory() invoked with 1 parameter, 0 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Front.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Controller_Dispatcher_Interface::setControllerDirectory() invoked with 2 parameters, 1 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Front.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Controller_Plugin_ActionStack::popStack() invoked with 1 parameter, 0 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Plugin/ActionStack.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'PHPDoc type string|null of property Zend_Controller_Request_HttpTestCase::$_rawBody is not covariant with PHPDoc type string|false of overridden property Zend_Controller_Request_Http::$_rawBody.',
-	'identifier' => 'property.phpDocType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Request/HttpTestCase.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Controller_Response_Cli::__toString() should return string but returns array.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Response/Cli.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (array) of method Zend_Controller_Response_HttpTestCase::sendHeaders() should be compatible with return type ($this(Zend_Controller_Response_Abstract)) of method Zend_Controller_Response_Abstract::sendHeaders()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Response/HttpTestCase.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Unsafe usage of new static().',
@@ -296,52 +176,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Crypt/DiffieHellman.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Constant MCRYPT_DEV_URANDOM not found.',
-	'identifier' => 'constant.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Crypt/Math.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Class Zend_Crypt_Rsa_Key_Public constructor invoked with 2 parameters, 1 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Crypt/Rsa.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Call to function is_array() with mixed will always evaluate to false.',
 	'identifier' => 'function.impossibleType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Currency.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "*" between string and 1000 results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Date.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "*" between string and 3600000 results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Date.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "*" between string and 60000 results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Date.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "+" between string and 1 results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Date.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "-" between string and 1 results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Date.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $input of function str_pad expects string, (array|float|int<0, max>) given.',
@@ -368,58 +206,16 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Date.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "+" between string and float results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Date/DateObject.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Value of variable $numday after ++ is never read.',
 	'identifier' => 'preInc.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Date/DateObject.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to function array_key_exists() with \'autoQuoteIdentifiers\' and array{caseFolding: mixed, autoQuoteIdentifiers: mixed, fetchMode: mixed, ...} will always evaluate to true.',
-	'identifier' => 'function.alreadyNarrowedType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Db/Adapter/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to function array_key_exists() with \'caseFolding\' and array{caseFolding: mixed, autoQuoteIdentifiers: mixed, fetchMode: mixed, ...} will always evaluate to true.',
-	'identifier' => 'function.alreadyNarrowedType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Db/Adapter/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to function array_key_exists() with \'fetchMode\' and array{caseFolding: mixed, autoQuoteIdentifiers: mixed, fetchMode: mixed, ...} will always evaluate to true.',
-	'identifier' => 'function.alreadyNarrowedType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Db/Adapter/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Constant DB2_I5_NAMING_OFF not found.',
-	'identifier' => 'constant.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Db/Adapter/Db2.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Constant DB2_I5_NAMING_ON not found.',
-	'identifier' => 'constant.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Db/Adapter/Db2.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $name of method PDO::lastInsertId() expects string, null given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Db/Adapter/Pdo/Pgsql.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Db_Statement::fetchColumn() should return string but returns false.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Db/Statement.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Db_Statement::setAttribute() should return bool but return statement is missing.',
@@ -452,58 +248,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Dojo/BuildLayer.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Dojo_Form_DisplayGroup::setView() should return Zend_Dojo_Form_DisplayGroup but returns Zend_Form_DisplayGroup.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Dojo/Form/DisplayGroup.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Dojo_Form_Element_Editor::clearCaptureEvents() should return Zend_Dojo_Form_Element_Editor but returns Zend_Dojo_Form_Element_Dijit.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Dojo/Form/Element/Editor.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Dojo_Form_Element_Editor::clearEvents() should return Zend_Dojo_Form_Element_Editor but returns Zend_Dojo_Form_Element_Dijit.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Dojo/Form/Element/Editor.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Dojo_Form_Element_Editor::clearExtraPlugins() should return Zend_Dojo_Form_Element_Editor but returns Zend_Dojo_Form_Element_Dijit.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Dojo/Form/Element/Editor.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Dojo_Form_Element_Editor::clearPlugins() should return Zend_Dojo_Form_Element_Editor but returns Zend_Dojo_Form_Element_Dijit.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Dojo/Form/Element/Editor.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Dojo_Form_Element_ValidationTextBox::clearConstraints() should return Zend_Dojo_Form_Element_ValidationTextBox but returns Zend_Dojo_Form_Element_Dijit.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Dojo/Form/Element/ValidationTextBox.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Value assigned to variable $dijit is never read before being overwritten.',
 	'identifier' => 'assign.overwritten',
 	'count' => 2,
 	'path' => __DIR__ . '/library/Zend/Dojo/View/Helper/Slider.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $params (array|object) of method Zend_EventManager_Event::setParams() should be compatible with parameter $params (string) of method Zend_EventManager_EventDescription::setParams()',
-	'identifier' => 'method.childParameterType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/EventManager/Event.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_EventManager_ListenerAggregate::attach() invoked with 2 parameters, 1 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/EventManager/EventManager.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Feed_Element::$_element (DOMElement) does not accept DOMDocument.',
@@ -572,76 +320,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Feed/Reader.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Feed_Reader_Entry_Atom::getAuthors() should return array but returns Zend_Feed_Reader_Collection_Author|null.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Entry/Atom.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Feed_Reader_Entry_Rss::getAuthors() should return array but returns Zend_Feed_Reader_Collection_Author|null.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Entry/Rss.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Feed_Reader_Entry_Rss::getCommentCount() should return string|null but returns int<min, -1>|int<1, max>|null.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Entry/Rss.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Feed_Reader_Extension_Atom_Entry::getCommentCount() should return int but returns string|null.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Extension/Atom/Entry.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Binary operation "+" between string and 0 results in an error.',
 	'identifier' => 'binaryOp.invalid',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Feed/Reader/Extension/Slash/Entry.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Feed_Reader_Feed_Atom::getAuthors() should return array but returns Zend_Feed_Reader_Collection_Author|null.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Feed/Atom.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Feed_Reader_Feed_Atom_Source::count() should be compatible with return type (int) of method Zend_Feed_Reader_FeedAbstract::count()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Feed/Atom/Source.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Feed_Reader_Feed_Atom_Source::count() should be compatible with return type (int<0, max>) of method Countable::count()',
-	'identifier' => 'method.childReturnType',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Feed/Atom/Source.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Feed_Reader_Feed_Atom_Source::current() should be compatible with return type (Zend_Feed_Reader_EntryInterface) of method Zend_Feed_Reader_FeedAbstract::current()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Feed/Atom/Source.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Feed_Reader_Feed_Atom_Source::valid() should be compatible with return type (bool) of method Iterator<mixed,mixed>::valid()',
-	'identifier' => 'method.childReturnType',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Feed/Atom/Source.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Feed_Reader_Feed_Atom_Source::valid() should be compatible with return type (bool) of method Zend_Feed_Reader_FeedAbstract::valid()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Feed/Atom/Source.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Feed_Reader_Feed_Rss::getAuthors() should return array but returns Zend_Feed_Reader_Collection_Author|null.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader/Feed/Rss.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Cannot cast tidy to string.',
@@ -692,52 +374,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Filter/Boolean.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to method create() on an unknown class Archive_Tar.',
-	'identifier' => 'class.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Filter/Compress/Tar.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to method extract() on an unknown class Archive_Tar.',
-	'identifier' => 'class.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Filter/Compress/Tar.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Instantiated class Archive_Tar not found.',
-	'identifier' => 'class.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Filter/Compress/Tar.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Variable $file might not be defined.',
 	'identifier' => 'variable.undefined',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Filter/Compress/Tar.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Filter_HtmlEntities::setCharSet() should return $this(Zend_Filter_HtmlEntities) but returns Zend_Filter_HtmlEntities.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Filter/HtmlEntities.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Filter_Input::getTranslator() should return Zend_Translate_Adapter|null but returns Zend_Translate.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Filter/Input.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Filter_Input::$_translator (Zend_Translate) does not accept Zend_Translate_Adapter.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Filter/Input.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Filter_Input::$_translator (Zend_Translate) does not accept Zend_Translate_Adapter|null.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Filter/Input.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Value assigned to variable $type is never read.',
@@ -762,18 +402,6 @@ $ignoreErrors[] = [
 	'identifier' => 'assign.overwritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Form.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Form::setElementsBelongTo() invoked with 2 parameters, 1 required.',
-	'identifier' => 'arguments.count',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Form/Decorator/FormElements.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Form::setElementsBelongTo() invoked with 2 parameters, 1 required.',
-	'identifier' => 'arguments.count',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Form/Decorator/PrepareElements.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #3 $value of function curl_setopt expects array<int, string>, array given.',
@@ -860,46 +488,16 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Layout/Controller/Action/Helper/Layout.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Class LDAP\\Connection not found.',
-	'identifier' => 'class.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Ldap::getNode() invoked with 2 parameters, 1 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter &$aname by-ref type of method Zend_Ldap::_splitName() expects string, (string|false) given.',
+	'rawMessage' => 'Parameter &$aname by-ref type of method Zend_Ldap::_splitName() expects string|null, (string|false) given.',
 	'identifier' => 'parameterByRef.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Ldap.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter &$dname by-ref type of method Zend_Ldap::_splitName() expects string, (string|false) given.',
+	'rawMessage' => 'Parameter &$dname by-ref type of method Zend_Ldap::_splitName() expects string|null, (string|false) given.',
 	'identifier' => 'parameterByRef.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Ldap.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter &$dname by-ref type of method Zend_Ldap::_splitName() expects string, null given.',
-	'identifier' => 'parameterByRef.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Class LDAP\\Result not found.',
-	'identifier' => 'class.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Collection/Iterator/Default.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Class LDAP\\ResultEntry not found.',
-	'identifier' => 'class.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Collection/Iterator/Default.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Value assigned to variable $offset is never read.',
@@ -918,78 +516,6 @@ $ignoreErrors[] = [
 	'identifier' => 'method.nonObject',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Ldap/Node.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (Zend_Ldap_Node) of method Zend_Ldap_Node_Collection::_createEntry() should be compatible with return type (array) of method Zend_Ldap_Collection::_createEntry()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Collection.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Ldap_Node_Schema_AttributeType_ActiveDirectory::getDescription() should be compatible with return type (string) of method Zend_Ldap_Node_Schema_AttributeType_Interface::getDescription()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Schema/AttributeType/ActiveDirectory.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Ldap_Node_Schema_AttributeType_ActiveDirectory::getMaxLength() should be compatible with return type (int|null) of method Zend_Ldap_Node_Schema_AttributeType_Interface::getMaxLength()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Schema/AttributeType/ActiveDirectory.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Ldap_Node_Schema_AttributeType_ActiveDirectory::getOid() should be compatible with return type (string) of method Zend_Ldap_Node_Schema_AttributeType_Interface::getOid()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Schema/AttributeType/ActiveDirectory.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Ldap_Node_Schema_AttributeType_ActiveDirectory::getSyntax() should be compatible with return type (string) of method Zend_Ldap_Node_Schema_AttributeType_Interface::getSyntax()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Schema/AttributeType/ActiveDirectory.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Ldap_Node_Schema_AttributeType_ActiveDirectory::isSingleValued() should be compatible with return type (bool) of method Zend_Ldap_Node_Schema_AttributeType_Interface::isSingleValued()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Schema/AttributeType/ActiveDirectory.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory::getDescription() should be compatible with return type (string) of method Zend_Ldap_Node_Schema_ObjectClass_Interface::getDescription()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Schema/ObjectClass/ActiveDirectory.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory::getMayContain() should be compatible with return type (array) of method Zend_Ldap_Node_Schema_ObjectClass_Interface::getMayContain()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Schema/ObjectClass/ActiveDirectory.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory::getMustContain() should be compatible with return type (array) of method Zend_Ldap_Node_Schema_ObjectClass_Interface::getMustContain()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Schema/ObjectClass/ActiveDirectory.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory::getOid() should be compatible with return type (string) of method Zend_Ldap_Node_Schema_ObjectClass_Interface::getOid()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Schema/ObjectClass/ActiveDirectory.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory::getParentClasses() should be compatible with return type (array) of method Zend_Ldap_Node_Schema_ObjectClass_Interface::getParentClasses()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Schema/ObjectClass/ActiveDirectory.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory::getType() should be compatible with return type (int) of method Zend_Ldap_Node_Schema_ObjectClass_Interface::getType()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Ldap/Node/Schema/ObjectClass/ActiveDirectory.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $array_arg of function sort contains unresolvable type.',
@@ -1064,18 +590,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Locale/Math/PhpMath.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Locale_Math_PhpMath::Mod() should return string but returns null.',
-	'identifier' => 'return.type',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Locale/Math/PhpMath.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Locale_Math_PhpMath::Sqrt() should return string but returns null.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Locale/Math/PhpMath.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $base of function pow expects float|int, string given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -1112,18 +626,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Mail/Protocol/Abstract.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Parameter &$messages by-ref type of method Zend_Mail_Protocol_Pop3::status() expects int, string given.',
-	'identifier' => 'parameterByRef.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Mail/Protocol/Pop3.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter &$octets by-ref type of method Zend_Mail_Protocol_Pop3::status() expects int, string given.',
-	'identifier' => 'parameterByRef.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Mail/Protocol/Pop3.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Dead catch - Zend_Mail_Protocol_Exception is already caught above.',
 	'identifier' => 'catch.alreadyCaught',
 	'count' => 1,
@@ -1136,27 +638,9 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Mail/Protocol/Smtp/Auth/Crammd5.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Mail_Storage_Folder_Maildir::_buildFolderTree() invoked with 1 parameter, 0 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Mail/Storage/Folder/Maildir.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (Zend_Mail_Message_File) of method Zend_Mail_Storage_Maildir::getMessage() should be compatible with return type (Zend_Mail_Message) of method Zend_Mail_Storage_Abstract::getMessage()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Mail/Storage/Maildir.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Offset \'end\' of array assigned to variable $messagePos is never read before being overwritten.',
 	'identifier' => 'array.offsetOverwritten',
 	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Mail/Storage/Mbox.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (Zend_Mail_Message_File) of method Zend_Mail_Storage_Mbox::getMessage() should be compatible with return type (Zend_Mail_Message) of method Zend_Mail_Storage_Abstract::getMessage()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Mail/Storage/Mbox.php',
 ];
 $ignoreErrors[] = [
@@ -1214,30 +698,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Mime/Decode.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Return type (Zend_Mobile_Push_Response_Gcm) of method Zend_Mobile_Push_Gcm::send() should be compatible with return type (bool) of method Zend_Mobile_Push_Abstract::send()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Mobile/Push/Gcm.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (Zend_Mobile_Push_Response_Gcm) of method Zend_Mobile_Push_Gcm::send() should be compatible with return type (bool) of method Zend_Mobile_Push_Interface::send()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Mobile/Push/Gcm.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'PHPDoc type array of property Zend_Mobile_Push_Message_Gcm::$_token is not covariant with PHPDoc type string of overridden property Zend_Mobile_Push_Message_Abstract::$_token.',
-	'identifier' => 'property.phpDocType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Mobile/Push/Message/Gcm.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Mobile_Push_Message_Mpns::setToken() should return Zend_Mobile_Push_Message_Mpns but returns Zend_Mobile_Push_Message_Abstract.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Mobile/Push/Message/Mpns.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Comparison operation "<" between *NEVER* and 0 results in an error.',
 	'identifier' => 'smaller.invalid',
 	'count' => 1,
@@ -1260,12 +720,6 @@ $ignoreErrors[] = [
 	'identifier' => 'assign.overwritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Oauth/Client.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Uri_Http::getUri() invoked with 1 parameter, 0 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Oauth/Signature/SignatureAbstract.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_OpenId::createDhKey() has invalid return type OpenSSLAsymmetricKey.',
@@ -1314,12 +768,6 @@ $ignoreErrors[] = [
 	'identifier' => 'switch.alwaysTrue',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Pdf.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Pdf_Style::instructions() invoked with 1 parameter, 0 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Canvas/Abstract.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter $box of method Zend_Pdf_Canvas_Abstract::drawLayoutBox() has invalid type Zend_Pdf_Element_LayoutBox.',
@@ -1382,24 +830,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Pdf/Outline/Loaded.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Pdf_Resource_Font_CidFont::__construct() invoked with 2 parameters, 1 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Resource/Font/CidFont/TrueType.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Class Zend_Pdf_FileParser_Font_OpenType_Type1 not found.',
-	'identifier' => 'class.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Resource/Font/FontDescriptor.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Pdf_Resource_Font_Simple_Parsed::__construct() invoked with 2 parameters, 1 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Resource/Font/Simple/Parsed/TrueType.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Variable $refOffset might not be defined.',
 	'identifier' => 'variable.undefined',
 	'count' => 3,
@@ -1415,12 +845,6 @@ $ignoreErrors[] = [
 	'rawMessage' => 'Empty array passed to foreach.',
 	'identifier' => 'foreach.emptyArray',
 	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Pdf/StringParser.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Pdf_StringParser::getObject() should return Zend_Pdf_Element_Object but returns Zend_Pdf_Element_Null.',
-	'identifier' => 'return.type',
-	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Pdf/StringParser.php',
 ];
 $ignoreErrors[] = [
@@ -1464,12 +888,6 @@ $ignoreErrors[] = [
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Rest/Client/Result.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #1 $request (Zend_Controller_Request_Http) of method Zend_Rest_Route::match() should be compatible with parameter $path (string) of method Zend_Controller_Router_Route_Module::match()',
-	'identifier' => 'method.childParameterType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Rest/Route.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Right side of && is always true.',
@@ -1538,36 +956,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Document/OpenXml.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Function bitset_empty not found.',
-	'identifier' => 'function.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentInfo.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Function bitset_in not found.',
-	'identifier' => 'function.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentInfo.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Function bitset_incl not found.',
-	'identifier' => 'function.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentInfo.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Function bitset_to_array not found.',
-	'identifier' => 'function.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentInfo.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Function bitset_union not found.',
-	'identifier' => 'function.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentInfo.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Search_Lucene_Index_SegmentInfo::$_usesSharedDocStore (bool) is never assigned false so the property type can be changed to true.',
 	'identifier' => 'property.tooWideBool',
 	'count' => 1,
@@ -1590,12 +978,6 @@ $ignoreErrors[] = [
 	'identifier' => 'property.onlyWritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentMerger.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Search_Lucene_Storage_Directory::createFile() invoked with 2 parameters, 1 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/Writer.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Value assigned to $mergePool[] is never read before being overwritten.',
@@ -1656,12 +1038,6 @@ $ignoreErrors[] = [
 	'identifier' => 'property.onlyWritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Weight/MultiTerm.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Serializer_Adapter_PythonPickle::setOption() should return Zend_Serializer_Adapter_PythonPickle but returns Zend_Serializer_Adapter_AdapterAbstract.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Serializer/Adapter/PythonPickle.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $base of function bcpow expects numeric-string, 2 given.',
@@ -2024,24 +1400,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Soap/Wsdl.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to method get() on an unknown class WeakRef.',
-	'identifier' => 'class.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Stdlib/CallbackHandler.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Class WeakRef not found.',
-	'identifier' => 'class.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Stdlib/CallbackHandler.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Instantiated class WeakRef not found.',
-	'identifier' => 'class.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Stdlib/CallbackHandler.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $callback of function set_error_handler expects (callable(int, string, string, int, array): bool)|null, array{$this(Zend_Stdlib_CallbackHandler), \'errorHandler\'} given.',
 	'identifier' => 'argument.type',
 	'count' => 2,
@@ -2060,36 +1418,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Stdlib/CallbackHandler.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Return type (void) of method Zend_Stdlib_SplPriorityQueue::insert() should be compatible with return type (true) of method SplPriorityQueue<mixed,mixed>::insert()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Stdlib/SplPriorityQueue.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Test_DbAdapter::lastInsertId() should return string but returns false.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Test/DbAdapter.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Test_DbStatement::fetchColumn() should return string but returns false.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Test/DbStatement.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (false) of method Zend_Test_DbStatement::errorCode() should be compatible with return type (string) of method Zend_Db_Statement_Interface::errorCode()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Test/DbStatement.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Return type (false) of method Zend_Test_DbStatement::errorInfo() should be compatible with return type (array) of method Zend_Db_Statement_Interface::errorInfo()',
-	'identifier' => 'method.childReturnType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Test/DbStatement.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Variable $lastSpace might not be defined.',
 	'identifier' => 'variable.undefined',
 	'count' => 2,
@@ -2106,12 +1434,6 @@ $ignoreErrors[] = [
 	'identifier' => 'booleanAnd.rightAlwaysTrue',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/TimeSync.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Tool_Framework_Client_Abstract::$_registry (Zend_Tool_Framework_Registry) does not accept Zend_Tool_Framework_Registry_Interface.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Framework/Client/Abstract.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Tool_Framework_Client_Config::__set() with return type void returns mixed but should not return anything.',
@@ -2144,12 +1466,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Tool/Framework/System/Provider/Config.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Tool_Project_Context_Content_Engine::getContent() should return false but returns mixed.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Content/Engine.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Binary operation "." between non-falsy-string and Zend_Tool_Project_Context_Interface results in an error.',
 	'identifier' => 'binaryOp.invalid',
 	'count' => 1,
@@ -2160,12 +1476,6 @@ $ignoreErrors[] = [
 	'identifier' => 'assign.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/ApplicationConfigFile.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Tool_Project_Profile_Resource_Container::append() invoked with 2 parameters, 1 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Profile/FileParser/Xml.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Cannot cast $this(Zend_Tool_Project_Profile_Resource_Container) to string.',
@@ -2216,12 +1526,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/Test.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Tool_Framework_Registry_Interface::getResponse() invoked with 1 parameter, 0 required.',
-	'identifier' => 'arguments.count',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/View.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Value assigned to variable $prev is never read before being overwritten.',
 	'identifier' => 'assign.overwritten',
 	'count' => 1,
@@ -2270,60 +1574,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Translate/Adapter/XmlTm.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Validate_Abstract::getDefaultTranslator() should return Zend_Translate_Adapter|null but returns Zend_Translate.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Validate_Abstract::getTranslator() should return Zend_Translate_Adapter|null but returns Zend_Translate.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Validate_Abstract::$_translator (Zend_Translate) does not accept Zend_Translate_Adapter.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Validate_Abstract::$_translator (Zend_Translate) does not accept Zend_Translate_Adapter|null.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Static property Zend_Validate_Abstract::$_defaultTranslator (Zend_Translate) does not accept Zend_Translate_Adapter.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Static property Zend_Validate_Abstract::$_defaultTranslator (Zend_Translate) does not accept Zend_Translate_Adapter|null.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "*" between non-empty-string and 3 results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Validate/Barcode/AdapterAbstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "*" between non-empty-string and 4 results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Barcode/AdapterAbstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "*" between non-empty-string and 9 results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Barcode/AdapterAbstract.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Comparison operation "==" between *NEVER* and -1 results in an error.',
 	'identifier' => 'equal.invalid',
 	'count' => 1,
@@ -2336,40 +1586,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Validate/Barcode/AdapterAbstract.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "*" between int<1, max> and non-empty-string results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Ccnum.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "*" between int<1, max> and non-empty-string results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/CreditCard.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Validate_File_Crc32::getCrc32() should return string but returns array.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/File/Crc32.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Cannot assign new offset to string.',
 	'identifier' => 'offsetAssign.dimType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Validate/File/Exists.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Validate_File_Hash::$_hash (array) does not accept null.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/File/Hash.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Validate_File_Md5::getMd5() should return string but returns array.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/File/Md5.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Cannot assign new offset to string.',
@@ -2378,34 +1598,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Validate/File/NotExists.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Validate_File_Sha1::getSha1() should return string but returns array.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/File/Sha1.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "*" between 3 and non-empty-string results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Isbn.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Binary operation "*" between int<2, 10> and non-empty-string results in an error.',
-	'identifier' => 'binaryOp.invalid',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Isbn.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Value assigned to variable $type is never read.',
 	'identifier' => 'assign.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Validate/NotEmpty.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_View_Abstract::_run() invoked with 1 parameter, 0 required.',
-	'identifier' => 'arguments.count',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/View/Abstract.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_View_Abstract::_setFilterClass() is unused.',
@@ -2444,12 +1640,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/View/Helper/HeadMeta.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_View_Helper_InlineScript::inlineScript() should return Zend_View_Helper_InlineScript but returns Zend_View_Helper_HeadScript.',
-	'identifier' => 'return.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/View/Helper/InlineScript.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Cannot unset offset \'File\' on array{Type: \'DUMP\'|\'ERROR\'|\'EXCEPTION\'|\'GROUP_END\'|\'GROUP_START\'|\'INFO\'|\'LOG\'|\'TABLE\'|\'TRACE\'|\'WARN\', Label?: mixed}.',
 	'identifier' => 'unset.offset',
 	'count' => 1,
@@ -2460,12 +1650,6 @@ $ignoreErrors[] = [
 	'identifier' => 'unset.offset',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Wildfire/Plugin/FirePhp.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_XmlRpc_Request::$_fault (Zend_XmlRpc_Fault) does not accept Zend_XmlRpc_Server_Exception.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/XmlRpc/Request/Stdin.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Array has 2 duplicate keys with value \'time\' (\'time\', \'time\').',

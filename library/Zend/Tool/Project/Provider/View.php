@@ -101,11 +101,11 @@ class Zend_Tool_Project_Provider_View extends Zend_Tool_Project_Provider_Abstrac
         $view = self::createResource($profile, $actionNameOrSimpleName, $controllerName, $module);
 
         if ($this->_registry->getRequest()->isPretend()) {
-            $this->_registry->getResponse(
+            $this->_registry->getResponse()->appendContent(
                 'Would create a view script in location ' . $view->getContext()->getPath()
                 );
         } else {
-            $this->_registry->getResponse(
+            $this->_registry->getResponse()->appendContent(
                 'Creating a view script in location ' . $view->getContext()->getPath()
                 );
             $view->create();

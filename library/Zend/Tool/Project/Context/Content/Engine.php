@@ -78,7 +78,7 @@ class Zend_Tool_Project_Context_Content_Engine
      * @param Zend_Tool_Project_Context_Interface $context
      * @param string $methodName
      * @param mixed $parameters
-     * @return false
+     * @return mixed
      */
     public function getContent(Zend_Tool_Project_Context_Interface $context, $methodName, $parameters)
     {

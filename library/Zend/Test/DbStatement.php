@@ -222,6 +222,7 @@ class Zend_Test_DbStatement implements Zend_Db_Statement_Interface
      * @return false error code.
      * @throws Zend_Db_Statement_Exception
      */
+    // @phpstan-ignore method.childReturnType (the test statement reports no error)
     public function errorCode()
     {
         return false;
@@ -234,6 +235,7 @@ class Zend_Test_DbStatement implements Zend_Db_Statement_Interface
      * @return false
      * @throws Zend_Db_Statement_Exception
      */
+    // @phpstan-ignore method.childReturnType (the test statement reports no error)
     public function errorInfo()
     {
         return false;
@@ -293,7 +295,7 @@ class Zend_Test_DbStatement implements Zend_Db_Statement_Interface
      * Returns a single column from the next row of a result set.
      *
      * @param int $col OPTIONAL Position of the column to fetch.
-     * @return string
+     * @return string|false
      * @throws Zend_Db_Statement_Exception
      */
     public function fetchColumn($col = 0)

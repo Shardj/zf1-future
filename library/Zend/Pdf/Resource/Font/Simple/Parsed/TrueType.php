@@ -54,7 +54,7 @@ class Zend_Pdf_Resource_Font_Simple_Parsed_TrueType extends Zend_Pdf_Resource_Fo
      */
     public function __construct(Zend_Pdf_FileParser_Font_OpenType_TrueType $fontParser, $embeddingOptions)
     {
-        parent::__construct($fontParser, $embeddingOptions);
+        parent::__construct($fontParser);
 
         $this->_fontType = Zend_Pdf_Font::TYPE_TRUETYPE;
 

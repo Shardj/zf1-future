@@ -342,6 +342,7 @@ class Zend_Ldap_Collection_Iterator_Default implements Iterator, Countable
             return is_resource($resource);
         }
 
+        // @phpstan-ignore class.notFound (PHP 8.1+)
         return $resource instanceof \LDAP\Result;
     }
 
@@ -356,6 +357,7 @@ class Zend_Ldap_Collection_Iterator_Default implements Iterator, Countable
             return is_resource($resource);
         }
 
+        // @phpstan-ignore class.notFound (PHP 8.1+)
         return $resource instanceof \LDAP\ResultEntry;
     }
 

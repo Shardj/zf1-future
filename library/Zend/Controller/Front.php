@@ -242,6 +242,7 @@ class Zend_Controller_Front
      */
     public function setControllerDirectory($directory, $module = null)
     {
+        // @phpstan-ignore arguments.count (optional argument of the standard implementation, not part of the interface)
         $this->getDispatcher()->setControllerDirectory($directory, $module);
         return $this;
     }
@@ -259,6 +260,7 @@ class Zend_Controller_Front
      */
     public function getControllerDirectory($name = null)
     {
+        // @phpstan-ignore arguments.count (optional argument of the standard implementation, not part of the interface)
         return $this->getDispatcher()->getControllerDirectory($name);
     }
 

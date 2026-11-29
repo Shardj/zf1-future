@@ -325,7 +325,7 @@ class Zend_Locale_Math
      *
      * @param  string  $op1
      * @param  integer $scale
-     * @return string
+     * @return string|null
      */
     public static function Sqrt($op1, $scale = null)
     {
@@ -339,7 +339,7 @@ class Zend_Locale_Math
      *
      * @param  string  $op1
      * @param  string  $op2
-     * @return string
+     * @return string|null
      */
     public static function Mod($op1, $op2)
     {

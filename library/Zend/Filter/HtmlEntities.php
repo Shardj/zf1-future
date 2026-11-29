@@ -133,7 +133,7 @@ class Zend_Filter_HtmlEntities implements Zend_Filter_Interface
      * Set encoding
      *
      * @param  string $value
-     * @return Zend_Filter_HtmlEntities
+     * @return $this
      */
     public function setEncoding($value)
     {

@@ -57,6 +57,7 @@ class Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory extends Zend_Ldap_Node_S
      *
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (not implemented for Active Directory)
     public function getOid()
     {
 
@@ -67,6 +68,7 @@ class Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory extends Zend_Ldap_Node_S
      *
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (not implemented for Active Directory)
     public function getMustContain()
     {
 
@@ -77,6 +79,7 @@ class Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory extends Zend_Ldap_Node_S
      *
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (not implemented for Active Directory)
     public function getMayContain()
     {
 
@@ -87,6 +90,7 @@ class Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory extends Zend_Ldap_Node_S
      *
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (not implemented for Active Directory)
     public function getDescription()
     {
 
@@ -97,6 +101,7 @@ class Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory extends Zend_Ldap_Node_S
      *
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (not implemented for Active Directory)
     public function getType()
     {
 
@@ -108,6 +113,7 @@ class Zend_Ldap_Node_Schema_ObjectClass_ActiveDirectory extends Zend_Ldap_Node_S
      *
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (not implemented for Active Directory)
     public function getParentClasses()
     {
 

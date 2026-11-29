@@ -128,6 +128,7 @@ class Zend_Mobile_Push_Gcm extends Zend_Mobile_Push_Abstract
      * @throws Zend_Mobile_Push_Exception_ServerUnavailable
      * @return Zend_Mobile_Push_Response_Gcm
      */
+    // @phpstan-ignore method.childReturnType, method.childReturnType (returns the response of the service)
     public function send(Zend_Mobile_Push_Message_Abstract $message)
     {
         if (!$message->validate()) {

@@ -41,6 +41,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Zend_CodeGenerator_Php_Docblock_Tag_License::fromReflection() reads the URL and the name of the license from the text of the tag; it called getUrl(), which the reflection tag does not have, and failed with a fatal error.
 * Zend_Pdf_Outline_Created::setTarget() accepts the name of a destination again: a string is turned into a named destination with Zend_Pdf_Destination_Named::create() (the constructor was given the string and failed with a TypeError).
 * Zend_Ldap_Collection_Iterator_Default throws the Zend_Ldap_Exception when sorting the result set fails; it passed itself to the exception in place of the connection and failed with a TypeError.
+* Zend_Controller_Response_Cli::__toString() returns the body as a string; without a rendered exception it returned the array of body segments, which is a fatal error in a string conversion.
+* Zend_XmlRpc_Request_Stdin stores a Zend_XmlRpc_Fault (code 630) when standard input cannot be opened, like the HTTP request does; it stored a Zend_XmlRpc_Server_Exception, which the server cannot send as a fault.
+* Zend_Tool_Project_Provider_View::create() prints where the view script is (or would be) created; the text was passed to getResponse(), which takes no argument, and was lost.
 
 ### Removed
 

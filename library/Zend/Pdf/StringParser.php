@@ -524,7 +524,7 @@ class Zend_Pdf_StringParser
      *
      * @param integer $offset
      * @param Zend_Pdf_Element_Reference_Context $context
-     * @return Zend_Pdf_Element_Object
+     * @return Zend_Pdf_Element_Object|Zend_Pdf_Element_Null
      */
     public function getObject($offset, Zend_Pdf_Element_Reference_Context $context)
     {

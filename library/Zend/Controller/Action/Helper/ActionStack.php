@@ -60,6 +60,7 @@ class Zend_Controller_Action_Helper_ActionStack extends Zend_Controller_Action_H
             $this->_actionStack = new Zend_Controller_Plugin_ActionStack();
             $front->registerPlugin($this->_actionStack, 97);
         } else {
+            // @phpstan-ignore assign.propertyType (the plugin of that class is registered, checked by hasPlugin() above)
             $this->_actionStack = $front->getPlugin('Zend_Controller_Plugin_ActionStack');
         }
     }

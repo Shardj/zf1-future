@@ -281,7 +281,7 @@ abstract class Zend_Pdf_Canvas_Abstract implements Zend_Pdf_Canvas_Interface
         if ($style->getFont() !== null) {
             $this->setFont($style->getFont(), $style->getFontSize());
         }
-        $this->_contents .= $style->instructions($this->_dictionary->Resources);
+        $this->_contents .= $style->instructions();
 
         $this->_style = $style;
 

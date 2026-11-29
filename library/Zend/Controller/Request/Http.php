@@ -86,7 +86,7 @@ class Zend_Controller_Request_Http extends Zend_Controller_Request_Abstract
 
     /**
      * Raw request body
-     * @var string|false
+     * @var string|false|null
      */
     protected $_rawBody;
 

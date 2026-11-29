@@ -436,7 +436,7 @@ class Zend_Feed_Reader_Extension_Atom_Entry
     /**
      * Get the number of comments/replies for current entry
      *
-     * @return integer
+     * @return string|null
      */
     public function getCommentCount()
     {

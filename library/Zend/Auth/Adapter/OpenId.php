@@ -191,7 +191,7 @@ class Zend_Auth_Adapter_OpenId implements Zend_Auth_Adapter_Interface
     /**
      * Sets an optional response object to perform HTTP or HTML form redirection
      *
-     * @param  string $response
+     * @param  Zend_Controller_Response_Abstract $response
      * @return $this
      */
     public function setResponse($response)

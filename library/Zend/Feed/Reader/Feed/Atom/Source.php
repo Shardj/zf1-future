@@ -69,12 +69,14 @@ class Zend_Feed_Reader_Feed_Atom_Source extends Zend_Feed_Reader_Feed_Atom
     /**
      * @return void
      */
+    // @phpstan-ignore method.childReturnType, method.childReturnType, method.childReturnType (stub: the source of an entry has no entries of its own)
     #[\ReturnTypeWillChange]
     public function count() {}
 
     /**
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (stub: the source of an entry has no entries of its own)
     #[\ReturnTypeWillChange]
     public function current() {}
 
@@ -97,6 +99,7 @@ class Zend_Feed_Reader_Feed_Atom_Source extends Zend_Feed_Reader_Feed_Atom
     /**
      * @return void
      */
+    // @phpstan-ignore method.childReturnType, method.childReturnType, method.childReturnType (stub: the source of an entry has no entries of its own)
     #[\ReturnTypeWillChange]
     public function valid() {}
 

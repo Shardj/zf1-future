@@ -212,7 +212,7 @@ abstract class Zend_Validate_Barcode_AdapterAbstract
 
         for ($i = 0; $i <= $length; $i++) {
             if (($i % 2) === 0) {
-                $sum += $barcode[$length - $i] * 3;
+                $sum += (int) $barcode[$length - $i] * 3;
             } else {
                 $sum += $barcode[$length - $i];
             }
@@ -243,9 +243,9 @@ abstract class Zend_Validate_Barcode_AdapterAbstract
 
         for ($i = 0; $i <= $length; $i++) {
             if (($i % 2) === 0) {
-                $sum += $barcode[$length - $i] * 4;
+                $sum += (int) $barcode[$length - $i] * 4;
             } else {
-                $sum += $barcode[$length - $i] * 9;
+                $sum += (int) $barcode[$length - $i] * 9;
             }
         }
 
@@ -274,7 +274,7 @@ abstract class Zend_Validate_Barcode_AdapterAbstract
 
         for ($i = 0; $i <= $length; $i++) {
             if (($i % 2) === 0) {
-                $sum += $barcode[$i] * 3;
+                $sum += (int) $barcode[$i] * 3;
             } else {
                 $sum += $barcode[$i];
             }

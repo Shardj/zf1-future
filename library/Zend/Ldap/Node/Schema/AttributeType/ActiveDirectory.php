@@ -57,6 +57,7 @@ class Zend_Ldap_Node_Schema_AttributeType_ActiveDirectory extends Zend_Ldap_Node
      *
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (not implemented for Active Directory)
     public function getOid()
     {
 
@@ -67,6 +68,7 @@ class Zend_Ldap_Node_Schema_AttributeType_ActiveDirectory extends Zend_Ldap_Node
      *
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (not implemented for Active Directory)
     public function getSyntax()
     {
 
@@ -77,6 +79,7 @@ class Zend_Ldap_Node_Schema_AttributeType_ActiveDirectory extends Zend_Ldap_Node
      *
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (not implemented for Active Directory)
     public function getMaxLength()
     {
 
@@ -87,6 +90,7 @@ class Zend_Ldap_Node_Schema_AttributeType_ActiveDirectory extends Zend_Ldap_Node
      *
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (not implemented for Active Directory)
     public function isSingleValued()
     {
 
@@ -97,6 +101,7 @@ class Zend_Ldap_Node_Schema_AttributeType_ActiveDirectory extends Zend_Ldap_Node
      *
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (not implemented for Active Directory)
     public function getDescription()
     {
 

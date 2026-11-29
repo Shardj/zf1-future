@@ -721,6 +721,7 @@ abstract class Zend_Application_Bootstrap_BootstrapAbstract
     {
         $options   = (array) $options;
         $options['bootstrap'] = $this;
+        // @phpstan-ignore arguments.count (optional argument of the standard implementation, not part of the interface)
         $className = $this->getPluginLoader()->load(strtolower($resource), false);
 
         if (!$className) {

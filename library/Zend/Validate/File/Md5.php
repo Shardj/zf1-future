@@ -83,7 +83,7 @@ class Zend_Validate_File_Md5 extends Zend_Validate_File_Hash
     /**
      * Returns all set md5 hashes
      *
-     * @return string
+     * @return array
      */
     public function getMd5()
     {

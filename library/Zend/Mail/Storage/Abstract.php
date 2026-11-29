@@ -121,7 +121,7 @@ abstract class Zend_Mail_Storage_Abstract implements Countable, ArrayAccess, See
      * Get a message with headers and body
      *
      * @param int $id number of message
-     * @return Zend_Mail_Message
+     * @return Zend_Mail_Message|Zend_Mail_Message_File
      */
     abstract public function getMessage($id);
 

@@ -320,6 +320,7 @@ class Zend_EventManager_EventManager implements Zend_EventManager_EventCollectio
      */
     public function attachAggregate(Zend_EventManager_ListenerAggregate $aggregate, $priority = 1)
     {
+        // @phpstan-ignore arguments.count (optional priority, not part of the aggregate interface)
         return $aggregate->attach($this, $priority);
     }
 

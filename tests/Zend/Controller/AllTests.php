@@ -41,6 +41,7 @@ require_once 'Request/Apache404Test.php';
 require_once 'Request/HttpTest.php';
 require_once 'Request/HttpTestCaseTest.php';
 require_once 'Request/SimpleTest.php';
+require_once 'Response/CliTest.php';
 require_once 'Response/HttpTest.php';
 require_once 'Response/HttpTestCaseTest.php';
 require_once 'Router/RouteTest.php';
@@ -83,6 +84,7 @@ class Zend_Controller_AllTests
         $suite->addTestSuite('Zend_Controller_Request_HttpTest');
         $suite->addTestSuite('Zend_Controller_Request_HttpTestCaseTest');
         $suite->addTestSuite('Zend_Controller_Request_SimpleTest');
+        $suite->addTestSuite('Zend_Controller_Response_CliTest');
         $suite->addTestSuite('Zend_Controller_Response_HttpTest');
         $suite->addTestSuite('Zend_Controller_Response_HttpTestCaseTest');
         $suite->addTestSuite('Zend_Controller_Router_RouteTest');

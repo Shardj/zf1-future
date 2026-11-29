@@ -38,6 +38,7 @@ class Zend_Controller_Response_HttpTestCase extends Zend_Controller_Response_Htt
      *
      * @return array
      */
+    // @phpstan-ignore method.childReturnType (returns the headers so that tests can inspect them)
     public function sendHeaders()
     {
         $headers = [];

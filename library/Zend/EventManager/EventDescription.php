@@ -77,7 +77,7 @@ interface Zend_EventManager_EventDescription
     /**
      * Set event parameters
      *
-     * @param  string $params
+     * @param  array|ArrayAccess|object $params
      * @return void
      */
     public function setParams($params);

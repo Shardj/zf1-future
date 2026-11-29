@@ -126,7 +126,7 @@ abstract class Zend_Dojo_Form_Element_Dijit extends Zend_Form_Element
      * Remove a single dijit parameter
      *
      * @param  string $key
-     * @return Zend_Dojo_Form_Element_Dijit
+     * @return $this
      */
     public function removeDijitParam($key)
     {
