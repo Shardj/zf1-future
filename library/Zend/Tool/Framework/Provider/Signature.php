@@ -256,6 +256,7 @@ class Zend_Tool_Framework_Provider_Signature implements Zend_Tool_Framework_Regi
     {
 
         if ($this->_providerReflection->hasMethod('getSpecialties')) {
+            // @phpstan-ignore method.notFound (optional method, checked with hasMethod())
             $specialties = $this->_provider->getSpecialties();
             if (!is_array($specialties)) {
                 require_once 'Zend/Tool/Framework/Provider/Exception.php';

@@ -84,6 +84,7 @@ class Zend_Tool_Framework_Loader_IncludePathLoader_RecursiveFilterIterator exten
         }
 
         return $this->ref->newInstance(
+            // @phpstan-ignore method.notFound (the inner iterator is recursive)
             $this->getInnerIterator()->getChildren(),
             $this->_denyDirectoryPattern,
             $this->_acceptFilePattern

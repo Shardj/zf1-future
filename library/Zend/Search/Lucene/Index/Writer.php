@@ -567,6 +567,7 @@ class Zend_Search_Lucene_Index_Writer
                     $segments[$segName] = $segSize;
                 }
             }
+            // @phpstan-ignore method.notFound (the files of Zend_Search_Lucene_Storage_Directory_Filesystem have close())
             $segmentsFile->close();
 
             $segmentsCount = count($segments) + count($this->_newSegments);
@@ -595,6 +596,7 @@ class Zend_Search_Lucene_Index_Writer
 
             $newSegmentFile->seek($numOfSegmentsOffset);
             $newSegmentFile->writeInt($segmentsCount);  // Update segments count
+            // @phpstan-ignore method.notFound (the files of Zend_Search_Lucene_Storage_Directory_Filesystem have close())
             $newSegmentFile->close();
         } catch (Exception $e) {
             /** Restore previous index generation */

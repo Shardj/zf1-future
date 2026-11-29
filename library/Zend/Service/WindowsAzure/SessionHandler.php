@@ -213,6 +213,7 @@ class Zend_Service_WindowsAzure_SessionHandler
 	                $this->_sessionContainerPartition,
 	                $id
 	            );
+	            // @phpstan-ignore property.notFound (property of the dynamic table entity)
 	            return unserialize(base64_decode($sessionRecord->serializedData));
 	        }
 	        catch (Zend_Service_WindowsAzure_Exception $ex)

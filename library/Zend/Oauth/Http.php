@@ -172,6 +172,7 @@ class Zend_Oauth_Http
         $body     = null;
         $status   = null;
         try {
+            // @phpstan-ignore method.notFound (defined by the subclasses)
             $response = $this->_attemptRequest($params);
         } catch (Zend_Http_Client_Exception $e) {
             require_once 'Zend/Oauth/Exception.php';

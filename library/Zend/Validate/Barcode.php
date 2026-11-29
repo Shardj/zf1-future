@@ -189,6 +189,7 @@ class Zend_Validate_Barcode extends Zend_Validate_Abstract
 
         $this->_setValue($value);
         $adapter       = $this->getAdapter();
+        // @phpstan-ignore method.notFound (not part of the adapter interface; Zend_Validate_Barcode_AdapterAbstract has it)
         $this->_length = $adapter->getLength();
         $result        = $adapter->checkLength($value);
         if (!$result) {

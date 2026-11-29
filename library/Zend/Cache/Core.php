@@ -659,6 +659,7 @@ class Zend_Cache_Core
         $id = $this->_id($id); // cache id may need prefix
 
         $this->_log("Zend_Cache_Core: touch item '{$id}'", 7);
+        // @phpstan-ignore method.notFound (an extended backend, checked above: throwException() always throws)
         return $this->_backend->touch($id, $extraLifetime);
     }
 

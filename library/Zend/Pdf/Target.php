@@ -34,7 +34,7 @@ abstract class Zend_Pdf_Target
     /**
      * Parse resource and return it as an Action or Explicit Destination
      *
-     * @param Zend_Pdf_Element $resource
+     * @param Zend_Pdf_Element_Dictionary|Zend_Pdf_Element_Object|Zend_Pdf_Element_Reference $resource
      * @return Zend_Pdf_Destination|Zend_Pdf_Action
      * @throws Zend_Pdf_Exception
      */

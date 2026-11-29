@@ -270,6 +270,7 @@ class Zend_Controller_Front
      */
     public function removeControllerDirectory($module)
     {
+        // @phpstan-ignore method.notFound (not part of the dispatcher interface; the dispatchers of the framework have it)
         return $this->getDispatcher()->removeControllerDirectory($module);
     }
 
@@ -369,6 +370,7 @@ class Zend_Controller_Front
     public function setDefaultControllerName($controller)
     {
         $dispatcher = $this->getDispatcher();
+        // @phpstan-ignore method.notFound (not part of the dispatcher interface; the dispatchers of the framework have it)
         $dispatcher->setDefaultControllerName($controller);
         return $this;
     }
@@ -392,6 +394,7 @@ class Zend_Controller_Front
     public function setDefaultAction($action)
     {
         $dispatcher = $this->getDispatcher();
+        // @phpstan-ignore method.notFound (not part of the dispatcher interface; the dispatchers of the framework have it)
         $dispatcher->setDefaultAction($action);
         return $this;
     }
@@ -415,6 +418,7 @@ class Zend_Controller_Front
     public function setDefaultModule($module)
     {
         $dispatcher = $this->getDispatcher();
+        // @phpstan-ignore method.notFound (not part of the dispatcher interface; the dispatchers of the framework have it)
         $dispatcher->setDefaultModule($module);
         return $this;
     }

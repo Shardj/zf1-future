@@ -292,6 +292,7 @@ abstract class Zend_Controller_Action implements Zend_Controller_Action_Interfac
 
         if (null === $this->_delimiters) {
             $dispatcher = Zend_Controller_Front::getInstance()->getDispatcher();
+            /** @var Zend_Controller_Dispatcher_Abstract $dispatcher the delimiters are those of the dispatchers of the framework */
             $wordDelimiters = $dispatcher->getWordDelimiter();
             $pathDelimiters = $dispatcher->getPathDelimiter();
             $this->_delimiters = array_unique(array_merge($wordDelimiters, (array) $pathDelimiters));

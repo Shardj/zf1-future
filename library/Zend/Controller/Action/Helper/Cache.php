@@ -185,6 +185,7 @@ class Zend_Controller_Action_Helper_Cache
         }
         if (!isset($obStarted) && isset($this->_caching[$controller]) &&
         in_array($action, $this->_caching[$controller])) {
+            // @phpstan-ignore method.notFound (pages of HTTP requests are cached)
             $reqUri = $this->getRequest()->getRequestUri();
             $tags = [];
             if (isset($this->_tags[$controller][$action])

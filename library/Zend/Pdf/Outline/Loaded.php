@@ -300,7 +300,7 @@ class Zend_Pdf_Outline_Loaded extends Zend_Pdf_Outline
     /**
      * Create PDF outline object using specified dictionary
      *
-     * @param Zend_Pdf_Element $dictionary (It's actually Dictionary or Dictionary Object or Reference to a Dictionary Object)
+     * @param Zend_Pdf_Element_Dictionary|Zend_Pdf_Element_Object|Zend_Pdf_Element_Reference $dictionary
      * @return void
      * @throws Zend_Pdf_Exception
      * @internal

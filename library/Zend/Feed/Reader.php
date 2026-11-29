@@ -315,6 +315,7 @@ class Zend_Feed_Reader
             }
 
             $reader = self::importString($responseXml);
+            /** @var Zend_Feed_Reader_FeedAbstract $reader */
             $reader->setOriginalSourceUri($uri);
 
             return $reader;

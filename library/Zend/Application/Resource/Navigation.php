@@ -118,6 +118,7 @@ class Zend_Application_Resource_Navigation
     protected function _storeHelper()
     {
         $this->getBootstrap()->bootstrap('view');
+        // @phpstan-ignore property.notFound (resource of the bootstrap, through __get() / __set() of Zend_Application_Bootstrap_BootstrapAbstract)
         $view = $this->getBootstrap()->view;
         $view->getHelper('navigation')->navigation($this->getContainer());
     }

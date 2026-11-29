@@ -234,7 +234,7 @@ class Zend_Barcode_Renderer_Pdf extends Zend_Barcode_Renderer_RendererAbstract
      * in case of using alignment parameter in drawText
      *
      * @param string $text
-     * @param Zend_Pdf_Font $font
+     * @param Zend_Pdf_Resource_Font $font
      * @param float $fontSize
      * @return float
      */

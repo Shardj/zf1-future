@@ -46,6 +46,7 @@ class Zend_Application_Resource_Useragent extends Zend_Application_Resource_Reso
 
         // Optionally seed the UserAgent view helper
         $bootstrap = $this->getBootstrap();
+        /** @var Zend_Application_Bootstrap_BootstrapAbstract $bootstrap */
         if ($bootstrap->hasResource('view') || $bootstrap->hasPluginResource('view')) {
             $bootstrap->bootstrap('view');
             $view = $bootstrap->getResource('view');

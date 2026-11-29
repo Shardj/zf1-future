@@ -97,7 +97,9 @@ class Zend_Feed_Atom extends Zend_Feed_Abstract
                                               . '> element found, cannot parse feed.');
             }
 
+            // @phpstan-ignore property.notFound (holds the DOMDocument until the root element is selected)
             $doc = new DOMDocument($this->_element->version,
+                                   // @phpstan-ignore property.notFound (holds the DOMDocument until the root element is selected)
                                    $this->_element->encoding);
             $feed = $doc->appendChild($doc->createElement('feed'));
             $feed->appendChild($doc->importNode($element, true));

@@ -199,7 +199,6 @@ class Zend_View_Helper_Navigation_Sitemap
             $e = new Zend_Uri_Exception(sprintf(
                     'Invalid server URL: "%s"',
                     $serverUrl));
-            $e->setView($this->view);
             throw $e;
         }
 

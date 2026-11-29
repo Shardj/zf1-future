@@ -64,6 +64,7 @@ class Zend_Application_Resource_Router
         if (null === $this->_router) {
             $bootstrap = $this->getBootstrap();
             $bootstrap->bootstrap('FrontController');
+            /** @var Zend_Application_Bootstrap_BootstrapAbstract $bootstrap */
             $this->_router = $bootstrap->getContainer()->frontcontroller->getRouter();
 
             $options = $this->getOptions();

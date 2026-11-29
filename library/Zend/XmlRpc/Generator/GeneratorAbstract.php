@@ -40,6 +40,7 @@ abstract class Zend_XmlRpc_Generator_GeneratorAbstract
     public function __construct($encoding = 'UTF-8')
     {
         $this->_encoding = $encoding;
+        // @phpstan-ignore method.notFound (defined by the subclasses)
         $this->_init();
     }
 
@@ -102,6 +103,7 @@ abstract class Zend_XmlRpc_Generator_GeneratorAbstract
     public function flush()
     {
         $xml = $this->saveXml();
+        // @phpstan-ignore method.notFound (defined by the subclasses)
         $this->_init();
         return $xml;
     }

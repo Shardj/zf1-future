@@ -256,6 +256,7 @@ class Zend_Controller_Router_Rewrite extends Zend_Controller_Router_Abstract
                 $chainRoute = clone $route;
                 $chainRoute->chain($childRoute);
             } else {
+                // @phpstan-ignore method.notFound (chain() is not part of the route interface; Zend_Controller_Router_Route_Abstract has it)
                 $chainRoute = $route->chain($childRoute);
             }
 

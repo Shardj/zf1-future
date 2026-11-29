@@ -434,6 +434,7 @@ class Zend_Pdf_Element_Object_Stream extends Zend_Pdf_Element_Object
         }
 
         // Update stream length
+        // @phpstan-ignore method.notFound (the value of a stream object is a Zend_Pdf_Element_Stream)
         $this->dictionary->Length->value = $this->_value->length();
 
         return  $this->_objNum + $shift . " " . $this->_genNum . " obj \n"

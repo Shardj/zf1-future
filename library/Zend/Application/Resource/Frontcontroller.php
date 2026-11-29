@@ -159,6 +159,7 @@ class Zend_Application_Resource_Frontcontroller extends Zend_Application_Resourc
         }
 
         if (null !== ($bootstrap = $this->getBootstrap())) {
+            // @phpstan-ignore property.notFound (resource of the bootstrap, through __get() / __set() of Zend_Application_Bootstrap_BootstrapAbstract)
             $this->getBootstrap()->frontController = $front;
         }
 

@@ -57,6 +57,7 @@ class Zend_File_ClassFileLocator extends FilterIterator
         }
 
         parent::__construct($iterator);
+        // @phpstan-ignore method.notFound (forwarded to the inner RecursiveDirectoryIterator)
         $this->setInfoClass('Zend_File_PhpClassFile');
 
         if (PHP_VERSION_ID < 80000) {
@@ -73,6 +74,7 @@ class Zend_File_ClassFileLocator extends FilterIterator
      */
     public function accept(): bool
     {
+        /** @var Zend_File_PhpClassFile $file the info class of the inner iterator */
         $file = $this->getInnerIterator()->current();
         // If we somehow have something other than an SplFileInfo object, just
         // return false

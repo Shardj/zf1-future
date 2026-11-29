@@ -47,7 +47,7 @@ class Zend_CodeGenerator_Php_Docblock_Tag_Return extends Zend_CodeGenerator_Php_
     /**
      * fromReflection()
      *
-     * @param Zend_Reflection_Docblock_Tag $reflectionTagReturn
+     * @param Zend_Reflection_Docblock_Tag_Return $reflectionTagReturn
      * @return Zend_CodeGenerator_Php_Docblock_Tag_Return
      */
     public static function fromReflection(Zend_Reflection_Docblock_Tag $reflectionTagReturn)

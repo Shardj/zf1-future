@@ -64,6 +64,7 @@ class Zend_Application_Resource_Modules extends Zend_Application_Resource_Resour
         $bootstraps = [];
         $bootstrap = $this->getBootstrap();
         $bootstrap->bootstrap('FrontController');
+        /** @var Zend_Application_Bootstrap_BootstrapAbstract $bootstrap */
         $front = $bootstrap->getResource('FrontController');
 
         $modules = $front->getControllerDirectory();
