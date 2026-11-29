@@ -28,7 +28,7 @@ if (!defined('PHPUnit_MAIN_METHOD')) {
     define('PHPUnit_MAIN_METHOD', 'Zend_Mobile_Push_Response_AllTests::main');
 }
 
-require_once 'Zend/Mobile/Push/Response/GcmTest.php';
+require_once 'Zend/Mobile/Push/Response/FcmTest.php';
 
 /**
  * @category   Zend
@@ -49,9 +49,7 @@ class Zend_Mobile_Push_Response_AllTests
     {
         $suite = new TestSuite('Zend Framework - Zend_Mobile_Push_Response');
 
-        $suite->addTest(Zend_Mobile_Push_Response_Mpns_AllTests::suite());
-         
-        $suite->addTestSuite('Zend_Mobile_Push_Response_GcmTest');
+        $suite->addTestSuite('Zend_Mobile_Push_Response_FcmTest');
 
         return $suite;
     }

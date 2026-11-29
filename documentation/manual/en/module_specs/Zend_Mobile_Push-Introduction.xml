@@ -6,7 +6,8 @@
     <para>
         Zend_Mobile_Push provides the ability for sending push notifications to
         the vendor specific notification servers.  Currently this list includes
-        APNS (iTouch/iPad/iPhone), GCM (Google Android) and MPNS (Windows Phone). 
+        APNS (iTouch/iPad/iPhone), FCM (Firebase Cloud Messaging: Android, Apple
+        devices and web browsers) and MPNS (Windows Phone).
     </para>
 
     <para>
@@ -87,8 +88,8 @@
                         <entry>(set|get)Token</entry>
                         <entry>Allows you to set or get the token or device id /
                         unique id that is for any specific device.  For APNS
-                        this is the device ID, for GCM it is the registration
-                        id and for MPNS it equates to the push url.</entry>
+                        this is the device ID, for FCM it is the registration
+                        token and for MPNS it equates to the push url.</entry>
                     </row>
                     <row>
                         <entry>(set|get)Id</entry>

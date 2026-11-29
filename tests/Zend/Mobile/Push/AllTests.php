@@ -32,7 +32,7 @@ require_once 'Zend/Mobile/Push/Message/AllTests.php';
 require_once 'Zend/Mobile/Push/Response/AllTests.php';
 require_once 'Zend/Mobile/Push/AbstractTest.php';
 require_once 'Zend/Mobile/Push/ApnsTest.php';
-require_once 'Zend/Mobile/Push/GcmTest.php';
+require_once 'Zend/Mobile/Push/FcmTest.php';
 require_once 'Zend/Mobile/Push/MpnsTest.php';
 
 /**
@@ -55,10 +55,11 @@ class Zend_Mobile_Push_AllTests
         $suite = new TestSuite('Zend Framework - Zend_Mobile_Push');
 
         $suite->addTest(Zend_Mobile_Push_Message_AllTests::suite());
+        $suite->addTest(Zend_Mobile_Push_Response_AllTests::suite());
          
         $suite->addTestSuite('Zend_Mobile_Push_AbstractTest');
         $suite->addTestSuite('Zend_Mobile_Push_ApnsTest');
-        $suite->addTestSuite('Zend_Mobile_Push_GcmTest');
+        $suite->addTestSuite('Zend_Mobile_Push_FcmTest');
         $suite->addTestSuite('Zend_Mobile_Push_MpnsTest');
 
         return $suite;
