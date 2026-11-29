@@ -33,7 +33,7 @@ read/subscribe to the following resources:
 ## Reporting Potential Security Issues
 
 If you have encountered a potential security vulnerability in Zend Framework,
-please report it to us at [zf-security@zend.com](mailto:zf-security@zend.com).
+please report it to the maintainers at [info@develart.cz](mailto:info@develart.cz).
 We will work with you to verify the vulnerability and patch it.
 
 When reporting issues, please provide the following information:
@@ -47,4 +47,4 @@ contributors a chance to resolve the vulnerability and issue a new release prior
 to any public exposure; this helps protect Zend Framework users and provides
 them with a chance to upgrade and/or update in order to protect their applications.
 
-For sensitive email communications, please use [our PGP key](http://framework.zend.com/zf-security-pgp-key.asc).
+Please do not open a public issue or pull request for a security vulnerability.

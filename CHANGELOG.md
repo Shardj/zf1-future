@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.28.0] - 2026-11-29
+
 ### Added
 
 * Zend_Http_UserAgent_Features_Adapter_DeviceDetector: a features adapter for Zend_Http_UserAgent on top of the optional matomo/device-detector package. It replaces the browser and system features of the built-in parser, adds the device type, brand and model, recognises bots, and reads the User-Agent Client Hints of the request (e.g. to tell Windows 11 from Windows 10). The package is not required: after `composer require matomo/device-detector`, Zend_Http_UserAgent uses the adapter for every browser type without a `features` configuration; `'features' => false` keeps the built-in parser (see BREAKING-CHANGES.md).
@@ -46,6 +48,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Zend_Controller_Response_Cli::__toString() returns the body as a string; without a rendered exception it returned the array of body segments, which is a fatal error in a string conversion.
 * Zend_XmlRpc_Request_Stdin stores a Zend_XmlRpc_Fault (code 630) when standard input cannot be opened, like the HTTP request does; it stored a Zend_XmlRpc_Server_Exception, which the server cannot send as a fault.
 * Zend_Tool_Project_Provider_View::create() prints where the view script is (or would be) created; the text was passed to getResponse(), which takes no argument, and was lost.
+* Zend_Filter_Compress_Bz2::setBlocksize() accepts 1 to 9, the range of bzip2. A block size of 0 was accepted and then failed in bzcompress(): with "Error during compression" before PHP 8.5 and with a ValueError since PHP 8.5.
 
 ### Removed
 

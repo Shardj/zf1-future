@@ -336,7 +336,7 @@ $compressed = $filter->filter('filename.zip');
             <listitem>
                 <para>
                     <emphasis>Blocksize</emphasis>: Précise la taille des blocs. Des valeurs de
-                    '0' à '9' sont permises. La valeur par défaut est '4'.
+                    '1' à '9' sont permises. La valeur par défaut est '4'.
                 </para>
             </listitem>
         </itemizedlist>

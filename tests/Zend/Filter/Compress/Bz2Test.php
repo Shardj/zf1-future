@@ -132,12 +132,18 @@ class Zend_Filter_Compress_Bz2Test extends TestCase
         $filter->setBlocksize(6);
         $this->assertEquals(6, $filter->getOptions('blocksize'));
 
-        try {
-            $filter->setBlocksize(15);
-            $this->fail('Exception expected');
-        } catch (Zend_Filter_Exception $e) {
-            $this->assertStringContainsString('must be between', $e->getMessage());
+        foreach ([15, 0] as $invalid) {
+            try {
+                $filter->setBlocksize($invalid);
+                $this->fail('Exception expected');
+            } catch (Zend_Filter_Exception $e) {
+                $this->assertStringContainsString('must be between', $e->getMessage());
+            }
         }
+        $this->assertEquals(6, $filter->getBlocksize());
+
+        $filter->setBlocksize(1);
+        $this->assertEquals(1, $filter->getBlocksize());
     }
 
     /**
