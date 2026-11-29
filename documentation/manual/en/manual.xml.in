@@ -1913,11 +1913,6 @@
                     <xi:include href="../en/module_specs/Zend_Service_Amazon_Sqs.xml" />
                 </xi:fallback>
             </xi:include>
-            <xi:include href="module_specs/Zend_Service_Delicious.xml">
-                <xi:fallback>
-                    <xi:include href="../en/module_specs/Zend_Service_Delicious.xml" />
-                </xi:fallback>
-            </xi:include>
             <xi:include href="module_specs/Zend_Service_Ebay.xml">
                 <xi:fallback>
                     <xi:include href="../en/module_specs/Zend_Service_Ebay.xml" />
@@ -1941,6 +1936,11 @@
             <xi:include href="module_specs/Zend_Service_LiveDocx.xml">
                 <xi:fallback>
                     <xi:include href="../en/module_specs/Zend_Service_LiveDocx.xml" />
+                </xi:fallback>
+            </xi:include>
+            <xi:include href="module_specs/Zend_Service_Pinboard.xml">
+                <xi:fallback>
+                    <xi:include href="../en/module_specs/Zend_Service_Pinboard.xml" />
                 </xi:fallback>
             </xi:include>
             <xi:include href="module_specs/Zend_Service_Rackspace.xml">

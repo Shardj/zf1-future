@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reviewed: no -->
+<sect1 id="zend.service.pinboard">
+    <title>Zend_Service_Pinboard</title>
+
+    <sect2 id="zend.service.pinboard.introduction">
+        <title>Introduction</title>
+
+        <para>
+            <classname>Zend_Service_Pinboard</classname> est un client pour l'<ulink url="https://pinboard.in/api/"><acronym>API</acronym> de Pinboard</ulink> (version 1), un service de marque-pages. Il permet de lire, d'ajouter et de supprimer les marque-pages, les tags et les notes d'un compte Pinboard. Les méthodes du client retournent les données du service sous forme de tableaux.
+        </para>
+
+        <note>
+            <para>
+                <classname>Zend_Service_Pinboard</classname> remplace <classname>Zend_Service_Delicious</classname>. Le service del.icio.us a été arrêté ; l'<acronym>API</acronym> de Pinboard suit celle de del.icio.us, les méthodes du service sont donc les mêmes, mais le client est nouveau : il s'authentifie avec un jeton d'<acronym>API</acronym>, retourne des tableaux et n'a pas d'objets post. Voir <link linkend="zend.service.pinboard.migration">Migrer depuis Zend_Service_Delicious</link>.
+            </para>
+        </note>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.authentication">
+        <title>Authentification</title>
+
+        <para>
+            Chaque appel nécessite les identifiants d'un compte. Le jeton d'<acronym>API</acronym> du compte a la forme <code>user:TOKEN</code> ; l'utilisateur le trouve sur la page du mot de passe dans les paramètres de Pinboard. Passez-le au constructeur ou à <methodname>setAuthToken()</methodname>.
+        </para>
+
+        <example id="zend.service.pinboard.authentication.example-1">
+            <title>S'authentifier avec le jeton d'API</title>
+
+            <programlisting language="php"><![CDATA[
+$pinboard = new Zend_Service_Pinboard('user:0123456789ABCDEF0123');
+
+echo $pinboard->getLastUpdate(); // e.g. 2011-03-24T19:02:07Z
+]]></programlisting>
+        </example>
+
+        <para>
+            <methodname>setAuth()</methodname> authentifie à la place avec le nom d'utilisateur et le mot de passe (authentification <acronym>HTTP</acronym>). Une application qui agit pour d'autres utilisateurs ne doit pas conserver leurs mots de passe ; utilisez le jeton.
+        </para>
+
+        <note>
+            <para>
+                Pinboard limite le nombre d'appels : un appel toutes les trois secondes, <code>posts/recent</code> une fois par minute et <code>posts/all</code> une fois toutes les cinq minutes. Quand la limite est dépassée, le service répond avec le statut <acronym>HTTP</acronym> 429 et le client lève une <classname>Zend_Service_Pinboard_Exception</classname> avec le code 429. Attendez avant l'appel suivant, et doublez l'attente tant que l'erreur se répète.
+            </para>
+        </note>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.posts">
+        <title>Marque-pages</title>
+
+        <para>
+            Un marque-page est un tableau dont les clés sont les attributs de l'<acronym>API</acronym> : <code>href</code> (l'<acronym>URL</acronym>), <code>description</code> (le titre), <code>extended</code> (la description), <code>time</code>, <code>hash</code> et, quand le service les envoie, <code>meta</code>, <code>others</code>, <code>shared</code> et <code>toread</code>. Les tags sont un tableau sous la clé <code>tags</code> ; <code>shared</code> et <code>toread</code> sont des booléens.
+        </para>
+
+        <example id="zend.service.pinboard.posts.example-1">
+            <title>Lire des marque-pages</title>
+
+            <programlisting language="php"><![CDATA[
+$pinboard = new Zend_Service_Pinboard('user:0123456789ABCDEF0123');
+
+// the 10 most recent bookmarks with the tag "php"
+foreach ($pinboard->getRecentPosts('php', 10) as $post) {
+    echo $post['description'] . ': ' . $post['href'] . "\n";
+    echo implode(', ', $post['tags']) . "\n";
+}
+
+// the bookmarks of one day
+$posts = $pinboard->getPosts(array('dt' => '2010-12-11'));
+
+// the bookmark of a URL
+$posts = $pinboard->getPosts(array('url' => 'https://example.com/'));
+
+// all bookmarks, in pages of 100
+$posts = $pinboard->getAllPosts(array('start' => 0, 'results' => 100));
+
+// number of bookmarks per day: array('2010-12-11' => 5, ...)
+$dates = $pinboard->getDates();
+]]></programlisting>
+        </example>
+
+        <para>
+            <methodname>getPosts()</methodname> accepte les options <code>tag</code>, <code>dt</code>, <code>url</code> et <code>meta</code> ; <methodname>getAllPosts()</methodname> accepte <code>tag</code>, <code>start</code>, <code>results</code>, <code>fromdt</code>, <code>todt</code> et <code>meta</code>. Un filtre de tags est un tableau ou une chaîne d'au plus trois tags séparés par des espaces ; un tag ne peut contenir ni espace ni virgule. Les dates et heures sont en <acronym>UTC</acronym>, sous la forme <code>2010-12-11</code> ou <code>2010-12-11T19:48:02Z</code>.
+        </para>
+
+        <example id="zend.service.pinboard.posts.example-2">
+            <title>Ajouter et supprimer un marque-page</title>
+
+            <programlisting language="php"><![CDATA[
+$pinboard->addPost('https://example.com/', 'Example Domain', array(
+    'extended' => 'A longer description of the page',
+    'tags'     => array('example', 'reference'),
+    'shared'   => false, // a private bookmark
+    'toread'   => true,
+    'replace'  => false, // fail when the URL is bookmarked already
+));
+
+$pinboard->deletePost('https://example.com/');
+]]></programlisting>
+        </example>
+
+        <para>
+            <methodname>addPost()</methodname> et <methodname>deletePost()</methodname> ne retournent rien. Quand le service ne répond pas <code>done</code>, elles lèvent une <classname>Zend_Service_Pinboard_Exception</classname> avec la réponse du service, par exemple <code>item already exists</code> ou <code>item not found</code>. Pour modifier un marque-page, ajoutez-le de nouveau avec la même <acronym>URL</acronym> ; tant que <code>replace</code> ne vaut pas <constant>FALSE</constant>, le service le remplace.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.tags">
+        <title>Tags</title>
+
+        <example id="zend.service.pinboard.tags.example-1">
+            <title>Travailler avec les tags</title>
+
+            <programlisting language="php"><![CDATA[
+// array('php' => 12, 'zf1' => 3, ...)
+$tags = $pinboard->getTags();
+
+$pinboard->renameTag('zend', 'zf1');
+$pinboard->deleteTag('obsolete');
+
+// array('popular' => array(...), 'recommended' => array(...))
+$suggested = $pinboard->suggestTags('https://example.com/');
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.notes">
+        <title>Notes et données du compte</title>
+
+        <para>
+            <methodname>getNotes()</methodname> retourne la liste des notes du compte sans leur texte ; <methodname>getNote()</methodname> retourne une note avec son texte. <methodname>getUserSecret()</methodname> retourne la clé des flux <acronym>RSS</acronym> privés et <methodname>getApiToken()</methodname> le jeton d'<acronym>API</acronym> sans le nom d'utilisateur.
+        </para>
+
+        <programlisting language="php"><![CDATA[
+foreach ($pinboard->getNotes() as $note) {
+    $full = $pinboard->getNote($note['id']);
+    echo $full['title'] . "\n" . $full['text'] . "\n";
+}
+]]></programlisting>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.call">
+        <title>Appeler directement une méthode de l'API</title>
+
+        <para>
+            <methodname>call()</methodname> prend le chemin d'une méthode de l'<acronym>API</acronym> et un tableau de ses paramètres, et retourne l'élément racine de la réponse <acronym>XML</acronym> sous forme de <classname>SimpleXMLElement</classname>. Le client ajoute le paramètre <code>auth_token</code> ; le paramètre <code>format</code> ne peut pas être utilisé.
+        </para>
+
+        <programlisting language="php"><![CDATA[
+$xml = $pinboard->call('posts/recent', array('count' => 5));
+echo $xml['user'];
+]]></programlisting>
+
+        <para>
+            <methodname>setUri()</methodname> dirige le client vers un autre service dont l'<acronym>API</acronym> est compatible. Le client <acronym>HTTP</acronym> est celui de <classname>Zend_Service_Abstract</classname> ; remplacez-le avec <methodname>Zend_Service_Pinboard::setHttpClient()</methodname>.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.errors">
+        <title>Erreurs</title>
+
+        <para>
+            Toutes les erreurs sont signalées par une <classname>Zend_Service_Pinboard_Exception</classname>. Quand le service a répondu par une erreur <acronym>HTTP</acronym>, le code de l'exception est le statut <acronym>HTTP</acronym> : 401 pour des identifiants refusés, 429 pour un trop grand nombre de requêtes.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.migration">
+        <title>Migrer depuis Zend_Service_Delicious</title>
+
+        <itemizedlist>
+            <listitem>
+                <para>
+                    Authentification : <code>new Zend_Service_Delicious($user, $password)</code> devient <code>new Zend_Service_Pinboard('user:TOKEN')</code>, ou <methodname>setAuth()</methodname> avec le nom d'utilisateur et le mot de passe.
+                </para>
+            </listitem>
+            <listitem>
+                <para>
+                    Les méthodes retournent des tableaux. <classname>Zend_Service_Delicious_Post</classname>, <classname>Zend_Service_Delicious_PostList</classname> et <classname>Zend_Service_Delicious_SimplePost</classname> n'ont pas de successeur : lisez les clés du tableau (<code>$post['href']</code>, <code>$post['description']</code>, <code>$post['tags']</code>), filtrez la liste avec les fonctions de <acronym>PHP</acronym>, et enregistrez un marque-page avec <methodname>addPost()</methodname> au lieu de <methodname>createNewPost()</methodname> et <methodname>save()</methodname>.
+                </para>
+            </listitem>
+            <listitem>
+                <para>
+                    <methodname>getPosts()</methodname> et <methodname>getAllPosts()</methodname> prennent un tableau d'options ; les dates sont des chaînes, pas des objets <classname>Zend_Date</classname>. <methodname>getLastUpdate()</methodname> retourne l'heure sous forme de chaîne.
+                </para>
+            </listitem>
+            <listitem>
+                <para>
+                    Les groupes de tags (<methodname>getBundles()</methodname>, <methodname>addBundle()</methodname>, <methodname>deleteBundle()</methodname>) et les flux publics des autres utilisateurs (<methodname>getUserPosts()</methodname>, <methodname>getUserTags()</methodname>, <methodname>getUserNetwork()</methodname>, <methodname>getUserFans()</methodname>, <methodname>getUrlDetails()</methodname>) n'existent pas dans l'<acronym>API</acronym> de Pinboard.
+                </para>
+            </listitem>
+            <listitem>
+                <para>
+                    Nouveau : <methodname>deleteTag()</methodname>, <methodname>suggestTags()</methodname>, les notes, et les options de marque-page <code>toread</code> et <code>replace</code>.
+                </para>
+            </listitem>
+        </itemizedlist>
+    </sect2>
+</sect1>

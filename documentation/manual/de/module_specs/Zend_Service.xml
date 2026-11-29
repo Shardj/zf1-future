@@ -25,7 +25,7 @@
     <itemizedlist>
         <listitem><para><link linkend="zend.service.akismet">Akismet</link></para></listitem>
         <listitem><para><link linkend="zend.service.amazon">Amazon</link></para></listitem>
-        <listitem><para><link linkend="zend.service.delicious">Del.icio.us</link></para></listitem>
+        <listitem><para><link linkend="zend.service.pinboard">Pinboard</link></para></listitem>
         <listitem><para><link linkend="zend.service.flickr">Flickr</link></para></listitem>
 
         <listitem>

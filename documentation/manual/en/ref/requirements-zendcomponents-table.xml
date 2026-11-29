@@ -897,24 +897,30 @@
                 </entry>
             </row>
             <row>
-                <entry morerows="1" valign="middle">
+                <entry morerows="2" valign="middle">
                     <emphasis>
                         <ulink
-                            url="&zf.manual.link;/zend.service.delicious.html">
-                            <classname>Zend_Service_Delicious</classname>
+                            url="&zf.manual.link;/zend.service.pinboard.html">
+                            <classname>Zend_Service_Pinboard</classname>
                         </ulink>
                     </emphasis>
                 </entry>
-                <entry morerows="1" valign="middle">&requirements.hard;</entry>
+                <entry morerows="2" valign="middle">&requirements.hard;</entry>
                 <entry>
                     <ulink
-                        url="&php.manual.link;/ref.dom.php">dom</ulink>
+                        url="&php.manual.link;/ref.iconv.php">iconv</ulink>
                 </entry>
             </row>
             <row>
                 <entry>
                     <ulink
                         url="&php.manual.link;/ref.libxml.php">libxml</ulink>
+                </entry>
+            </row>
+            <row>
+                <entry>
+                    <ulink
+                        url="&php.manual.link;/ref.simplexml.php">SimpleXML</ulink>
                 </entry>
             </row>
             <row>

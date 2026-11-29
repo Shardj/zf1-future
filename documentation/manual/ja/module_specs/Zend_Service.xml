@@ -31,7 +31,7 @@
         </listitem>
         <listitem>
             <para>
-                <link linkend="zend.service.delicious">Del.icio.us</link>
+                <link linkend="zend.service.pinboard">Pinboard</link>
             </para>
         </listitem>
 

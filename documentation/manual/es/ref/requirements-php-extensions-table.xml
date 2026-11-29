@@ -187,12 +187,12 @@
                 <entry>---</entry>
             </row>
             <row>
-                <entry morerows="10" valign="middle">
+                <entry morerows="9" valign="middle">
                     <emphasis>
                         <ulink url="http://www.php.net/manual/en/ref.dom.php">dom</ulink>
                     </emphasis>
                 </entry>
-                <entry morerows="10" valign="middle">Hard</entry>
+                <entry morerows="9" valign="middle">Hard</entry>
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.dom.html">
                         <classname>Zend_Dom</classname>
@@ -245,13 +245,6 @@
                 <entry>
                     <ulink url="http://framework.zend.com/manual/en/zend.service.amazon.html">
                         <classname>Zend_Service_Amazon</classname>
-                    </ulink>
-                </entry>
-            </row>
-            <row>
-                <entry>
-                    <ulink url="http://framework.zend.com/manual/en/zend.service.delicious.html">
-                        <classname>Zend_Service_Delicious</classname>
                     </ulink>
                 </entry>
             </row>
