@@ -284,6 +284,7 @@ class Zend_Db_Statement_Oracle extends Zend_Db_Statement
             }
         }
 
+        // @phpstan-ignore method.notFound (the statement belongs to Zend_Db_Adapter_Oracle)
         $retval = @oci_execute($this->_stmt, $this->_adapter->_getExecuteMode());
         if ($retval === false) {
             /**

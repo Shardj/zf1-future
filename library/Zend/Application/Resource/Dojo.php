@@ -63,6 +63,7 @@ class Zend_Application_Resource_Dojo
     {
         if (null === $this->_dojo) {
             $this->getBootstrap()->bootstrap('view');
+            // @phpstan-ignore property.notFound (resource of the bootstrap, through __get() / __set() of Zend_Application_Bootstrap_BootstrapAbstract)
             $view = $this->getBootstrap()->view;
 
             require_once 'Zend/Dojo.php';

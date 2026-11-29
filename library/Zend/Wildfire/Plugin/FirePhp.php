@@ -132,7 +132,7 @@ class Zend_Wildfire_Plugin_FirePhp implements Zend_Wildfire_Plugin_Interface
 
     /**
      * The channel via which to send the encoded messages.
-     * @var Zend_Wildfire_Channel_Interface
+     * @var Zend_Wildfire_Channel_HttpHeaders
      */
     protected $_channel = null;
 

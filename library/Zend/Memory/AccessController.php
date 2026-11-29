@@ -66,6 +66,7 @@ class Zend_Memory_AccessController implements Zend_Memory_Container_Interface
      */
     public function __destruct()
     {
+        // @phpstan-ignore method.notFound (the container is a Zend_Memory_Container_Movable)
         $this->_memContainer->destroy();
     }
 

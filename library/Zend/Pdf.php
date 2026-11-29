@@ -185,7 +185,7 @@ class Zend_Pdf
     /**
      * Pdf trailer (last or just created)
      *
-     * @var Zend_Pdf_Trailer
+     * @var Zend_Pdf_Trailer_Keeper|Zend_Pdf_Trailer_Generator
      */
     protected $_trailer = null;
 
@@ -446,6 +446,7 @@ class Zend_Pdf
     {
         for ($count = 0; $count < $steps; $count++) {
             if ($this->_trailer->getPrev() !== null && $this->_trailer->getPrev()->Root !== null) {
+                // @phpstan-ignore assign.propertyType (the previous trailer of a loaded document is a Zend_Pdf_Trailer_Keeper)
                 $this->_trailer = $this->_trailer->getPrev();
             } else {
                 break;
@@ -675,7 +676,7 @@ class Zend_Pdf
             );
         }
 
-        /** @var Zend_Pdf_Element $field */
+        /** @var Zend_Pdf_Element_Dictionary $field */
         $field = $this->_formFields[$name];
         $field->add(
             new Zend_Pdf_Element_Name('V'), new Zend_Pdf_Element_String($value)
@@ -1148,6 +1149,7 @@ class Zend_Pdf
         }
 
         // Named target is an explicit destination
+        /** @var Zend_Pdf_Destination_Explicit $destination */
         $pageElement = $destination->getResource()->items[0];
 
         if ($pageElement->getType() == Zend_Pdf_Element::TYPE_NUMERIC) {
@@ -1207,6 +1209,7 @@ class Zend_Pdf
             }
         }
         foreach ($actionsToClean as $id => $action) {
+            /** @var Zend_Pdf_Action $action */
             unset($action->next[$deletionCandidateKeys[$id]]);
         }
 

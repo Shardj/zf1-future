@@ -543,6 +543,7 @@ class Zend_Cache_Backend_TwoLevels extends Zend_Cache_Backend implements Zend_Ca
     public function ___expire($id)
     {
         $this->_fastBackend->remove($id);
+        // @phpstan-ignore method.notFound (test hook, not part of the backend interfaces)
         $this->_slowBackend->___expire($id);
     }
 

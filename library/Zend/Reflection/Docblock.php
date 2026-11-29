@@ -122,7 +122,9 @@ class Zend_Reflection_Docblock implements Reflector
 
             $lineCount = substr_count($docComment, "\n");
 
+            // @phpstan-ignore method.notFound (the reflectors with a doc comment have getStartLine())
             $this->_startLine = $this->_reflector->getStartLine() - $lineCount - 1;
+            // @phpstan-ignore method.notFound (the reflectors with a doc comment have getStartLine())
             $this->_endLine   = $this->_reflector->getStartLine() - 1;
 
         } elseif (is_string($commentOrReflector)) {

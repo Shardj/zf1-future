@@ -20,28 +20,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Acl.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Loader_PluginLoader_Interface::getPaths().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Application/Bootstrap/BootstrapAbstract.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Loader_PluginLoader_Interface::load() invoked with 2 parameters, 1 required.',
 	'identifier' => 'arguments.count',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Application/Bootstrap/BootstrapAbstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Application_Bootstrap_Bootstrapper::$view.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Application/Resource/Dojo.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Application_Bootstrap_Bootstrapper::$frontController.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Application/Resource/Frontcontroller.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Value assigned to variable $bootstrap is never read.',
@@ -50,46 +32,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Application/Resource/Frontcontroller.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Application_Bootstrap_Bootstrapper::getResource().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Application/Resource/Modules.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'PHPDoc tag @var above a method has no effect.',
 	'identifier' => 'varTag.misplaced',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Application/Resource/Multidb.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Application_Bootstrap_Bootstrapper::$view.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Application/Resource/Navigation.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Application_Bootstrap_Bootstrapper::getContainer().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Application/Resource/Router.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Application_Bootstrap_Bootstrapper::getResource().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Application/Resource/Useragent.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Application_Bootstrap_Bootstrapper::hasPluginResource().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Application/Resource/Useragent.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Application_Bootstrap_Bootstrapper::hasResource().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Application/Resource/Useragent.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Application_Resource_View::getView() should return Zend_View but returns Zend_View_Interface.',
@@ -212,30 +158,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Barcode/Renderer/Image.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Pdf_Font::getUnitsPerEm().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Barcode/Renderer/Pdf.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Pdf_Font::glyphNumbersForCharacters().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Barcode/Renderer/Pdf.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Pdf_Font::widthsForGlyphs().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Barcode/Renderer/Pdf.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Parameter #2 $font of method Zend_Barcode_Renderer_Pdf::widthForStringUsingFontSize() expects Zend_Pdf_Font, Zend_Pdf_Resource_Font given.',
-	'identifier' => 'argument.type',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Barcode/Renderer/Pdf.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Variable $data is never read.',
 	'identifier' => 'variable.unused',
 	'count' => 1,
@@ -254,12 +176,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Cache/Backend/Memcached.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Cache_Backend_ExtendedInterface::___expire().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Cache/Backend/TwoLevels.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Cache_Backend_TwoLevels::$_fastBackend (Zend_Cache_Backend_ExtendedInterface) does not accept Zend_Cache_Backend.',
 	'identifier' => 'assign.propertyType',
 	'count' => 1,
@@ -270,12 +186,6 @@ $ignoreErrors[] = [
 	'identifier' => 'assign.propertyType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Cache/Backend/TwoLevels.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Cache_Backend_Interface::touch().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Cache/Core.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Cache_Backend_Interface::save() invoked with 5 parameters, 2-4 required.',
@@ -344,24 +254,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/CodeGenerator/Php/Docblock/Tag/License.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Reflection_Docblock_Tag::getType().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/CodeGenerator/Php/Docblock/Tag/Param.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Reflection_Docblock_Tag::getVariableName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/CodeGenerator/Php/Docblock/Tag/Param.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Reflection_Docblock_Tag::getType().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/CodeGenerator/Php/Docblock/Tag/Return.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Cannot call method generate() on string.',
 	'identifier' => 'method.nonObject',
 	'count' => 2,
@@ -378,18 +270,6 @@ $ignoreErrors[] = [
 	'identifier' => 'variable.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/CodeGenerator/Php/Property/DefaultValue.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Dispatcher_Interface::getPathDelimiter().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Action.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Dispatcher_Interface::getWordDelimiter().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Action.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Controller_Action::render() with return type void returns mixed but should not return anything.',
@@ -410,18 +290,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Controller/Action/Helper/ActionStack.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Request_Abstract::isXmlHttpRequest().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Action/Helper/AjaxContext.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Request_Abstract::getRequestUri().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Action/Helper/Cache.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Controller_Action_HelperBroker::getPluginLoader() should return Zend_Loader_PluginLoader but returns Zend_Loader_PluginLoader_Interface.',
 	'identifier' => 'return.type',
 	'count' => 1,
@@ -432,30 +300,6 @@ $ignoreErrors[] = [
 	'identifier' => 'return.void',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Controller/Action/HelperBroker/PriorityStack.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Dispatcher_Interface::removeControllerDirectory().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Front.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Dispatcher_Interface::setDefaultAction().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Front.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Dispatcher_Interface::setDefaultControllerName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Front.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Dispatcher_Interface::setDefaultModule().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Front.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Controller_Dispatcher_Interface::getControllerDirectory() invoked with 1 parameter, 0 required.',
@@ -476,30 +320,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Controller/Plugin/ActionStack.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Request_Abstract::getRawBody().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Plugin/PutHandler.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Request_Abstract::isPut().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Plugin/PutHandler.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Uri::getPath().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Request/Http.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Uri::getQuery().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Request/Http.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'PHPDoc type string|null of property Zend_Controller_Request_HttpTestCase::$_rawBody is not covariant with PHPDoc type string|false of overridden property Zend_Controller_Request_Http::$_rawBody.',
 	'identifier' => 'property.phpDocType',
 	'count' => 1,
@@ -516,12 +336,6 @@ $ignoreErrors[] = [
 	'identifier' => 'method.childReturnType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Controller/Response/HttpTestCase.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Router_Route_Interface::chain().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Controller/Router/Rewrite.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $route of method Zend_Controller_Router_Route_Chain::chain() expects Zend_Controller_Router_Route_Abstract, Zend_Controller_Router_Route_Interface given.',
@@ -770,12 +584,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Db/Statement/Mysqli.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Db_Adapter_Abstract::_getExecuteMode().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Db/Statement/Oracle.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $attribute of method PDOStatement::setAttribute() expects int, string given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -902,18 +710,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Feed/Abstract.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property DOMElement::$encoding.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Atom.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property DOMElement::$version.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Atom.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Feed_Builder::$_data is never read, only written.',
 	'identifier' => 'property.onlyWritten',
 	'count' => 1,
@@ -944,28 +740,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Feed/Element.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Http_Client::$responseBody.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Entry/Atom.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Http_Client::setHeader().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Entry/Atom.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Feed_Element::$_element (DOMElement) does not accept DOMNode.',
 	'identifier' => 'assign.propertyType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Feed/Entry/Atom.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Feed_Reader_FeedInterface::getHubs().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Feed/Pubsubhubbub.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $haystack of function stripos expects string, bool given.',
@@ -977,12 +755,6 @@ $ignoreErrors[] = [
 	'rawMessage' => 'Assign to $value overwrites the last element from array.',
 	'identifier' => 'assign.byRefForeachExpr',
 	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Feed/Reader.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Feed_Reader_FeedInterface::setOriginalSourceUri().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Feed/Reader.php',
 ];
 $ignoreErrors[] = [
@@ -1088,24 +860,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Feed/Writer/Renderer/Feed/Atom/Source.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method SplFileInfo::addClass().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/File/ClassFileLocator.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method SplFileInfo::getClasses().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/File/ClassFileLocator.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_File_ClassFileLocator::setInfoClass().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/File/ClassFileLocator.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Variable $line is never read.',
 	'identifier' => 'variable.unused',
 	'count' => 2,
@@ -1140,12 +894,6 @@ $ignoreErrors[] = [
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/File/Transfer/Adapter/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Filter_Interface::getNewName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/File/Transfer/Adapter/Http.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_File_Transfer_Adapter_Http::setValidators() should return Zend_File_Transfer_Adapter_Http but returns Zend_File_Transfer_Adapter_Abstract.',
@@ -1230,12 +978,6 @@ $ignoreErrors[] = [
 	'identifier' => 'variable.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Filter/RealPath.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Loader_PluginLoader_Interface::getPaths().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Form.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Foreach key variable $key is never read before being overwritten.',
@@ -1772,22 +1514,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Markup/Renderer/RendererAbstract.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Memory_Container::destroy().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Memory/AccessController.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Memory_Manager::$_backend (Zend_Cache_Backend_Interface) does not accept Zend_Cache_Backend.',
 	'identifier' => 'assign.propertyType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Memory/Manager.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Memory_Container_Interface::processUpdate().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Memory/Value.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter &$headers by-ref type of method Zend_Mime_Decode::splitMessage() expects array, array|false given.',
@@ -1860,12 +1590,6 @@ $ignoreErrors[] = [
 	'identifier' => 'assign.overwritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Oauth/Client.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Oauth_Http::_attemptRequest().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Oauth/Http.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #2 $privateKey of method Zend_Crypt_Rsa::sign() expects Zend_Crypt_Rsa_Key_Private|null, string given.',
@@ -1952,38 +1676,8 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Paginator.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property RecursiveIterator::$next.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$items.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Pdf_Element::add().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Pdf_Trailer::getPrev().',
-	'identifier' => 'method.notFound',
-	'count' => 3,
-	'path' => __DIR__ . '/library/Zend/Pdf.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Expression "$root->Outlines->touch" on a separate line does not do anything.',
 	'identifier' => 'expr.resultUnused',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Method Zend_Pdf::_cleanUpAction() should return Zend_Pdf_Action|null but returns RecursiveIterator.',
-	'identifier' => 'return.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Pdf.php',
 ];
@@ -2012,48 +1706,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Pdf.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$Rect.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Annotation.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$Type.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Annotation.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Pdf_Annotation::$_annotationDictionary (Zend_Pdf_Element_Dictionary|Zend_Pdf_Element_Object|Zend_Pdf_Element_Reference) does not accept Zend_Pdf_Element.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Annotation.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$Subtype.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Annotation/FileAttachment.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$Subtype.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Annotation/Link.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$Subtype.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Annotation/Markup.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$Subtype.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Annotation/Text.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Pdf_Style::instructions() invoked with 1 parameter, 0 required.',
 	'identifier' => 'arguments.count',
 	'count' => 1,
@@ -2078,24 +1730,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Pdf/Cmap/SegmentToDelta.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$items.',
-	'identifier' => 'property.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Pdf/Destination.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$items.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Destination/Explicit.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Pdf_Destination_Explicit::$_destinationArray (Zend_Pdf_Element_Array) does not accept Zend_Pdf_Element.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Destination/Explicit.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Pdf_Destination_Named::$_nameElement (Zend_Pdf_Element_Name|Zend_Pdf_Element_String) does not accept Zend_Pdf_Element.',
 	'identifier' => 'assign.propertyType',
 	'count' => 1,
@@ -2114,12 +1748,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Pdf/Element/Name.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Pdf_Element::length().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Element/Object/Stream.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Variable $streamDictionary is never read.',
 	'identifier' => 'variable.unused',
 	'count' => 1,
@@ -2130,12 +1758,6 @@ $ignoreErrors[] = [
 	'identifier' => 'variable.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Pdf/Element/Object/Stream.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_ElementFactory_Interface::$_factoryId.',
-	'identifier' => 'property.notFound',
-	'count' => 3,
-	'path' => __DIR__ . '/library/Zend/Pdf/ElementFactory.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Value assigned to $lastSample[$count2 %% $bytesPerSample] is never read before being overwritten.',
@@ -2156,46 +1778,16 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Pdf/Image.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$Kids.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/NameTree.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $resource of class Zend_Pdf_Destination_Named constructor expects Zend_Pdf_Element, string given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Pdf/Outline/Created.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$Count.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Outline/Loaded.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$First.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Outline/Loaded.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Pdf_Outline_Loaded::$_outlineDictionary (Zend_Pdf_Element_Dictionary|Zend_Pdf_Element_Object|Zend_Pdf_Element_Reference) does not accept Zend_Pdf_Element.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Outline/Loaded.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Right side of || is always true.',
 	'identifier' => 'booleanOr.rightAlwaysTrue',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Pdf/Outline/Loaded.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Pdf_Trailer::getRefTable().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Parser.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Pdf_Resource_Font_CidFont::__construct() invoked with 2 parameters, 1 required.',
@@ -2258,24 +1850,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Pdf/Style.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$D.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Target.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$S.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Target.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Pdf_Element::$Type.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Pdf/Target.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $input of function str_pad expects string, float given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -2286,12 +1860,6 @@ $ignoreErrors[] = [
 	'identifier' => 'assign.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Queue/Adapter/Array.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Reflector::getStartLine().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Reflection/Docblock.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Right side of && is always true.',
@@ -2316,24 +1884,6 @@ $ignoreErrors[] = [
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Rest/Client/Result.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Request_Abstract::getHeader().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Rest/Route.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Request_Abstract::getMethod().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Rest/Route.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Controller_Request_Abstract::getPathInfo().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Rest/Route.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $request (Zend_Controller_Request_Http) of method Zend_Rest_Route::match() should be compatible with parameter $path (string) of method Zend_Controller_Router_Route_Module::match()',
@@ -2400,12 +1950,6 @@ $ignoreErrors[] = [
 	'identifier' => 'variable.undefined',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Search/Lucene.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property DOMNode::$tagName.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Document/Html.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $node of method Zend_Search_Lucene_Document_Html::_highlightTextNode() expects DOMText, DOMNode given.',
@@ -2480,12 +2024,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/SegmentMerger.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Search_Lucene_Storage_File::close().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Index/Writer.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Search_Lucene_Storage_Directory::createFile() invoked with 2 parameters, 1 required.',
 	'identifier' => 'arguments.count',
 	'count' => 1,
@@ -2540,40 +2078,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Query/Phrase.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Search_Lucene_Search_Query::getSigns().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Weight/Boolean.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Search_Lucene_Search_Query::getSubqueries().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Weight/Boolean.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Search_Lucene_Search_Weight_Boolean::$_reader is never read, only written.',
 	'identifier' => 'property.onlyWritten',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Weight/Boolean.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Search_Lucene_Search_Query::getSigns().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Weight/MultiTerm.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Search_Lucene_Search_Query::getTerms().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Weight/MultiTerm.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Search_Lucene_Search_Query::setWeight().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Search/Lucene/Search/Weight/MultiTerm.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Search_Lucene_Search_Weight_MultiTerm::$_reader is never read, only written.',
@@ -2792,12 +2300,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Service/SqlAzure/Management/Client.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property SoapHeader::$name.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Service/StrikeIron/Base.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #2 ...$args of function array_merge expects array, SimpleXMLElement given.',
 	'identifier' => 'argument.type',
 	'count' => 2,
@@ -2832,12 +2334,6 @@ $ignoreErrors[] = [
 	'identifier' => 'requireOnce.fileNotFound',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/Management/Client.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property Zend_Service_WindowsAzure_Storage_TableEntity::$serializedData.',
-	'identifier' => 'property.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Service/WindowsAzure/SessionHandler.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Cannot unset property Zend_Service_WindowsAzure_Storage_Batch::$_operations because it might have hooks in a subclass.',
@@ -3104,36 +2600,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Tool/Framework/Client/Config.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Framework_Metadata_Interface::getActionName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Framework/Client/Console/ArgumentParser.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Framework_Metadata_Interface::getProviderName().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Tool/Framework/Client/Console/ArgumentParser.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Framework_Metadata_Interface::getReference().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Framework/Client/Console/ArgumentParser.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Framework_Metadata_Interface::getSpecialtyName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Framework/Client/Console/ArgumentParser.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Iterator<mixed, mixed>::getChildren().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Framework/Loader/IncludePathLoader/RecursiveFilterIterator.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Method Zend_Tool_Framework_Metadata_Dynamic::__set() with return type void returns $this(Zend_Tool_Framework_Metadata_Dynamic) but should not return anything.',
 	'identifier' => 'return.void',
 	'count' => 2,
@@ -3144,12 +2610,6 @@ $ignoreErrors[] = [
 	'identifier' => 'instanceof.alwaysTrue',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Tool/Framework/Provider/Repository.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Framework_Provider_Interface::getSpecialties().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Framework/Provider/Signature.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_Tool_Framework_Registry::$_loader (Zend_Tool_Framework_Loader_Abstract|null) does not accept Zend_Tool_Framework_Loader_Interface.',
@@ -3176,28 +2636,10 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Content/Engine/Phtml.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getContext().',
-	'identifier' => 'method.notFound',
+	'rawMessage' => 'Cannot call method getPath() on string|Zend_Tool_Project_Context_Interface.',
+	'identifier' => 'method.nonObject',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Filesystem/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getName().',
-	'identifier' => 'method.notFound',
-	'count' => 3,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/AbstractClassFile.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getContext().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/ActionMethod.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Tool_Project_Context_Zf_ActionMethod::$_controllerResource (Zend_Tool_Project_Profile_Resource) does not accept Zend_Tool_Project_Profile_Resource_Container.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/ActionMethod.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Value assigned to $stringValues[] is never read.',
@@ -3210,60 +2652,6 @@ $ignoreErrors[] = [
 	'identifier' => 'method.nonObject',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/BootstrapFile.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getContext().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/TestApplicationActionMethod.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getForControllerName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/TestApplicationActionMethod.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getForModuleName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/TestApplicationActionMethod.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/TestApplicationActionMethod.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Property Zend_Tool_Project_Context_Zf_TestApplicationActionMethod::$_testApplicationControllerResource (Zend_Tool_Project_Profile_Resource) does not accept Zend_Tool_Project_Profile_Resource_Container.',
-	'identifier' => 'assign.propertyType',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/TestApplicationActionMethod.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getForModuleName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/TestApplicationControllerFile.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/TestApplicationControllerFile.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getModuleName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/ViewScriptFile.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getName().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Context/Zf/ViewScriptFile.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Variable $rii is never read.',
@@ -3282,24 +2670,6 @@ $ignoreErrors[] = [
 	'identifier' => 'argument.type',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Profile/FileParser/Xml.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Iterator<mixed, mixed>::getChildren().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Profile/Iterator/ContextFilter.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property ArrayObject::$name.',
-	'identifier' => 'property.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Profile/Resource/Container.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Access to an undefined property ArrayObject::$params.',
-	'identifier' => 'property.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Profile/Resource/Container.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Cannot cast $this(Zend_Tool_Project_Profile_Resource_Container) to string.',
@@ -3332,33 +2702,15 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/Abstract.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getContext().',
-	'identifier' => 'method.notFound',
+	'rawMessage' => 'Cannot call method getPath() on string|Zend_Tool_Project_Context_Interface.',
+	'identifier' => 'method.nonObject',
+	'count' => 6,
+	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/Action.php',
+];
+$ignoreErrors[] = [
+	'rawMessage' => 'Cannot call method getPath() on string|Zend_Tool_Project_Context_Interface.',
+	'identifier' => 'method.nonObject',
 	'count' => 4,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/Action.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Cannot call method getPath() on string|Zend_Tool_Project_Context_Interface.',
-	'identifier' => 'method.nonObject',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/Action.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::create().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/Controller.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Tool_Project_Profile_Resource_Container::getContext().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/Controller.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Cannot call method getPath() on string|Zend_Tool_Project_Context_Interface.',
-	'identifier' => 'method.nonObject',
-	'count' => 2,
 	'path' => __DIR__ . '/library/Zend/Tool/Project/Provider/Controller.php',
 ];
 $ignoreErrors[] = [
@@ -3578,12 +2930,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/Validate/Abstract.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Validate_Barcode_AdapterInterface::getLength().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/Validate/Barcode.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Binary operation "*" between non-empty-string and 3 results in an error.',
 	'identifier' => 'binaryOp.invalid',
 	'count' => 2,
@@ -3752,12 +3098,6 @@ $ignoreErrors[] = [
 	'path' => __DIR__ . '/library/Zend/View/Helper/InlineScript.php',
 ];
 $ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Uri_Exception::setView().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/View/Helper/Navigation/Sitemap.php',
-];
-$ignoreErrors[] = [
 	'rawMessage' => 'Parameter #1 $obj of function get_object_vars expects object, array given.',
 	'identifier' => 'argument.type',
 	'count' => 1,
@@ -3768,12 +3108,6 @@ $ignoreErrors[] = [
 	'identifier' => 'variable.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/View/Helper/Placeholder/Container/Abstract.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_Wildfire_Channel_Interface::getProtocol().',
-	'identifier' => 'method.notFound',
-	'count' => 3,
-	'path' => __DIR__ . '/library/Zend/Wildfire/Plugin/FirePhp.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Cannot unset offset \'File\' on array{Type: \'DUMP\'|\'ERROR\'|\'EXCEPTION\'|\'GROUP_END\'|\'GROUP_START\'|\'INFO\'|\'LOG\'|\'TABLE\'|\'TRACE\'|\'WARN\', Label?: mixed}.',
@@ -3792,12 +3126,6 @@ $ignoreErrors[] = [
 	'identifier' => 'assign.unused',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/Wildfire/Plugin/FirePhp.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_XmlRpc_Generator_GeneratorAbstract::_init().',
-	'identifier' => 'method.notFound',
-	'count' => 2,
-	'path' => __DIR__ . '/library/Zend/XmlRpc/Generator/GeneratorAbstract.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Property Zend_XmlRpc_Request::$_fault (Zend_XmlRpc_Fault) does not accept Zend_XmlRpc_Server_Exception.',
@@ -3822,12 +3150,6 @@ $ignoreErrors[] = [
 	'identifier' => 'instanceof.invalidExprType',
 	'count' => 1,
 	'path' => __DIR__ . '/library/Zend/XmlRpc/Server/Fault.php',
-];
-$ignoreErrors[] = [
-	'rawMessage' => 'Call to an undefined method Zend_XmlRpc_Value::_generateXml().',
-	'identifier' => 'method.notFound',
-	'count' => 1,
-	'path' => __DIR__ . '/library/Zend/XmlRpc/Value.php',
 ];
 $ignoreErrors[] = [
 	'rawMessage' => 'Call to function is_array() with non-empty-array<mixed, mixed> will always evaluate to true.',

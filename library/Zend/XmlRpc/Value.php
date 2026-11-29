@@ -170,6 +170,7 @@ abstract class Zend_XmlRpc_Value
      */
     public function generateXml()
     {
+        // @phpstan-ignore method.notFound (defined by the subclasses)
         $this->_generateXml();
     }
 

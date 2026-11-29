@@ -43,7 +43,7 @@ abstract class Zend_Pdf_Destination extends Zend_Pdf_Target
      * Load Destination object from a specified resource
      *
      * @internal
-     * @param Zend_Pdf_Element $resource
+     * @param Zend_Pdf_Element_Array|Zend_Pdf_Element_Name|Zend_Pdf_Element_String|Zend_Pdf_Element_Object|Zend_Pdf_Element_Reference $resource
      * @return Zend_Pdf_Destination
      */
     public static function load(Zend_Pdf_Element $resource)

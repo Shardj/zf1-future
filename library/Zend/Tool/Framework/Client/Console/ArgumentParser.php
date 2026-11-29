@@ -309,6 +309,7 @@ class Zend_Tool_Framework_Client_Console_ArgumentParser implements Zend_Tool_Fra
 
         // prepare action request name
         $this->_helpKnownAction = true;
+        /** @var Zend_Tool_Framework_Metadata_Tool $actionMetadata */
         $this->_request->setActionName($actionMetadata->getActionName());
         return;
     }
@@ -362,6 +363,7 @@ class Zend_Tool_Framework_Client_Console_ArgumentParser implements Zend_Tool_Fra
         }
 
         $this->_helpKnownProvider = true;
+        /** @var Zend_Tool_Framework_Metadata_Tool $providerMetadata */
         $this->_request->setProviderName($providerMetadata->getProviderName());
 
         if ($consoleSpecialtyName == '?') {
@@ -394,6 +396,7 @@ class Zend_Tool_Framework_Client_Console_ArgumentParser implements Zend_Tool_Fra
         }
 
         $this->_helpKnownSpecialty = true;
+        /** @var Zend_Tool_Framework_Metadata_Tool $providerSpecialtyMetadata */
         $this->_request->setSpecialtyName($providerSpecialtyMetadata->getSpecialtyName());
         return;
     }
@@ -432,6 +435,7 @@ class Zend_Tool_Framework_Client_Console_ArgumentParser implements Zend_Tool_Fra
         $wordArguments = [];
         $longParamCanonicalNames = [];
 
+        /** @var Zend_Tool_Framework_Metadata_Tool $actionableMethodLongParamsMetadata */
         $actionableMethodLongParamsMetadataReference = $actionableMethodLongParamsMetadata->getReference();
         foreach ($actionableMethodLongParamsMetadata->getValue() as $parameterNameLong => $consoleParameterNameLong) {
             $optionConfig = $consoleParameterNameLong . '|';

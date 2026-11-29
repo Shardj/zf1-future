@@ -774,6 +774,7 @@ abstract class Zend_Application_Bootstrap_BootstrapAbstract
             $className  = get_class($resource);
             $pluginName = $className;
             $loader     = $this->getPluginLoader();
+            // @phpstan-ignore method.notFound (getPaths() is not part of the plugin loader interface)
             foreach ($loader->getPaths() as $prefix => $paths) {
                 if (0 === strpos($className, $prefix)) {
                     $pluginName = substr($className, strlen($prefix));

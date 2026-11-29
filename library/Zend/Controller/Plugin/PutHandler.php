@@ -51,8 +51,10 @@ class Zend_Controller_Plugin_PutHandler extends Zend_Controller_Plugin_Abstract
             return;
         }
 
+        // @phpstan-ignore method.notFound (the plugin handles HTTP requests)
         if ($this->_request->isPut()) {
             $putParams = [];
+            // @phpstan-ignore method.notFound (the plugin handles HTTP requests)
             parse_str($this->_request->getRawBody(), $putParams);
             $request->setParams($putParams);
         }

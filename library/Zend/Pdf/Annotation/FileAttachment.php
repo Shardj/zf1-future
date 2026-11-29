@@ -47,6 +47,7 @@ class Zend_Pdf_Annotation_FileAttachment extends Zend_Pdf_Annotation
      * Annotation object constructor
      *
      * @throws Zend_Pdf_Exception
+     * @param Zend_Pdf_Element_Dictionary|Zend_Pdf_Element_Object|Zend_Pdf_Element_Reference $annotationDictionary
      */
     public function __construct(Zend_Pdf_Element $annotationDictionary)
     {

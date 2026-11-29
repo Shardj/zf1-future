@@ -43,7 +43,7 @@ class Zend_Memory_Value implements ArrayAccess {
     /**
      * Container
      *
-     * @var Zend_Memory_Container_Interface
+     * @var Zend_Memory_Container_Movable
      */
     private $_container;
 

@@ -1045,6 +1045,7 @@ class Zend_Form implements Iterator, Countable, Zend_Validate_Interface
             $this->_elements[$name] = $this->createElement($element, $name, $options);
         } elseif ($element instanceof Zend_Form_Element) {
             $prefixPaths              = [];
+            // @phpstan-ignore method.notFound (getPaths() is not part of the plugin loader interface; Zend_Loader_PluginLoader has it)
             $prefixPaths['decorator'] = $this->getPluginLoader('decorator')->getPaths();
             if (!empty($this->_elementPrefixPaths)) {
                 $prefixPaths = array_merge($prefixPaths, $this->_elementPrefixPaths);
@@ -1103,6 +1104,7 @@ class Zend_Form implements Iterator, Countable, Zend_Validate_Interface
         }
 
         $prefixPaths              = [];
+        // @phpstan-ignore method.notFound (getPaths() is not part of the plugin loader interface; Zend_Loader_PluginLoader has it)
         $prefixPaths['decorator'] = $this->getPluginLoader('decorator')->getPaths();
         if (!empty($this->_elementPrefixPaths)) {
             $prefixPaths = array_merge($prefixPaths, $this->_elementPrefixPaths);

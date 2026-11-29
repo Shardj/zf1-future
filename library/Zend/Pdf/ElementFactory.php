@@ -235,6 +235,7 @@ class Zend_Pdf_ElementFactory implements Zend_Pdf_ElementFactory_Interface
             return 0;
         }
 
+        /** @var Zend_Pdf_ElementFactory $factory */
         if (isset($this->_shiftCalculationCache[$factory->_factoryId])) {
             return $this->_shiftCalculationCache[$factory->_factoryId];
         }

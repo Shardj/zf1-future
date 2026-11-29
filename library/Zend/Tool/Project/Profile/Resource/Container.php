@@ -103,16 +103,20 @@ class Zend_Tool_Project_Profile_Resource_Container implements RecursiveIterator,
                 break;
             }
 
+            // @phpstan-ignore property.notFound (the constraint is an ArrayObject with ARRAY_AS_PROPS)
             if (strtolower($currentResource->getName()) == strtolower($currentConstraint->name)) {
 
                 $paramsMatch = true;
 
                 // @todo check to ensure params match (perhaps)
+                // @phpstan-ignore property.notFound (the constraint is an ArrayObject with ARRAY_AS_PROPS)
                 if (count($currentConstraint->params) > 0) {
                     $currentResourceAttributes = $currentResource->getAttributes();
+                    // @phpstan-ignore property.notFound (the constraint is an ArrayObject with ARRAY_AS_PROPS)
                     if (!is_array($currentConstraint->params)) {
                         require_once 'Zend/Tool/Project/Profile/Exception.php';
                         throw new Zend_Tool_Project_Profile_Exception('Search parameter specifics must be in the form of an array for key "'
+                            // @phpstan-ignore property.notFound (the constraint is an ArrayObject with ARRAY_AS_PROPS)
                             . $currentConstraint->name .'"');
                     }
                     foreach ($currentConstraint->params as $paramName => $paramValue) {
@@ -310,7 +314,7 @@ class Zend_Tool_Project_Profile_Resource_Container implements RecursiveIterator,
     /**
      * getParentResource()
      *
-     * @return Zend_Tool_Project_Profile_Resource_Container
+     * @return Zend_Tool_Project_Profile_Resource|Zend_Tool_Project_Profile
      */
     public function getParentResource()
     {

@@ -36,6 +36,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Zend_Http_UserAgent_Mobile::getMarkupLanguage() returns `wml`, `chtml` or `xhtml` for the preferred markup of the device; the cases of its switch had no `break`, so it always returned an empty string and the `markup` feature of a mobile device was empty.
 * Zend_Service_WindowsAzure_CommandLine_PackageScaffolder_PackageScaffolderAbstract::createDirectory() creates and resets directories with the mode 0775; the mode was given as the string '0775', which PHP reads as decimal 775 (octal 1407).
 * Zend_Tool_Framework_System_Provider_Manifest no longer passes null as the numeric prefix to http_build_query(), which is deprecated since PHP 8.1.
+* Zend_Feed_Entry_Atom::delete() sets the X-HTTP-Method-Override header with Zend_Http_Client::setHeaders() (it called setHeader(), which does not exist, and failed with a fatal error when the method override was on), and save() puts the body of the response into the message of the "No root <feed> element found" exception (it read a property the client does not have).
+* Zend_View_Helper_Navigation_Sitemap::setServerUrl() throws the Zend_Uri_Exception for an invalid URL; it called setView() on it first, which the exception does not have, and failed with a fatal error.
 
 ### Removed
 

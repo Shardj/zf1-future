@@ -113,6 +113,7 @@ class Zend_Controller_Request_Http extends Zend_Controller_Request_Abstract
                 $uri = Zend_Uri::factory($uri);
             }
             if ($uri->valid()) {
+                /** @var Zend_Uri_Http $uri */
                 $path  = $uri->getPath();
                 $query = $uri->getQuery();
                 if (!empty($query)) {

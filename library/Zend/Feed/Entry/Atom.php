@@ -90,7 +90,7 @@ class Zend_Feed_Entry_Atom extends Zend_Feed_Entry_Abstract
         do {
             $client->setUri($deleteUri);
             if (Zend_Feed::getHttpMethodOverride()) {
-                $client->setHeader('X-HTTP-Method-Override', 'DELETE');
+                $client->setHeaders('X-HTTP-Method-Override', 'DELETE');
                 $response = $client->request('POST');
             } else {
                 $response = $client->request('DELETE');
@@ -224,7 +224,7 @@ class Zend_Feed_Entry_Atom extends Zend_Feed_Entry_Abstract
              */
             require_once 'Zend/Feed/Exception.php';
             throw new Zend_Feed_Exception('No root <feed> element found in server response:'
-                                          . "\n\n" . $client->responseBody);
+                                          . "\n\n" . $response->getBody());
         }
 
         if ($this->_element->parentNode) {

@@ -95,6 +95,7 @@ class Zend_Feed_Pubsubhubbub
             . ' invalid, i.e. not a URL string or an instance of type'
             . ' Zend_Feed_Reader_FeedAbstract or Zend_Feed_Abstract');
         }
+        /** @var Zend_Feed_Reader_FeedAbstract $feed */
         return $feed->getHubs();
     }
 

@@ -132,6 +132,7 @@ class Zend_Rest_Route extends Zend_Controller_Router_Route_Module
         $this->_request = $request;
         $this->_setRequestKeys();
 
+        /** @var Zend_Controller_Request_Http $request REST routes match HTTP requests */
         $path   = $request->getPathInfo();
         $params = $request->getParams();
         $values = [];
@@ -199,6 +200,7 @@ class Zend_Rest_Route extends Zend_Controller_Router_Route_Module
         }
 
         // Determine Action
+        /** @var Zend_Controller_Request_Http $request */
         $requestMethod = strtolower($request->getMethod());
         if ($requestMethod != 'get') {
             if ($request->getParam('_method')) {
@@ -233,6 +235,7 @@ class Zend_Rest_Route extends Zend_Controller_Router_Route_Module
         $result = $this->_values + $this->_defaults;
 
         if ($partial && $result)
+            /** @var Zend_Controller_Request_Http $request */
             $this->setMatchedPath($request->getPathInfo());
 
         return $result;
