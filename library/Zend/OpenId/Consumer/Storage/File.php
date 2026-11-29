@@ -298,7 +298,7 @@ class Zend_OpenId_Consumer_Storage_File extends Zend_OpenId_Consumer_Storage
             }
             $data = stream_get_contents($f);
             if (!empty($data)) {
-                list($storedUrl, $handle, $macFunc, $secret, $expires) = unserialize($data, ['allowed_classes' => false]);
+                list($storedUrl, $handle) = unserialize($data, ['allowed_classes' => false]);
                 if ($url === $storedUrl) {
                     $name2 = $this->_dir . '/assoc_handle_' . md5($handle);
                     fclose($f);

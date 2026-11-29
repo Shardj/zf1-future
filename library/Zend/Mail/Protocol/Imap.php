@@ -224,6 +224,7 @@ class Zend_Mail_Protocol_Imap
                 $endPos = strpos($token, '}');
                 $chars = substr($token, 1, $endPos - 1);
                 if (is_numeric($chars)) {
+                    $chars = (int) $chars;
                     $token = '';
                     while (strlen($token) < $chars) {
                         $token .= $this->_nextLine();

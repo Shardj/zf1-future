@@ -136,7 +136,7 @@ class Zend_Db_Statement_Mysqli extends Zend_Db_Statement
      */
     public function closeCursor()
     {
-        if ($stmt = $this->_stmt) {
+        if ($this->_stmt) {
             $mysqli = $this->_adapter->getConnection();
             while ($mysqli->more_results()) {
                 $mysqli->next_result();

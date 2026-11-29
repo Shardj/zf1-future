@@ -87,7 +87,7 @@ class Zend_Locale_Math
         }
 
         $digitsBeforeDot = $length - ($decPos + 1);
-        if ($precision >= ($length - ($decPos + 1))) {
+        if ($precision >= $digitsBeforeDot) {
             return $op1;
         }
 

@@ -527,7 +527,7 @@ class Zend_Http_Client_Adapter_Socket implements Zend_Http_Client_Adapter_Interf
     /**
      * Set output stream for the response
      *
-     * @param resource $stream
+     * @param resource|null $stream
      * @return Zend_Http_Client_Adapter_Socket
      */
     public function setOutputStream($stream)

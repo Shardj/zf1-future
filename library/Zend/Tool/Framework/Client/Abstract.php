@@ -210,6 +210,7 @@ abstract class Zend_Tool_Framework_Client_Abstract implements Zend_Tool_Framewor
         }
 
         $inputHandler = new Zend_Tool_Framework_Client_Interactive_InputHandler();
+        // @phpstan-ignore argument.type (a client with interactive input implements the input interface)
         $inputHandler->setClient($this);
         $inputHandler->setInputRequest($inputRequest);
         return $inputHandler->handle();

@@ -806,7 +806,7 @@ class Zend_Session extends Zend_Session_Abstract
 
             setcookie(
                 session_name(),
-                false,
+                '',
                 315554400, // strtotime('1980-01-01'),
                 $cookie_params['path'],
                 $cookie_params['domain'],

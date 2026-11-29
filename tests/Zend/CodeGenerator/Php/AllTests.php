@@ -31,6 +31,7 @@ if (!defined('PHPUnit_MAIN_METHOD')) {
 require_once 'Zend/CodeGenerator/Php/ClassTest.php';
 require_once 'Zend/CodeGenerator/Php/DocblockTest.php';
 require_once 'Zend/CodeGenerator/Php/Docblock/TagTest.php';
+require_once 'Zend/CodeGenerator/Php/Docblock/Tag/LicenseTest.php';
 require_once 'Zend/CodeGenerator/Php/Docblock/Tag/ParamTest.php';
 require_once 'Zend/CodeGenerator/Php/Docblock/Tag/ReturnTest.php';
 require_once 'Zend/CodeGenerator/Php/FileTest.php';
@@ -62,6 +63,7 @@ class Zend_CodeGenerator_Php_AllTests
         $suite->addTestSuite('Zend_CodeGenerator_Php_ClassTest');
         $suite->addTestSuite('Zend_CodeGenerator_Php_DocblockTest');
         $suite->addTestSuite('Zend_CodeGenerator_Php_Docblock_TagTest');
+        $suite->addTestSuite('Zend_CodeGenerator_Php_Docblock_Tag_LicenseTest');
         $suite->addTestSuite('Zend_CodeGenerator_Php_Docblock_Tag_ParamTest');
         $suite->addTestSuite('Zend_CodeGenerator_Php_Docblock_Tag_ReturnTest');
         $suite->addTestSuite('Zend_CodeGenerator_Php_FileTest');

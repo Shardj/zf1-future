@@ -61,7 +61,7 @@ class Zend_View_Helper_HeadStyle extends Zend_View_Helper_Placeholder_Container_
 
     /**
      * Capture type and/or attributes (used for hinting during capture)
-     * @var string
+     * @var array|null
      */
     protected $_captureAttrs = null;
 
@@ -272,7 +272,7 @@ class Zend_View_Helper_HeadStyle extends Zend_View_Helper_Placeholder_Container_
      * Start capture action
      *
      * @param  mixed $type
-     * @param  string $attrs
+     * @param  array|null $attrs
      * @return void
      */
     public function captureStart($type = Zend_View_Helper_Placeholder_Container_Abstract::APPEND, $attrs = null)

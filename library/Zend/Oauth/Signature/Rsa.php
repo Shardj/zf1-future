@@ -48,6 +48,7 @@ class Zend_Oauth_Signature_Rsa extends Zend_Oauth_Signature_SignatureAbstract
 
         return $rsa->sign(
             $this->_getBaseSignatureString($params, $method, $url),
+            // @phpstan-ignore argument.type (the key of the RSA signature is the Zend_Crypt_Rsa_Key_Private given as the consumer secret)
             $this->_key,
             Zend_Crypt_Rsa::BASE64
         );

@@ -518,7 +518,7 @@ class Zend_Http_Client_Adapter_Curl implements Zend_Http_Client_Adapter_Interfac
     /**
      * Set output stream for the response
      *
-     * @param resource $stream
+     * @param resource|null $stream
      * @return Zend_Http_Client_Adapter_Curl
      */
     public function setOutputStream($stream)

@@ -41,4 +41,14 @@ class Zend_Pdf_OutlineTest extends TestCase
         $this->assertSame($loaded, $loaded->setColor(null));
         $this->assertNull($loaded->getColor());
     }
+
+    public function testSetTargetWithStringCreatesNamedDestination()
+    {
+        $outline = Zend_Pdf_Outline::create('Chapter 1', null);
+        $outline->setTarget('chapter-1');
+
+        $target = $outline->getTarget();
+        $this->assertTrue($target instanceof Zend_Pdf_Destination_Named);
+        $this->assertEquals('chapter-1', $target->getName());
+    }
 }

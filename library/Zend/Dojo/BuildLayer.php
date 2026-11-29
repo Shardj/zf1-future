@@ -451,7 +451,6 @@ class Zend_Dojo_BuildLayer
         $layerName     = $this->getLayerName();
         $modulePaths   = $helper->getModulePaths();
         $modules       = $helper->getModules();
-        $onLoadActions = $helper->getOnLoadActions();
         $javascript    = $helper->getJavascript();
 
         $content = 'dojo.provide("' . $layerName . '");' . "\n\n(function(){\n";

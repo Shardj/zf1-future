@@ -93,7 +93,7 @@ class Zend_Validate_Between extends Zend_Validate_Abstract
      *   'max' => scalar, maximum border
      *   'inclusive' => boolean, inclusive border values
      *
-     * @param  array|Zend_Config $options
+     * @param  array|Zend_Config|int|float|string $options
      * @throws Zend_Validate_Exception
      */
     public function __construct($options)

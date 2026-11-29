@@ -235,7 +235,7 @@ abstract class Zend_Pdf_Action extends Zend_Pdf_Target implements RecursiveItera
      * Returns dictionary indirect object or reference
      *
      * @internal
-     * @param Zend_Pdf_ElementFactory $factory   Object factory for newly created indirect objects
+     * @param Zend_Pdf_ElementFactory_Interface $factory   Object factory for newly created indirect objects
      * @param SplObjectStorage $processedActions  list of already processed actions (used to prevent infinity loop caused by cyclic references)
      * @return Zend_Pdf_Element_Object|Zend_Pdf_Element_Reference   Dictionary indirect object
      */

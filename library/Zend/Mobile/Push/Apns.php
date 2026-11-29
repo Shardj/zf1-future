@@ -161,7 +161,7 @@ class Zend_Mobile_Push_Apns extends Zend_Mobile_Push_Abstract
         $this->_socket = stream_socket_client($uri,
             $errno,
             $errstr,
-            ini_get('default_socket_timeout'),
+            (float) ini_get('default_socket_timeout'),
             STREAM_CLIENT_CONNECT,
             stream_context_create([
                 'ssl' => $ssl,

@@ -46,7 +46,7 @@ class Zend_Memory_AccessController implements Zend_Memory_Container_Interface
     /**
      * Memory container object
      *
-     * @var Zend_Memory_Container
+     * @var Zend_Memory_Container_Movable
      */
     private $_memContainer;
 
@@ -66,7 +66,6 @@ class Zend_Memory_AccessController implements Zend_Memory_Container_Interface
      */
     public function __destruct()
     {
-        // @phpstan-ignore method.notFound (the container is a Zend_Memory_Container_Movable)
         $this->_memContainer->destroy();
     }
 
@@ -114,7 +113,7 @@ class Zend_Memory_AccessController implements Zend_Memory_Container_Interface
     /**
      * Return true if object is locked
      *
-     * @return boolean
+     * @return bool|int
      */
     public function isLocked()
     {

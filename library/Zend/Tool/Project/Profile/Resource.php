@@ -98,7 +98,12 @@ class Zend_Tool_Project_Profile_Resource extends Zend_Tool_Project_Profile_Resou
     /**
      * getContext()
      *
+     * Returns the name of the context until initializeContext() resolves it
+     * to the context object. The analysis sees the resolved context; its
+     * methods depend on the context class.
+     *
      * @return string|Zend_Tool_Project_Context_Interface|null
+     * @phpstan-return object
      */
     public function getContext()
     {

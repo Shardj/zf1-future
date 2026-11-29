@@ -39,7 +39,7 @@ interface Zend_Http_Client_Adapter_Stream
      *
      * This function sets output stream where the result will be stored.
      *
-     * @param resource $stream Stream to write the output to
+     * @param resource|null $stream Stream to write the output to
      *
      */
     public function setOutputStream($stream);

@@ -188,6 +188,7 @@ class Zend_Controller_Router_Rewrite extends Zend_Controller_Router_Abstract
 
                 foreach ($childRouteNames as $childRouteName) {
                     $childRoute = $this->getRoute(trim($childRouteName));
+                    // @phpstan-ignore argument.type (chained routes extend Zend_Controller_Router_Route_Abstract)
                     $route->chain($childRoute);
                 }
 
@@ -254,6 +255,7 @@ class Zend_Controller_Router_Rewrite extends Zend_Controller_Router_Abstract
 
             if ($route instanceof Zend_Controller_Router_Route_Chain) {
                 $chainRoute = clone $route;
+                // @phpstan-ignore argument.type (chained routes extend Zend_Controller_Router_Route_Abstract)
                 $chainRoute->chain($childRoute);
             } else {
                 // @phpstan-ignore method.notFound (chain() is not part of the route interface; Zend_Controller_Router_Route_Abstract has it)

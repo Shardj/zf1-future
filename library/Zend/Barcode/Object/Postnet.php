@@ -129,7 +129,7 @@ class Zend_Barcode_Object_Postnet extends Zend_Barcode_Object_ObjectAbstract
     public function getChecksum($text)
     {
         $this->_checkText($text);
-        $sum = array_sum(str_split($text));
+        $sum = array_sum(array_map('intval', str_split($text)));
 
         return (10 - ($sum % 10)) % 10;
     }

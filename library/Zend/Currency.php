@@ -262,7 +262,7 @@ class Zend_Currency
 
         $patterns = explode('|', $pattern);
         $token    = $pattern;
-        $value    = trim(str_replace('¤', '', $value));
+        $value    = trim(str_replace('¤', '', (string) $value));
         krsort($patterns);
         foreach($patterns as $content) {
             if (strpos($content, '<') !== false) {

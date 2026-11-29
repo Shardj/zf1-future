@@ -269,7 +269,7 @@ class Zend_OpenId_Provider_Storage_File extends Zend_OpenId_Provider_Storage
             $ret = false;
             $data = stream_get_contents($f);
             if (!empty($data)) {
-                list($storedId, $storedPassword, $trusted) = unserialize($data, ['allowed_classes' => false]);
+                list($storedId) = unserialize($data, ['allowed_classes' => false]);
                 if ($id === $storedId) {
                     $ret = true;
                 }
@@ -310,7 +310,7 @@ class Zend_OpenId_Provider_Storage_File extends Zend_OpenId_Provider_Storage
             $ret = false;
             $data = stream_get_contents($f);
             if (!empty($data)) {
-                list($storedId, $storedPassword, $trusted) = unserialize($data, ['allowed_classes' => false]);
+                list($storedId, $storedPassword) = unserialize($data, ['allowed_classes' => false]);
                 if ($id === $storedId && $password === $storedPassword) {
                     $ret = true;
                 }
@@ -378,7 +378,7 @@ class Zend_OpenId_Provider_Storage_File extends Zend_OpenId_Provider_Storage
             $ret = false;
             $data = stream_get_contents($f);
             if (!empty($data)) {
-                list($storedId, $storedPassword, $trusted) = unserialize($data, ['allowed_classes' => false]);
+                list($storedId, , $trusted) = unserialize($data, ['allowed_classes' => false]);
                 if ($id === $storedId) {
                     $ret = $trusted;
                 }

@@ -394,7 +394,7 @@ class Zend_Cache_Core
             $result = $this->_backend->save($data, $id, $tags, $specificLifetime);
         }
         if ($this->_options['ignore_user_abort']) {
-            ignore_user_abort($abort);
+            ignore_user_abort((bool) $abort);
         }
 
         if (!$result) {
