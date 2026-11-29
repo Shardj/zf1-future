@@ -878,10 +878,10 @@ class Zend_Date extends Zend_Date_DateObject
 
             case 'A' :
                 $length  = iconv_strlen($token, 'UTF-8');
-                $result  = substr((string) $this->getMilliSecond(), 0, 3);
-                $result += $this->date('s', $this->getUnixTimestamp(), false) * 1000;
-                $result += $this->date('i', $this->getUnixTimestamp(), false) * 60000;
-                $result += $this->date('H', $this->getUnixTimestamp(), false) * 3600000;
+                $result  = (int) substr((string) $this->getMilliSecond(), 0, 3);
+                $result += (int) $this->date('s', $this->getUnixTimestamp(), false) * 1000;
+                $result += (int) $this->date('i', $this->getUnixTimestamp(), false) * 60000;
+                $result += (int) $this->date('H', $this->getUnixTimestamp(), false) * 3600000;
 
                 return $this->_toComment(str_pad((string) $result, $length, '0', STR_PAD_LEFT));
         }
@@ -3299,7 +3299,7 @@ class Zend_Date extends Zend_Date_DateObject
     {
         [$year, $month, $day] = explode('-', $this->date('Y-m-d', $this->_getTime()));
         // adjusts for leap days and DST changes that are timezone specific
-        $yesterday = $this->date('Ymd', $this->mktime(0, 0, 0, $month, $day -1, $year));
+        $yesterday = $this->date('Ymd', $this->mktime(0, 0, 0, $month, (int) $day - 1, $year));
         $day   = $this->date('Ymd', $this->getUnixTimestamp());
         return $day == $yesterday;
     }
@@ -3314,7 +3314,7 @@ class Zend_Date extends Zend_Date_DateObject
     {
         [$year, $month, $day] = explode('-', $this->date('Y-m-d', $this->_getTime()));
         // adjusts for leap days and DST changes that are timezone specific
-        $tomorrow = $this->date('Ymd', $this->mktime(0, 0, 0, $month, $day +1, $year));
+        $tomorrow = $this->date('Ymd', $this->mktime(0, 0, 0, $month, (int) $day + 1, $year));
         $day   = $this->date('Ymd', $this->getUnixTimestamp());
         return $day == $tomorrow;
     }

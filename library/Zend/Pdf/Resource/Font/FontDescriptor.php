@@ -189,6 +189,7 @@ class Zend_Pdf_Resource_Font_FontDescriptor
                      */
                     $fontFileObject->dictionary->Filter = new Zend_Pdf_Element_Name('FlateDecode');
                 }
+                // @phpstan-ignore class.notFound (parser for Type 1 OpenType fonts does not exist yet)
                 if ($fontParser instanceof Zend_Pdf_FileParser_Font_OpenType_Type1 /* not implemented now */) {
                     $fontDescriptor->FontFile  = $fontFileObject;
                 } else if ($fontParser instanceof Zend_Pdf_FileParser_Font_OpenType_TrueType) {

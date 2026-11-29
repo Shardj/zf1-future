@@ -47,6 +47,7 @@ class Zend_Stdlib_SplPriorityQueue extends SplPriorityQueue implements Serializa
      * @param  mixed $priority
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (returns nothing; the internal method returns true)
     #[ReturnTypeWillChange] // Inherited return type should be bool
     public function insert($datum, $priority)
     {

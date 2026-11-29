@@ -429,6 +429,7 @@ class Zend_Search_Lucene_Index_SegmentInfo implements Zend_Search_Lucene_Index_T
 
         if ($format == (int)0xFFFFFFFF) {
             if (extension_loaded('bitset')) {
+                // @phpstan-ignore function.notFound (pecl bitset, used only when the extension is loaded)
                 $deletions = bitset_empty();
             } else {
                 $deletions = [];
@@ -450,6 +451,7 @@ class Zend_Search_Lucene_Index_SegmentInfo implements Zend_Search_Lucene_Index_T
                 if (extension_loaded('bitset')) {
                     for ($bit = 0; $bit < 8; $bit++) {
                         if ($nonZeroByte & (1<<$bit)) {
+                            // @phpstan-ignore function.notFound (pecl bitset, used only when the extension is loaded)
                             bitset_incl($deletions, $byteNum*8 + $bit);
                         }
                     }
@@ -707,6 +709,7 @@ class Zend_Search_Lucene_Index_SegmentInfo implements Zend_Search_Lucene_Index_T
         }
 
         if (extension_loaded('bitset')) {
+            // @phpstan-ignore function.notFound (pecl bitset, used only when the extension is loaded)
             return count(bitset_to_array($this->_deleted));
         } else {
             return count($this->_deleted);
@@ -1500,8 +1503,10 @@ class Zend_Search_Lucene_Index_SegmentInfo implements Zend_Search_Lucene_Index_T
 
         if (extension_loaded('bitset')) {
             if ($this->_deleted === null) {
+                // @phpstan-ignore function.notFound (pecl bitset, used only when the extension is loaded)
                 $this->_deleted = bitset_empty($id);
             }
+            // @phpstan-ignore function.notFound (pecl bitset, used only when the extension is loaded)
             bitset_incl($this->_deleted, $id);
         } else {
             if ($this->_deleted === null) {
@@ -1525,6 +1530,7 @@ class Zend_Search_Lucene_Index_SegmentInfo implements Zend_Search_Lucene_Index_T
         }
 
         if (extension_loaded('bitset')) {
+            // @phpstan-ignore function.notFound (pecl bitset, used only when the extension is loaded)
             return bitset_in($this->_deleted, $id);
         } else {
             return isset($this->_deleted[$id]);
@@ -1604,6 +1610,7 @@ class Zend_Search_Lucene_Index_SegmentInfo implements Zend_Search_Lucene_Index_T
             $latestDelete = $this->_loadDelFile();
 
             if (extension_loaded('bitset')) {
+                // @phpstan-ignore function.notFound (pecl bitset, used only when the extension is loaded)
                 $this->_deleted = bitset_union($this->_deleted, $latestDelete);
             } else {
                 $this->_deleted += $latestDelete;
@@ -1612,6 +1619,7 @@ class Zend_Search_Lucene_Index_SegmentInfo implements Zend_Search_Lucene_Index_T
 
         if (extension_loaded('bitset')) {
             $delBytes = $this->_deleted;
+            // @phpstan-ignore function.notFound (pecl bitset, used only when the extension is loaded)
             $bitCount = count(bitset_to_array($delBytes));
         } else {
             $byteCount = (int) floor($this->_docCount/8) + 1;

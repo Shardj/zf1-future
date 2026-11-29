@@ -981,7 +981,7 @@ abstract class Zend_Date_DateObject
 
         // get solar coordinates
         $tmpRise       = $rise ? $quarterCircle : $threeQuarterCircle;
-        $radDay        = $this->date('z',$this->_unixTimestamp) + ($tmpRise - $radLongitude) / $fullCircle;
+        $radDay        = (int) $this->date('z',$this->_unixTimestamp) + ($tmpRise - $radLongitude) / $fullCircle;
 
         // solar anomoly and longitude
         $solAnomoly    = $radDay * 0.017202 - 0.0574039;

@@ -76,7 +76,7 @@ class Zend_Controller_Action_HelperBroker
     /**
      * Retrieve PluginLoader
      *
-     * @return Zend_Loader_PluginLoader
+     * @return Zend_Loader_PluginLoader_Interface
      */
     public static function getPluginLoader()
     {

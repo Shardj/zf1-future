@@ -52,7 +52,7 @@ interface Zend_Tool_Framework_Registry_Interface
     /**
      * setLoader()
      *
-     * @param Zend_Tool_Framework_Loader_Abstract $loader
+     * @param Zend_Tool_Framework_Loader_Interface $loader
      * @return Zend_Tool_Framework_Registry
      */
     public function setLoader(Zend_Tool_Framework_Loader_Interface $loader);

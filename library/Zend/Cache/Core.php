@@ -389,6 +389,7 @@ class Zend_Cache_Core
             $abort = ignore_user_abort(true);
         }
         if (($this->_extendedBackend) && ($this->_backendCapabilities['priority'])) {
+            // @phpstan-ignore arguments.count (priority is understood by the extended backends)
             $result = $this->_backend->save($data, $id, $tags, $specificLifetime, $priority);
         } else {
             $result = $this->_backend->save($data, $id, $tags, $specificLifetime);

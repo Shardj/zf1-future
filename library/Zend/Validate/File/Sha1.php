@@ -83,7 +83,7 @@ class Zend_Validate_File_Sha1 extends Zend_Validate_File_Hash
     /**
      * Returns all set sha1 hashes
      *
-     * @return string
+     * @return array
      */
     public function getSha1()
     {

@@ -883,6 +883,7 @@ abstract class Zend_View_Abstract implements Zend_View_Interface
         unset($name); // remove $name from local scope
 
         ob_start();
+        // @phpstan-ignore arguments.count (the script is read with func_get_arg() in _run())
         $this->_run($this->_file);
 
         return $this->_filter(ob_get_clean()); // filter output

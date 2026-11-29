@@ -162,6 +162,7 @@ class Zend_Filter_Compress_Tar extends Zend_Filter_Compress_CompressAbstract
      */
     public function compress($content)
     {
+        // @phpstan-ignore class.notFound (PEAR Archive_Tar, an optional dependency)
         $archive = new Archive_Tar($this->getArchive(), $this->getMode());
         if (!$this->_isExistingFile($content)) {
             $file = $this->getTarget();
@@ -193,6 +194,7 @@ class Zend_Filter_Compress_Tar extends Zend_Filter_Compress_CompressAbstract
             $content = $file;
         }
 
+        // @phpstan-ignore class.notFound (PEAR Archive_Tar, an optional dependency)
         $result  = $archive->create($content);
         if ($result === false) {
             require_once 'Zend/Filter/Exception.php';
@@ -218,12 +220,14 @@ class Zend_Filter_Compress_Tar extends Zend_Filter_Compress_CompressAbstract
             throw new Zend_Filter_Exception('Tar Archive not found');
         }
 
+        // @phpstan-ignore class.notFound (PEAR Archive_Tar, an optional dependency)
         $archive = new Archive_Tar($archive, $this->getMode());
         $target  = $this->getTarget();
         if (!is_dir($target)) {
             $target = dirname($target);
         }
 
+        // @phpstan-ignore class.notFound (PEAR Archive_Tar, an optional dependency)
         $result = $archive->extract($target);
         if ($result === false) {
             require_once 'Zend/Filter/Exception.php';

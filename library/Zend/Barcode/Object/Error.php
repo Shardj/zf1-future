@@ -82,6 +82,7 @@ class Zend_Barcode_Object_Error extends Zend_Barcode_Object_ObjectAbstract
      * For compatibility reason
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (stub: the error barcode draws only its message)
     protected function _prepareBarcode()
     {
     }
@@ -98,6 +99,7 @@ class Zend_Barcode_Object_Error extends Zend_Barcode_Object_ObjectAbstract
      * For compatibility reason
      * @return void
      */
+    // @phpstan-ignore method.childReturnType (stub: the error barcode draws only its message)
     protected function _calculateBarcodeWidth()
     {
     }

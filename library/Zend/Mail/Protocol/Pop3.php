@@ -373,8 +373,8 @@ class Zend_Mail_Protocol_Pop3
     /**
      * Make STAT call for message count and size sum
      *
-     * @param  int $messages  out parameter with count of messages
-     * @param  int $octets    out parameter with size in octects of messages
+     * @param  int|string $messages  out parameter with count of messages
+     * @param  int|string $octets    out parameter with size in octects of messages
      * @return void
      * @throws Zend_Mail_Protocol_Exception
      */

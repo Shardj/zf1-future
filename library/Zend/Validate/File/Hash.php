@@ -53,7 +53,7 @@ class Zend_Validate_File_Hash extends Zend_Validate_Abstract
     /**
      * Hashes of the file: hash => algorithm
      *
-     * @var array
+     * @var array|null
      */
     protected $_hash;
 

@@ -81,7 +81,7 @@ class Zend_Validate_File_Crc32 extends Zend_Validate_File_Hash
     /**
      * Returns all set crc32 hashes
      *
-     * @return string
+     * @return array
      */
     public function getCrc32()
     {

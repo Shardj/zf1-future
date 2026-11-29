@@ -124,6 +124,7 @@ class Zend_Rest_Route extends Zend_Controller_Router_Route_Module
      * @param Zend_Controller_Request_Http $request Request used to match against this routing ruleset
      * @return array|false An array of assigned values or a false on a mismatch
      */
+    // @phpstan-ignore method.childParameterType (the REST route matches the request object, not the path)
     public function match($request, $partial = false)
     {
         if (!$request instanceof Zend_Controller_Request_Http) {

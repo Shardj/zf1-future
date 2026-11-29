@@ -61,7 +61,7 @@ class Zend_Pdf_Resource_Font_CidFont_TrueType extends Zend_Pdf_Resource_Font_Cid
      */
     public function __construct(Zend_Pdf_FileParser_Font_OpenType_TrueType $fontParser, $embeddingOptions)
     {
-        parent::__construct($fontParser, $embeddingOptions);
+        parent::__construct($fontParser);
 
         $this->_fontType = Zend_Pdf_Font::TYPE_CIDFONT_TYPE_2;
 
