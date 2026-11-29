@@ -396,32 +396,31 @@ class Zend_Http_UserAgent_Mobile extends Zend_Http_UserAgent_AbstractDevice
     /**
      * Determine markup language expected
      *
-     * @access public
-     * @return string
+     * @param  string|null $preferredMarkup The preferred_markup feature of the device
+     * @return string "wml", "chtml", "xhtml", or an empty string for HTML and for an unknown markup
      */
     public function getMarkupLanguage($preferredMarkup = null)
     {
-        $return = '';
         switch ($preferredMarkup) {
             case 'wml_1_1':
             case 'wml_1_2':
             case 'wml_1_3':
-                $return = 'wml'; //text/vnd.wap.wml encoding="ISO-8859-15"
+                return 'wml'; //text/vnd.wap.wml encoding="ISO-8859-15"
             case 'html_wi_imode_compact_generic':
             case 'html_wi_imode_html_1':
             case 'html_wi_imode_html_2':
             case 'html_wi_imode_html_3':
             case 'html_wi_imode_html_4':
             case 'html_wi_imode_html_5':
-                $return = 'chtml'; //text/html
+                return 'chtml'; //text/html
             case 'html_wi_oma_xhtmlmp_1_0': //application/vnd.wap.xhtml+xml
             case 'html_wi_w3_xhtmlbasic': //application/xhtml+xml DTD XHTML Basic 1.0
-                $return = 'xhtml';
+                return 'xhtml';
             case 'html_web_3_2': //text/html DTD Html 3.2 Final
             case 'html_web_4_0': //text/html DTD Html 4.01 Transitional
-                $return = '';
+            default:
+                return '';
         }
-        return $return;
     }
 
     /**
