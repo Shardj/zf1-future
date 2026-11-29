@@ -120,7 +120,6 @@
                 <ulink url="http://framework.zend.com/manual/tr/zend.rest.server.html"><code>Zend_Rest_Server</code></ulink>,
                 <ulink url="http://framework.zend.com/manual/tr/zend.search.lucene.html"><code>Zend_Search_Lucene</code></ulink>,
                 <ulink url="http://framework.zend.com/manual/tr/zend.service.amazon.html"><code>Zend_Service_Amazon</code></ulink>,
-                <ulink url="http://framework.zend.com/manual/tr/zend.service.delicious.html"><code>Zend_Service_Delicious</code></ulink>,
                 <ulink url="http://framework.zend.com/manual/tr/zend.service.flickr.html"><code>Zend_Service_Flickr</code></ulink>,
                 <ulink url="http://framework.zend.com/manual/tr/zend.xmlrpc.html"><code>Zend_XmlRpc</code></ulink>
             </entry>

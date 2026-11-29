@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reviewed: no -->
+<sect1 id="zend.service.pinboard">
+    <title>Zend_Service_Pinboard</title>
+
+    <sect2 id="zend.service.pinboard.introduction">
+        <title>導入</title>
+
+        <para>
+            <classname>Zend_Service_Pinboard</classname> は、ブックマークサービス Pinboard の <ulink url="https://pinboard.in/api/"><acronym>API</acronym></ulink> (バージョン 1) のクライアントです。 Pinboard アカウントのブックマーク、タグ、ノートの取得、追加、削除ができます。 クライアントのメソッドは、サービスのデータを配列で返します。
+        </para>
+
+        <note>
+            <para>
+                <classname>Zend_Service_Pinboard</classname> は <classname>Zend_Service_Delicious</classname> を置き換えるものです。 del.icio.us のサービスは終了しました。 Pinboard の <acronym>API</acronym> は del.icio.us のものに倣っているため、サービスのメソッドは同じですが、クライアントは新しいものです。 <acronym>API</acronym> トークンで認証し、配列を返し、 post オブジェクトはありません。 <link linkend="zend.service.pinboard.migration">Zend_Service_Delicious からの移行</link> を参照ください。
+            </para>
+        </note>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.authentication">
+        <title>認証</title>
+
+        <para>
+            すべての呼び出しにアカウントの認証情報が必要です。 アカウントの <acronym>API</acronym> トークンは <code>user:TOKEN</code> という形式で、 Pinboard の設定のパスワードページで確認できます。 これをコンストラクタまたは <methodname>setAuthToken()</methodname> に渡します。
+        </para>
+
+        <example id="zend.service.pinboard.authentication.example-1">
+            <title>API トークンによる認証</title>
+
+            <programlisting language="php"><![CDATA[
+$pinboard = new Zend_Service_Pinboard('user:0123456789ABCDEF0123');
+
+echo $pinboard->getLastUpdate(); // e.g. 2011-03-24T19:02:07Z
+]]></programlisting>
+        </example>
+
+        <para>
+            <methodname>setAuth()</methodname> は、代わりにユーザ名とパスワードで認証します (<acronym>HTTP</acronym> 認証)。 他のユーザの代わりに動作するアプリケーションは、そのパスワードを保存してはいけません。 トークンを使用してください。
+        </para>
+
+        <note>
+            <para>
+                Pinboard は呼び出し回数を制限しています。 呼び出しは 3 秒に 1 回、 <code>posts/recent</code> は 1 分に 1 回、 <code>posts/all</code> は 5 分に 1 回です。 制限を超えると、サービスは <acronym>HTTP</acronym> ステータス 429 を返し、クライアントはコード 429 の <classname>Zend_Service_Pinboard_Exception</classname> をスローします。 次の呼び出しまで待機し、エラーが繰り返される間は待機時間を 2 倍にしてください。
+            </para>
+        </note>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.posts">
+        <title>ブックマーク</title>
+
+        <para>
+            ブックマークは <acronym>API</acronym> の属性をキーとする配列です。 <code>href</code> (<acronym>URL</acronym>)、 <code>description</code> (タイトル)、 <code>extended</code> (説明)、 <code>time</code>、 <code>hash</code>、そしてサービスが送信した場合は <code>meta</code>、 <code>others</code>、 <code>shared</code> および <code>toread</code> です。 タグはキー <code>tags</code> の配列になり、 <code>shared</code> と <code>toread</code> は boolean になります。
+        </para>
+
+        <example id="zend.service.pinboard.posts.example-1">
+            <title>ブックマークの取得</title>
+
+            <programlisting language="php"><![CDATA[
+$pinboard = new Zend_Service_Pinboard('user:0123456789ABCDEF0123');
+
+// the 10 most recent bookmarks with the tag "php"
+foreach ($pinboard->getRecentPosts('php', 10) as $post) {
+    echo $post['description'] . ': ' . $post['href'] . "\n";
+    echo implode(', ', $post['tags']) . "\n";
+}
+
+// the bookmarks of one day
+$posts = $pinboard->getPosts(array('dt' => '2010-12-11'));
+
+// the bookmark of a URL
+$posts = $pinboard->getPosts(array('url' => 'https://example.com/'));
+
+// all bookmarks, in pages of 100
+$posts = $pinboard->getAllPosts(array('start' => 0, 'results' => 100));
+
+// number of bookmarks per day: array('2010-12-11' => 5, ...)
+$dates = $pinboard->getDates();
+]]></programlisting>
+        </example>
+
+        <para>
+            <methodname>getPosts()</methodname> のオプションは <code>tag</code>、 <code>dt</code>、 <code>url</code> および <code>meta</code> です。 <methodname>getAllPosts()</methodname> のオプションは <code>tag</code>、 <code>start</code>、 <code>results</code>、 <code>fromdt</code>、 <code>todt</code> および <code>meta</code> です。 タグによる絞り込みは、配列、または空白で区切った最大 3 個のタグの文字列で指定します。 タグに空白やカンマを含めることはできません。 日付と時刻は <acronym>UTC</acronym> で、 <code>2010-12-11</code> または <code>2010-12-11T19:48:02Z</code> の形式です。
+        </para>
+
+        <example id="zend.service.pinboard.posts.example-2">
+            <title>ブックマークの追加と削除</title>
+
+            <programlisting language="php"><![CDATA[
+$pinboard->addPost('https://example.com/', 'Example Domain', array(
+    'extended' => 'A longer description of the page',
+    'tags'     => array('example', 'reference'),
+    'shared'   => false, // a private bookmark
+    'toread'   => true,
+    'replace'  => false, // fail when the URL is bookmarked already
+));
+
+$pinboard->deletePost('https://example.com/');
+]]></programlisting>
+        </example>
+
+        <para>
+            <methodname>addPost()</methodname> と <methodname>deletePost()</methodname> は何も返しません。 サービスが <code>done</code> を返さなかった場合は、サービスの応答 (たとえば <code>item already exists</code> や <code>item not found</code>) を持つ <classname>Zend_Service_Pinboard_Exception</classname> をスローします。 ブックマークを変更するには、同じ <acronym>URL</acronym> でもう一度追加します。 <code>replace</code> を <constant>FALSE</constant> にしない限り、サービスはそれを置き換えます。
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.tags">
+        <title>タグ</title>
+
+        <example id="zend.service.pinboard.tags.example-1">
+            <title>タグの操作</title>
+
+            <programlisting language="php"><![CDATA[
+// array('php' => 12, 'zf1' => 3, ...)
+$tags = $pinboard->getTags();
+
+$pinboard->renameTag('zend', 'zf1');
+$pinboard->deleteTag('obsolete');
+
+// array('popular' => array(...), 'recommended' => array(...))
+$suggested = $pinboard->suggestTags('https://example.com/');
+]]></programlisting>
+        </example>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.notes">
+        <title>ノートとアカウントのデータ</title>
+
+        <para>
+            <methodname>getNotes()</methodname> は、アカウントのノートの一覧を本文なしで返します。 <methodname>getNote()</methodname> は、ひとつのノートを本文つきで返します。 <methodname>getUserSecret()</methodname> は非公開の <acronym>RSS</acronym> フィード用のキーを返し、 <methodname>getApiToken()</methodname> はユーザ名を除いた <acronym>API</acronym> トークンを返します。
+        </para>
+
+        <programlisting language="php"><![CDATA[
+foreach ($pinboard->getNotes() as $note) {
+    $full = $pinboard->getNote($note['id']);
+    echo $full['title'] . "\n" . $full['text'] . "\n";
+}
+]]></programlisting>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.call">
+        <title>API のメソッドを直接呼び出す</title>
+
+        <para>
+            <methodname>call()</methodname> は、 <acronym>API</acronym> メソッドのパスとそのパラメータの配列を受け取り、 <acronym>XML</acronym> の応答のルート要素を <classname>SimpleXMLElement</classname> で返します。 パラメータ <code>auth_token</code> はクライアントが追加します。 パラメータ <code>format</code> は使用できません。
+        </para>
+
+        <programlisting language="php"><![CDATA[
+$xml = $pinboard->call('posts/recent', array('count' => 5));
+echo $xml['user'];
+]]></programlisting>
+
+        <para>
+            <methodname>setUri()</methodname> は、互換性のある <acronym>API</acronym> を持つ別のサービスにクライアントを向けます。 <acronym>HTTP</acronym> クライアントは <classname>Zend_Service_Abstract</classname> のものです。 <methodname>Zend_Service_Pinboard::setHttpClient()</methodname> で置き換えられます。
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.errors">
+        <title>エラー</title>
+
+        <para>
+            すべてのエラーは <classname>Zend_Service_Pinboard_Exception</classname> で通知されます。 サービスが <acronym>HTTP</acronym> エラーを返した場合、例外のコードは <acronym>HTTP</acronym> ステータスになります。 認証情報が受け付けられなかった場合は 401、リクエストが多すぎる場合は 429 です。
+        </para>
+    </sect2>
+
+    <sect2 id="zend.service.pinboard.migration">
+        <title>Zend_Service_Delicious からの移行</title>
+
+        <itemizedlist>
+            <listitem>
+                <para>
+                    認証: <code>new Zend_Service_Delicious($user, $password)</code> は <code>new Zend_Service_Pinboard('user:TOKEN')</code> になります。 または、ユーザ名とパスワードで <methodname>setAuth()</methodname> を使用します。
+                </para>
+            </listitem>
+            <listitem>
+                <para>
+                    メソッドは配列を返します。 <classname>Zend_Service_Delicious_Post</classname>、 <classname>Zend_Service_Delicious_PostList</classname> および <classname>Zend_Service_Delicious_SimplePost</classname> の後継はありません。 配列のキー (<code>$post['href']</code>、 <code>$post['description']</code>、 <code>$post['tags']</code>) を読み取り、一覧は <acronym>PHP</acronym> の関数で絞り込み、ブックマークの保存には <methodname>createNewPost()</methodname> と <methodname>save()</methodname> の代わりに <methodname>addPost()</methodname> を使用します。
+                </para>
+            </listitem>
+            <listitem>
+                <para>
+                    <methodname>getPosts()</methodname> と <methodname>getAllPosts()</methodname> はオプションの配列を受け取ります。 日付は文字列で、 <classname>Zend_Date</classname> オブジェクトではありません。 <methodname>getLastUpdate()</methodname> は時刻を文字列で返します。
+                </para>
+            </listitem>
+            <listitem>
+                <para>
+                    タグバンドル (<methodname>getBundles()</methodname>、 <methodname>addBundle()</methodname>、 <methodname>deleteBundle()</methodname>) と他のユーザの公開フィード (<methodname>getUserPosts()</methodname>、 <methodname>getUserTags()</methodname>、 <methodname>getUserNetwork()</methodname>、 <methodname>getUserFans()</methodname>、 <methodname>getUrlDetails()</methodname>) は、 Pinboard の <acronym>API</acronym> にはありません。
+                </para>
+            </listitem>
+            <listitem>
+                <para>
+                    新機能: <methodname>deleteTag()</methodname>、 <methodname>suggestTags()</methodname>、ノート、およびブックマークのオプション <code>toread</code> と <code>replace</code>。
+                </para>
+            </listitem>
+        </itemizedlist>
+    </sect2>
+</sect1>
