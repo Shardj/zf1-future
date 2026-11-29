@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reviewed: no -->
+<sect1 id="zend.mobile.push.fcm">
+    <title>Zend_Mobile_Push_Fcm</title>
+
+    <para>
+        <classname>Zend_Mobile_Push_Fcm</classname> sends push notifications
+        through the Firebase Cloud Messaging (<acronym>FCM</acronym>)
+        <acronym>HTTP</acronym> v1 <acronym>API</acronym> to Android devices,
+        Apple devices and web browsers. A message is always constructed with
+        <classname>Zend_Mobile_Push_Message_Fcm</classname>.
+    </para>
+
+    <sect2 id="zend.mobile.push.fcm.server">
+        <title>Pushing Messages</title>
+
+        <note>
+            <para>
+                Prior to pushing messages you need a Firebase project with
+                Cloud Messaging enabled, an app that registers with
+                <acronym>FCM</acronym>, and the key of a service account of
+                the project. The key is a <acronym>JSON</acronym> file that
+                you generate in the Firebase console under
+                <emphasis>Project settings &gt; Service accounts</emphasis>.
+                See <ulink
+                url="https://firebase.google.com/docs/cloud-messaging/auth-server">Send
+                a message using FCM HTTP v1 API</ulink>.
+            </para>
+        </note>
+
+        <para>
+            There are three components.
+            <classname>Zend_Mobile_Push_Fcm</classname> talks to the service,
+            <classname>Zend_Mobile_Push_Message_Fcm</classname> holds the
+            message that you would like to send, and
+            <classname>Zend_Mobile_Push_Response_Fcm</classname> holds the
+            answer of the service. Each message is one
+            <acronym>HTTP</acronym> request and has one target; to reach
+            several devices, send one message per device or use a topic.
+        </para>
+
+        <programlisting language="php"><![CDATA[
+$message = new Zend_Mobile_Push_Message_Fcm();
+$message->setToken('DEVICE_REGISTRATION_TOKEN');
+$message->setNotification('Order shipped', 'Your order is on its way.');
+$message->setData(array(
+    'orderId' => '1234',
+));
+
+$fcm = new Zend_Mobile_Push_Fcm();
+$fcm->setServiceAccount('/path/to/service-account.json');
+
+try {
+    $response = $fcm->send($message);
+} catch (Zend_Mobile_Push_Exception_InvalidToken $e) {
+    // the token is no longer registered: remove it from your database
+} catch (Zend_Mobile_Push_Exception $e) {
+    // all other exceptions require action or exponential backoff
+    die($e->getMessage());
+}
+
+echo $response->getMessageId();
+]]></programlisting>
+
+        <para>
+            <methodname>setServiceAccount()</methodname> accepts the path of
+            the key file, its <acronym>JSON</acronym> text, or the decoded
+            array. The project id is taken from the key; set another one with
+            <methodname>setProjectId()</methodname>.
+        </para>
+
+        <para>
+            The requests are authorized with an OAuth 2.0 access token. The
+            component requests the token with the key of the service account
+            (this needs the openssl extension), keeps it for its lifetime of
+            about an hour and requests a new one when it expires. The token
+            lives in the object: a script that sends one message per request
+            of your application asks for a token every time. To avoid that,
+            store the token yourself and hand it over:
+        </para>
+
+        <programlisting language="php"><![CDATA[
+$fcm = new Zend_Mobile_Push_Fcm();
+$fcm->setProjectId('my-project');
+$fcm->setAccessToken($tokenFromYourCache, $expirationTimestamp);
+]]></programlisting>
+
+        <para>
+            <methodname>setAccessToken()</methodname> is also the way to use
+            a token obtained by other means, for example from the metadata
+            server of Google Cloud.
+        </para>
+
+        <para>
+            With <methodname>setValidateOnly(true)</methodname> the service
+            checks the message and does not deliver it.
+        </para>
+
+        <table id="zend.mobile.push.fcm.server.exceptions">
+            <title>Exceptions and Remediation Techniques</title>
+            <tgroup cols="3" align="left" colsep="1" rowsep="1">
+                <thead>
+                    <row>
+                        <entry>Exception</entry>
+                        <entry>Meaning</entry>
+                        <entry>Handling</entry>
+                    </row>
+                </thead>
+                <tbody>
+                    <row>
+                        <entry><classname>Zend_Mobile_Push_Exception</classname></entry>
+                        <entry>
+                            The message is not valid, the project id or the
+                            credentials are missing, or the service answered
+                            with an error that has no more specific exception.
+                        </entry>
+                        <entry>Read the message of the exception.</entry>
+                    </row>
+                    <row>
+                        <entry><classname>Zend_Mobile_Push_Exception_InvalidAuthToken</classname></entry>
+                        <entry>
+                            The access token could not be obtained or was not
+                            accepted, the service account has no permission,
+                            or the <acronym>APNs</acronym> or web push
+                            credentials of the project are invalid
+                            (<constant>THIRD_PARTY_AUTH_ERROR</constant>).
+                        </entry>
+                        <entry>Check the service account and the project settings.</entry>
+                    </row>
+                    <row>
+                        <entry><classname>Zend_Mobile_Push_Exception_InvalidPayload</classname></entry>
+                        <entry>
+                            The request has an invalid field
+                            (<constant>INVALID_ARGUMENT</constant>), for
+                            example a malformed registration token or a
+                            reserved data key.
+                        </entry>
+                        <entry>Fix the message; do not retry it unchanged.</entry>
+                    </row>
+                    <row>
+                        <entry><classname>Zend_Mobile_Push_Exception_InvalidToken</classname></entry>
+                        <entry>
+                            The registration token is not registered any more
+                            (<constant>UNREGISTERED</constant>).
+                        </entry>
+                        <entry>Remove the token and stop sending to it.</entry>
+                    </row>
+                    <row>
+                        <entry><classname>Zend_Mobile_Push_Exception_InvalidRegistration</classname></entry>
+                        <entry>
+                            The token belongs to another sender
+                            (<constant>SENDER_ID_MISMATCH</constant>).
+                        </entry>
+                        <entry>Send with the project the app registered with.</entry>
+                    </row>
+                    <row>
+                        <entry><classname>Zend_Mobile_Push_Exception_QuotaExceeded</classname></entry>
+                        <entry>
+                            The sending limit for the target was exceeded
+                            (<constant>QUOTA_EXCEEDED</constant>).
+                        </entry>
+                        <entry>Retry with exponential backoff.</entry>
+                    </row>
+                    <row>
+                        <entry><classname>Zend_Mobile_Push_Exception_ServerUnavailable</classname></entry>
+                        <entry>
+                            The service is overloaded or failed
+                            (<constant>UNAVAILABLE</constant>,
+                            <constant>INTERNAL</constant>), or its answer
+                            could not be read.
+                        </entry>
+                        <entry>
+                            Retry with exponential backoff; honour the
+                            Retry-After header if there is one.
+                        </entry>
+                    </row>
+                </tbody>
+            </tgroup>
+        </table>
+
+        <para>
+            The exceptions carry the message of the service and the
+            <acronym>HTTP</acronym> status as their code.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.mobile.push.fcm.message">
+        <title>Messages</title>
+
+        <sect3 id="zend.mobile.push.fcm.message.target">
+            <title>Target</title>
+
+            <para>
+                A message has exactly one target; with none or more than one
+                the message is not valid and
+                <methodname>send()</methodname> throws an exception.
+            </para>
+
+            <programlisting language="php"><![CDATA[
+$message->setToken('DEVICE_REGISTRATION_TOKEN'); // one device
+$message->setFid('FIREBASE_INSTALLATION_ID');    // one app installation
+$message->setTopic('weather');                   // without "/topics/"
+$message->setCondition("'stocks' in topics || 'industry' in topics");
+]]></programlisting>
+        </sect3>
+
+        <sect3 id="zend.mobile.push.fcm.message.content">
+            <title>Notification and Data</title>
+
+            <para>
+                The notification is shown by the device; the data payload is
+                handed to your app. A message may have either or both.
+                The service accepts only strings as data values, so
+                <methodname>addData()</methodname> and
+                <methodname>setData()</methodname> take scalars and send them
+                as strings (booleans as "true" and "false").
+            </para>
+
+            <programlisting language="php"><![CDATA[
+$message->setNotification('Title', 'Body', 'https://example.com/image.png');
+$message->addData('count', 3); // sent as "3"
+]]></programlisting>
+        </sect3>
+
+        <sect3 id="zend.mobile.push.fcm.message.platform">
+            <title>Platform Options</title>
+
+            <para>
+                <methodname>setAndroid()</methodname>,
+                <methodname>setApns()</methodname>,
+                <methodname>setWebpush()</methodname> and
+                <methodname>setFcmOptions()</methodname> take an array that
+                is sent as the <property>android</property>,
+                <property>apns</property>, <property>webpush</property> and
+                <property>fcm_options</property> part of the message. The
+                fields are described in the <ulink
+                url="https://firebase.google.com/docs/reference/fcm/rest/v1/projects.messages">reference
+                of the Message resource</ulink>.
+            </para>
+
+            <programlisting language="php"><![CDATA[
+$message->setAndroid(array(
+    'priority'     => 'HIGH',
+    'collapse_key' => 'orders',
+));
+$message->setApns(array(
+    'headers' => array('apns-priority' => '10'),
+    'payload' => array('aps' => array('badge' => 1)),
+));
+]]></programlisting>
+        </sect3>
+
+        <sect3 id="zend.mobile.push.fcm.message.ttl">
+            <title>Time to Live</title>
+
+            <para>
+                <methodname>setTtl()</methodname> sets how many seconds the
+                service keeps a message for an Android device that is
+                offline. The default of the service, and the maximum, is 4
+                weeks. For Apple devices and web push set the
+                <property>apns-expiration</property> and
+                <property>TTL</property> headers in the platform options.
+            </para>
+
+            <programlisting language="php"><![CDATA[
+$message->setTtl(86400);
+]]></programlisting>
+        </sect3>
+    </sect2>
+
+    <sect2 id="zend.mobile.push.fcm.response">
+        <title>Response</title>
+
+        <para>
+            <methodname>send()</methodname> returns a
+            <classname>Zend_Mobile_Push_Response_Fcm</classname> when the
+            service accepted the message.
+            <methodname>getName()</methodname> returns the name the service
+            gave to the message
+            (<filename>projects/{project}/messages/{id}</filename>),
+            <methodname>getMessageId()</methodname> its last part,
+            <methodname>getMessage()</methodname> the message that was sent
+            and <methodname>getResponse()</methodname> the decoded answer.
+            Errors are reported with exceptions, not in the response.
+        </para>
+    </sect2>
+
+    <sect2 id="zend.mobile.push.fcm.migration">
+        <title>Migrating from Zend_Mobile_Push_Gcm</title>
+
+        <para>
+            <classname>Zend_Mobile_Push_Fcm</classname> replaces
+            <classname>Zend_Mobile_Push_Gcm</classname>, whose service
+            (Google Cloud Messaging) was shut down. It is a new client, not a
+            drop-in replacement:
+        </para>
+
+        <itemizedlist>
+            <listitem>
+                <para>
+                    The <acronym>API</acronym> key
+                    (<methodname>setApiKey()</methodname>) is replaced by the
+                    key of a service account
+                    (<methodname>setServiceAccount()</methodname>).
+                </para>
+            </listitem>
+            <listitem>
+                <para>
+                    A message has one target.
+                    <methodname>addToken()</methodname> is gone; send one
+                    message per registration token, or subscribe the devices
+                    to a topic. The registration tokens of
+                    <acronym>GCM</acronym> clients are not valid for
+                    <acronym>FCM</acronym>; the apps have to use the Firebase
+                    <acronym>SDK</acronym>.
+                </para>
+            </listitem>
+            <listitem>
+                <para>
+                    <methodname>setDelayWhileIdle()</methodname> has no
+                    equivalent. The collapse key and the priority are
+                    Android options (<methodname>setAndroid()</methodname>).
+                </para>
+            </listitem>
+            <listitem>
+                <para>
+                    The response describes one message. The per-token results
+                    (<methodname>getResults()</methodname>,
+                    <methodname>getSuccessCount()</methodname>, canonical
+                    ids) are gone; an unregistered token is reported with
+                    <classname>Zend_Mobile_Push_Exception_InvalidToken</classname>.
+                </para>
+            </listitem>
+        </itemizedlist>
+    </sect2>
+</sect1>
