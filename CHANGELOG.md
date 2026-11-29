@@ -34,6 +34,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Zend_Filter_Compress_Rar is no longer deprecated: the rar extension is available for PHP 8 again (4.2.0 and later), so the filter does not trigger the E_USER_DEPRECATED notice any more and its tests are back.
 * Zend_Cache_Backend_Sqlite works again and is no longer deprecated: it stores the cache in an SQLite 3 database through pdo_sqlite instead of the SQLite 2 extension of PHP 5 (see BREAKING-CHANGES.md). Cache ids and tags are quoted, so a tag with an apostrophe no longer breaks the query, binary content is stored as it is, and getMetadatas() returns false for an unknown id.
 * Zend_Http_UserAgent_Mobile::getMarkupLanguage() returns `wml`, `chtml` or `xhtml` for the preferred markup of the device; the cases of its switch had no `break`, so it always returned an empty string and the `markup` feature of a mobile device was empty.
+* Zend_Service_WindowsAzure_CommandLine_PackageScaffolder_PackageScaffolderAbstract::createDirectory() creates and resets directories with the mode 0775; the mode was given as the string '0775', which PHP reads as decimal 775 (octal 1407).
+* Zend_Tool_Framework_System_Provider_Manifest no longer passes null as the numeric prefix to http_build_query(), which is deprecated since PHP 8.1.
 
 ### Removed
 

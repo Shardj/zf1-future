@@ -423,7 +423,7 @@ class Zend_Search_Lucene_Index_SegmentInfo implements Zend_Search_Lucene_Index_T
      */
     private function _load21DelFile()
     {
-        $delFile = $this->_directory->getFileObject($this->_name . '_' . base_convert($this->_delGen, 10, 36) . '.del');
+        $delFile = $this->_directory->getFileObject($this->_name . '_' . base_convert((string) $this->_delGen, 10, 36) . '.del');
 
         $format = $delFile->readInt();
 
@@ -437,7 +437,7 @@ class Zend_Search_Lucene_Index_SegmentInfo implements Zend_Search_Lucene_Index_T
             $delFile->readInt();
             $delFile->readInt();
 
-            $delFileSize = $this->_directory->fileLength($this->_name . '_' . base_convert($this->_delGen, 10, 36) . '.del');
+            $delFileSize = $this->_directory->fileLength($this->_name . '_' . base_convert((string) $this->_delGen, 10, 36) . '.del');
             $byteNum = 0;
 
             do {
@@ -1614,7 +1614,7 @@ class Zend_Search_Lucene_Index_SegmentInfo implements Zend_Search_Lucene_Index_T
             $delBytes = $this->_deleted;
             $bitCount = count(bitset_to_array($delBytes));
         } else {
-            $byteCount = floor($this->_docCount/8)+1;
+            $byteCount = (int) floor($this->_docCount/8) + 1;
             $delBytes = str_repeat(chr(0), $byteCount);
             for ($count = 0; $count < $byteCount; $count++) {
                 $byte = 0;
@@ -1636,7 +1636,7 @@ class Zend_Search_Lucene_Index_SegmentInfo implements Zend_Search_Lucene_Index_T
             $this->_delGen++;
         }
 
-        $delFile = $this->_directory->createFile($this->_name . '_' . base_convert($this->_delGen, 10, 36) . '.del');
+        $delFile = $this->_directory->createFile($this->_name . '_' . base_convert((string) $this->_delGen, 10, 36) . '.del');
         $delFile->writeInt($this->_docCount);
         $delFile->writeInt($bitCount);
         $delFile->writeBytes($delBytes);

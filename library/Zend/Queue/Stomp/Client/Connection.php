@@ -76,7 +76,7 @@ class Zend_Queue_Stomp_Client_Connection
             throw new Zend_Queue_Exception("Unable to connect to $str; error = $errstr ( errno = $errno )");
         }
 
-        stream_set_blocking($this->_socket, 0); // non blocking
+        stream_set_blocking($this->_socket, false); // non blocking
 
         if (!isset($options['timeout_sec'])) {
             $options['timeout_sec'] = self::READ_TIMEOUT_DEFAULT_SEC;
