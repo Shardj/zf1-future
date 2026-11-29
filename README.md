@@ -5,10 +5,10 @@
 > Version 1.27.2 fixes an SQL injection in `Zend_Db_Select::order()` and `group()` that affects applications passing user input (e.g. a sort column from the URL) to these methods, also through the `$order` argument of `Zend_Db_Table` `fetchAll()` / `fetchRow()`. All earlier versions are affected.
 > The fix changes behaviour: a string that looks like an SQL function call, such as `order('RAND()')` or `group('YEAR(created)')`, now throws an exception; pass `new Zend_Db_Expr('RAND()')` instead. If the upgrade breaks an application, `Zend_Db_Select::setStringExpressionsAllowed(true)` in the bootstrap restores the previous behaviour until the calls are rewritten. Use it only when no user input reaches these methods. See [BREAKING-CHANGES.md](BREAKING-CHANGES.md).
 
-# Zend Framework 1 now for PHP 8.4!
+# Zend Framework 1 now for PHP 8.5!
 ### Classic ZF1 Reborn
 Zend may have abandoned the original Zend Framework, but the global Zend Framework Community has not! Since Zend sentenced ZF1 to EOL, the Zend Framework community around the globe has continued to work and build on what we consider to be one of the best PHP frameworks of all time.
-Framework is supported and tested on PHP 7.4 up to 8.4. PHP 8.5 is part of the regular test suite as well, but may still show deprecation notices; PHP 8.6 is tested as experimental.
+Framework is supported and tested on PHP 7.4 up to 8.5; PHP 8.6 is tested as experimental.
 
 # ZF1-Future Sponsors
 ### Products and Projects built with ZF1-Future:
@@ -21,9 +21,9 @@ Creators of the [Tiger Development Platform](https://webtigers.com) featuring ZF
 
 Creators of [Seiden PHP+ for IBM i](https://www.seidengroup.com/seiden-php-for-ibm-i/) featuring ZF1-Future
 
-# ZF1 is Now Version 1.27!
+# ZF1 is Now Version 1.28!
 ### Over 250 updates and bug fixes since 1.12!
-The ZF1 community has been hard at work updating Zend Framework with all of the latest features of 8.4.
+The ZF1 community has been hard at work updating Zend Framework with all of the latest features of 8.5.
 
 # Documentation
 New ZF1-Future Manual: [ZF1-Future Docs](https://zf1future.com/manual)
@@ -39,7 +39,7 @@ Installable through git clone or through
 Composer is the recommended way. If you install from git or from a release archive without Composer, add the `library` directory to your `include_path` and make sure the `ctype` and `mbstring` extensions are enabled. The Symfony polyfills from `composer.json` are not loaded in that case.
 
 # System Requirements
-ZF1 Future runs on any version of PHP between 7.4 and 8.4. PHP 8.5 is tested as well and works in practice, but is not officially supported yet (see the known issues below); PHP 8.6 is experimental (see the test matrix in `.github/workflows/phpunit.yml`).
+ZF1 Future runs on any version of PHP between 7.4 and 8.5. PHP 8.6 is experimental (see the test matrix in `.github/workflows/phpunit.yml`).
 
 # License
 The files in this archive are released under the Zend Framework license. You can find a copy of this license in [LICENSE.txt](LICENSE.txt).
