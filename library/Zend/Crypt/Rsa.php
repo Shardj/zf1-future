@@ -133,7 +133,7 @@ class Zend_Crypt_Rsa
         } else {
             $opensslKeyResource = $this->_privateKey->getOpensslKeyResource();
         }
-        $result = openssl_sign(
+        openssl_sign(
             $data, $signature,
             $opensslKeyResource,
             $this->getHashAlgorithm()

@@ -115,6 +115,7 @@ abstract class Zend_Feed_Abstract extends Zend_Feed_Element implements Iterator,
     public function __wakeup()
     {
         $doc = new DOMDocument;
+        // @phpstan-ignore argument.type (__sleep() stores the XML string in the property)
         $doc = @Zend_Xml_Security::scan($this->_element, $doc);
 
         if (!$doc) {

@@ -78,7 +78,7 @@ class Zend_Json
         }
         $encodedValue = (string) $encodedValue;
         if (function_exists('json_decode') && self::$useBuiltinEncoderDecoder !== true) {
-            $decode = json_decode($encodedValue, $objectDecodeType);
+            $decode = json_decode($encodedValue, (bool) $objectDecodeType);
 
             // php < 5.3
             if (!function_exists('json_last_error')) {
@@ -191,7 +191,7 @@ class Zend_Json
      *
      * @param array|object|Zend_Json_Expr $value a string - object property to be encoded
      * @param array $javascriptExpressions
-     * @param null $currentKey
+     * @param int|string|null $currentKey
      *
      * @return array|object|string|Zend_Json_Expr
      * @internal param mixed $valueToCheck

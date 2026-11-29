@@ -49,7 +49,7 @@ class Zend_Dojo_View_Helper_VerticalSlider extends Zend_Dojo_View_Helper_Slider
     /**
      * dijit.form.VerticalSlider
      *
-     * @param  int $id
+     * @param  string $id
      * @param  mixed $value
      * @param  array $params  Parameters to use for dijit creation
      * @param  array $attribs HTML attributes

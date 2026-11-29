@@ -283,7 +283,6 @@ class Zend_Cache_Backend_Apc extends Zend_Cache_Backend implements Zend_Cache_Ba
     {
         $tmp = apcu_fetch($id);
         if (is_array($tmp)) {
-            $data = $tmp[0];
             $mtime = $tmp[1];
             if (!isset($tmp[2])) {
                 // because this record is only with 1.7 release

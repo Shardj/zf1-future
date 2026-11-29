@@ -272,7 +272,7 @@ class Zend_Cache_Frontend_Page extends Zend_Cache_Core
             $headers = $array['headers'];
             if (!headers_sent()) {
                 $replaced = [];
-                foreach ($headers as $key=>$headerCouple) {
+                foreach ($headers as $headerCouple) {
                     $name = $headerCouple[0];
                     $value = $headerCouple[1];
                     $lowerName = strtolower($name);
@@ -316,7 +316,7 @@ class Zend_Cache_Frontend_Page extends Zend_Cache_Core
         }
         $storedHeaders = [];
         $headersList = headers_list();
-        foreach($this->_specificOptions['memorize_headers'] as $key=>$headerName) {
+        foreach($this->_specificOptions['memorize_headers'] as $headerName) {
             foreach ($headersList as $headerSent) {
                 $tmp = explode(':', $headerSent);
                 $headerSentName = trim(array_shift($tmp));

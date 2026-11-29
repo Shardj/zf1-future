@@ -38,6 +38,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Zend_Tool_Framework_System_Provider_Manifest no longer passes null as the numeric prefix to http_build_query(), which is deprecated since PHP 8.1.
 * Zend_Feed_Entry_Atom::delete() sets the X-HTTP-Method-Override header with Zend_Http_Client::setHeaders() (it called setHeader(), which does not exist, and failed with a fatal error when the method override was on), and save() puts the body of the response into the message of the "No root <feed> element found" exception (it read a property the client does not have).
 * Zend_View_Helper_Navigation_Sitemap::setServerUrl() throws the Zend_Uri_Exception for an invalid URL; it called setView() on it first, which the exception does not have, and failed with a fatal error.
+* Zend_CodeGenerator_Php_Docblock_Tag_License::fromReflection() reads the URL and the name of the license from the text of the tag; it called getUrl(), which the reflection tag does not have, and failed with a fatal error.
+* Zend_Pdf_Outline_Created::setTarget() accepts the name of a destination again: a string is turned into a named destination with Zend_Pdf_Destination_Named::create() (the constructor was given the string and failed with a TypeError).
+* Zend_Ldap_Collection_Iterator_Default throws the Zend_Ldap_Exception when sorting the result set fails; it passed itself to the exception in place of the connection and failed with a TypeError.
 
 ### Removed
 

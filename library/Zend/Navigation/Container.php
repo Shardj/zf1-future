@@ -142,7 +142,7 @@ abstract class Zend_Navigation_Container implements RecursiveIterator, Countable
     /**
      * Adds several pages at once
      *
-     * @param  Zend_Navigation_Page[]|Zend_Config|Zend_Navigation_Container  $pages  pages to add
+     * @param  array<Zend_Navigation_Page|array|Zend_Config>|Zend_Config|Zend_Navigation_Container  $pages  pages to add
      * @return $this
      *                                                      returns self
      * @throws Zend_Navigation_Exception                    if $pages is not

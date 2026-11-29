@@ -489,7 +489,7 @@ abstract class Zend_Barcode_Object_ObjectAbstract
     /**
      * Set the color of the background
      *
-     * @param integer $value
+     * @param int|string $value
      * @return $this
      * @throws Zend_Barcode_Object_Exception
      */

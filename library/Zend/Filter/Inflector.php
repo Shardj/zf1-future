@@ -141,7 +141,7 @@ class Zend_Filter_Inflector implements Zend_Filter_Interface
     /**
      * Set options
      *
-     * @param  array $options
+     * @param  array|Zend_Config $options
      * @return Zend_Filter_Inflector
      */
     public function setOptions($options) {

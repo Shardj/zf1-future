@@ -109,6 +109,7 @@ class Zend_Translate_Adapter_Xliff extends Zend_Translate_Adapter {
         return $this->_data;
     }
 
+    // @phpstan-ignore method.unusedParameter (signature of the XML parser callback)
     private function _startElement($file, $name, $attrib)
     {
         if ($this->_stag === true) {
@@ -164,6 +165,7 @@ class Zend_Translate_Adapter_Xliff extends Zend_Translate_Adapter {
         }
     }
 
+    // @phpstan-ignore method.unusedParameter (signature of the XML parser callback)
     private function _endElement($file, $name)
     {
         if (($this->_stag === true) && ($name !== 'source')) {
@@ -212,6 +214,7 @@ class Zend_Translate_Adapter_Xliff extends Zend_Translate_Adapter {
         }
     }
 
+    // @phpstan-ignore method.unusedParameter (signature of the XML parser callback)
     private function _contentElement($file, $data)
     {
         if (($this->_transunit !== null) && ($this->_source !== null) && ($this->_stag === true)) {

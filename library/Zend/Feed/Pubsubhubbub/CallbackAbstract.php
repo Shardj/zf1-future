@@ -281,7 +281,7 @@ abstract class Zend_Feed_Pubsubhubbub_CallbackAbstract
      * Retrieve a Header value from either $_SERVER or Apache
      *
      * @param  string $header
-     * @return bool
+     * @return string|false
      */
     protected function _getHeader($header)
     {

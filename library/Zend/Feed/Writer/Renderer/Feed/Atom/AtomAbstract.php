@@ -40,7 +40,7 @@ class Zend_Feed_Writer_Renderer_Feed_Atom_AtomAbstract
     /**
      * Constructor
      *
-     * @param  Zend_Feed_Writer_Feed $container
+     * @param  Zend_Feed_Writer_Feed|Zend_Feed_Writer_Source $container
      * @return void
      */
     public function __construct ($container)

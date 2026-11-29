@@ -452,7 +452,7 @@ class Zend_Soap_Wsdl
     public function addTypes($types)
     {
         if ($types instanceof DOMDocument) {
-            $dom = $this->_dom->importNode($types->documentElement);
+            $this->_dom->importNode($types->documentElement);
             $this->_wsdl->appendChild($types->documentElement);
         } elseif ($types instanceof DOMNode || $types instanceof DOMElement || $types instanceof DOMDocumentFragment) {
             $dom = $this->_dom->importNode($types);

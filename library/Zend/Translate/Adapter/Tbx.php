@@ -97,6 +97,7 @@ class Zend_Translate_Adapter_Tbx extends Zend_Translate_Adapter {
         return $this->_data;
     }
 
+    // @phpstan-ignore method.unusedParameter (signature of the XML parser callback)
     private function _startElement($file, $name, $attrib)
     {
         if ($this->_term !== null) {
@@ -128,6 +129,7 @@ class Zend_Translate_Adapter_Tbx extends Zend_Translate_Adapter {
         }
     }
 
+    // @phpstan-ignore method.unusedParameter (signature of the XML parser callback)
     private function _endElement($file, $name)
     {
         if (($this->_term !== null) && ($name != "term")) {
@@ -152,6 +154,7 @@ class Zend_Translate_Adapter_Tbx extends Zend_Translate_Adapter {
         }
     }
 
+    // @phpstan-ignore method.unusedParameter (signature of the XML parser callback)
     private function _contentElement($file, $data)
     {
         if ($this->_term !== null) {

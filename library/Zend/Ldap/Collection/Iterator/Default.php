@@ -409,7 +409,7 @@ class Zend_Ldap_Collection_Iterator_Default implements Iterator, Countable
         });
 
         if (! $sorted) {
-            throw new Zend_Ldap_Exception($this, 'sorting result-set');
+            throw new Zend_Ldap_Exception($this->_ldap, 'sorting result-set');
         }
     }
 }

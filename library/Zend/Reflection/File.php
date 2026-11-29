@@ -339,7 +339,6 @@ class Zend_Reflection_File implements Reflector
             if (is_array($token)) {
                 $type    = $token[0];
                 $value   = $token[1];
-                $lineNum = $token[2];
             } else {
                 // It's a symbol
                 // Maintain the count of open braces

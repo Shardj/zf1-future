@@ -527,7 +527,7 @@ class Zend_EventManager_EventManager implements Zend_EventManager_EventCollectio
      * Used to inject shared listeners and wildcard listeners.
      *
      * @param  Zend_Stdlib_PriorityQueue $masterListeners
-     * @param  Zend_Stdlib_PriorityQueue $listeners
+     * @param  Zend_Stdlib_PriorityQueue|array $listeners
      * @return void
      */
     protected function insertListeners($masterListeners, $listeners)

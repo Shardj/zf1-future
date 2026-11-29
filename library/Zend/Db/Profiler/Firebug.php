@@ -156,7 +156,7 @@ class Zend_Db_Profiler_Firebug extends Zend_Db_Profiler
                                                     '%totalCount%',
                                                     '%totalDuration%'],
                                               [$this->_label,
-                                                    $this->getTotalNumQueries(),
+                                                    (string) $this->getTotalNumQueries(),
                                                     (string)round($this->_totalElapsedTime,5)],
                                               $this->_label_template));
     }

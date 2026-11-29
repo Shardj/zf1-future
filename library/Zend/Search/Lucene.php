@@ -325,7 +325,7 @@ class Zend_Search_Lucene implements Zend_Search_Lucene_Interface
             return 'segments';
         }
 
-        return 'segments_' . base_convert($generation, 10, 36);
+        return 'segments_' . base_convert((string) $generation, 10, 36);
     }
 
     /**

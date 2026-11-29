@@ -856,7 +856,7 @@ class Zend_Acl
                 // look for rule on 'allRoles' psuedo-parent
                 if (null !== ($rules = $this->_getRules($resource, null))) {
                     foreach ($rules['byPrivilegeId'] as $privilege => $rule) {
-                        if (self::TYPE_DENY === ($ruleTypeOnePrivilege = $this->_getRuleType($resource, null, $privilege))) {
+                        if (self::TYPE_DENY === $this->_getRuleType($resource, null, $privilege)) {
                             return false;
                         }
                     }
@@ -968,7 +968,7 @@ class Zend_Acl
 
         if (null !== ($rules = $this->_getRules($resource, $role))) {
             foreach ($rules['byPrivilegeId'] as $privilege => $rule) {
-                if (self::TYPE_DENY === ($ruleTypeOnePrivilege = $this->_getRuleType($resource, $role, $privilege))) {
+                if (self::TYPE_DENY === $this->_getRuleType($resource, $role, $privilege)) {
                     return false;
                 }
             }

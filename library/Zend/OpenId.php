@@ -172,7 +172,6 @@ class Zend_OpenId
                 $host = $reg[3];
                 $port = $reg[4];
                 $path = $reg[5];
-                $query = $reg[6];
                 if ($url[0] == '/') {
                     return $scheme
                         . '://'

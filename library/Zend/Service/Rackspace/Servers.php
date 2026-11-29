@@ -1254,7 +1254,7 @@ class Zend_Service_Rackspace_Servers extends Zend_Service_Rackspace_Abstract
             require_once 'Zend/Service/Rackspace/Exception.php';
             throw new Zend_Service_Rackspace_Exception(self::ERROR_PARAM_NO_ID);
         }
-        $result= $this->httpCall($this->getManagementUrl().'/shared_ip_groups/'.rawurlencode($id),'DELETE');
+        $result= $this->httpCall($this->getManagementUrl().'/shared_ip_groups/'.rawurlencode((string) $id),'DELETE');
         $status= $result->getStatus();
         switch ($status) {
             case '204' : // break intentionally omitted

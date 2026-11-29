@@ -400,7 +400,7 @@ class Zend_Db_Statement_Pdo extends Zend_Db_Statement implements IteratorAggrega
     /**
      * Retrieve a statement attribute.
      *
-     * @param string $key Attribute name.
+     * @param int|string $key Attribute name.
      * @return mixed      Attribute value.
      * @throws Zend_Db_Statement_Exception
      */
@@ -470,7 +470,7 @@ class Zend_Db_Statement_Pdo extends Zend_Db_Statement implements IteratorAggrega
     /**
      * Set a statement attribute.
      *
-     * @param string $key Attribute name.
+     * @param int|string $key Attribute name.
      * @param mixed  $val Attribute value.
      * @return bool
      * @throws Zend_Db_Statement_Exception

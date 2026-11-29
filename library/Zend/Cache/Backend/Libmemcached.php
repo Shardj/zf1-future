@@ -411,7 +411,6 @@ class Zend_Cache_Backend_Libmemcached extends Zend_Cache_Backend implements Zend
     {
         $tmp = $this->_memcache->get($id);
         if (isset($tmp[0], $tmp[1], $tmp[2])) {
-            $data     = $tmp[0];
             $mtime    = $tmp[1];
             $lifetime = $tmp[2];
             return [

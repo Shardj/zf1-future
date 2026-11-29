@@ -407,7 +407,6 @@ class Zend_Json_Server_Smd_Service
      */
     public function toArray()
     {
-        $name       = $this->getName();
         $envelope   = $this->getEnvelope();
         $target     = $this->getTarget();
         $transport  = $this->getTransport();
@@ -418,7 +417,7 @@ class Zend_Json_Server_Smd_Service
             return compact('envelope', 'transport', 'parameters', 'returns');
         }
 
-        return $paramInfo = compact('envelope', 'target', 'transport', 'parameters', 'returns');
+        return compact('envelope', 'target', 'transport', 'parameters', 'returns');
     }
 
     /**

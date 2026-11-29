@@ -394,7 +394,7 @@ abstract class Zend_Db_Statement implements Zend_Db_Statement_Interface
     /**
      * Retrieve a statement attribute.
      *
-     * @param string $key Attribute name.
+     * @param int|string $key Attribute name.
      * @return mixed      Attribute value.
      */
     public function getAttribute($key)
@@ -407,7 +407,7 @@ abstract class Zend_Db_Statement implements Zend_Db_Statement_Interface
     /**
      * Set a statement attribute.
      *
-     * @param string $key Attribute name.
+     * @param int|string $key Attribute name.
      * @param mixed  $val Attribute value.
      * @return bool
      */

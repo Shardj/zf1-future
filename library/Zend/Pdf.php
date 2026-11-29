@@ -432,7 +432,7 @@ class Zend_Pdf
             $currentTrailer = $currentTrailer->getPrev();
         }
 
-        return $revisions++;
+        return $revisions;
     }
 
     /**

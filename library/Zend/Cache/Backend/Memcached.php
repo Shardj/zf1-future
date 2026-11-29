@@ -427,7 +427,6 @@ class Zend_Cache_Backend_Memcached extends Zend_Cache_Backend implements Zend_Ca
     {
         $tmp = $this->_memcache->get($id);
         if (is_array($tmp)) {
-            $data = $tmp[0];
             $mtime = $tmp[1];
             if (!isset($tmp[2])) {
                 // because this record is only with 1.7 release

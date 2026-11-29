@@ -141,7 +141,7 @@ class Zend_Search_Lucene_Document_Xlsx extends Zend_Search_Lucene_Document_OpenX
         ksort($worksheets);
 
         // Extract contents from worksheets
-        foreach ($worksheets as $sheetKey => $worksheet) {
+        foreach ($worksheets as $worksheet) {
             foreach ($worksheet->sheetData->row as $row) {
                 foreach ($row->c as $c) {
                     // Determine data type

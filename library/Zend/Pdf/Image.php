@@ -150,13 +150,8 @@ abstract class Zend_Pdf_Image
      */
     protected static function _extractPngImage($dataSource)
     {
-        require_once 'Zend/Pdf/FileParser/Image/Png.php';
-        $imageParser = new Zend_Pdf_FileParser_Image_Png($dataSource);
-        require_once 'Zend/Pdf/Resource/Image/Png.php';
-        $image = new Zend_Pdf_Resource_Image_Png($imageParser);
-        unset($imageParser);
-
-        return $image;
+        require_once 'Zend/Pdf/Exception.php';
+        throw new Zend_Pdf_Exception('Png image fileparser is not implemented. Old styly implementation has to be used.');
     }
 
     /**

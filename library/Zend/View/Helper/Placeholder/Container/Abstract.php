@@ -350,7 +350,7 @@ abstract class Zend_View_Helper_Placeholder_Container_Abstract extends ArrayObje
             return 0;
         }
 
-        return $nextIndex = max($keys) + 1;
+        return max($keys) + 1;
     }
 
     /**
