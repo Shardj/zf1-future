@@ -48,3 +48,7 @@ to any public exposure; this helps protect Zend Framework users and provides
 them with a chance to upgrade and/or update in order to protect their applications.
 
 Please do not open a public issue or pull request for a security vulnerability.
+
+To send the report encrypted, use the OpenPGP key with the fingerprint
+`C061 D218 0454 35C5 E639  5292 517C E735 320D C456`
+([public key](https://keys.openpgp.org/vks/v1/by-fingerprint/C061D218045435C5E6395292517CE735320DC456)). See also [SECURITY.md](SECURITY.md).
