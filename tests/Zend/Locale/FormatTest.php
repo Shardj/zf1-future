@@ -1192,4 +1192,41 @@ class Zend_Locale_FormatTest extends TestCase
         $this->assertEquals('ah:mm:ss', Zend_Locale_Format::getTimeFormat('zh_TW'));
         $this->assertEquals('y年M月d日 ah:mm:ss', Zend_Locale_Format::getDateTimeFormat('zh_TW'));
     }
+
+    /**
+     * A null date (e.g. an empty form field) is parsed like an empty string,
+     * without "Passing null to parameter" deprecations (PHP 8.1+).
+     */
+    public function testNullDateIsParsedLikeEmptyString()
+    {
+        $options = ['locale' => 'de'];
+
+        $result = null;
+        resources_ErrorCapture::assertTriggersNothing(function () use ($options, &$result) {
+            $result = Zend_Locale_Format::checkDateFormat(null, $options);
+        });
+        $this->assertFalse($result);
+
+        $message = null;
+        resources_ErrorCapture::assertTriggersNothing(function () use ($options, &$message) {
+            try {
+                Zend_Locale_Format::getDate(null, $options);
+            } catch (Zend_Locale_Exception $e) {
+                $message = $e->getMessage();
+            }
+        });
+        $this->assertEquals("No date part in '' found.", $message);
+    }
+
+    /**
+     * convertNumerals() returns an empty string for null without a deprecation (PHP 8.1+).
+     */
+    public function testConvertNumeralsOfNull()
+    {
+        $result = null;
+        resources_ErrorCapture::assertTriggersNothing(function () use (&$result) {
+            $result = Zend_Locale_Format::convertNumerals(null, 'Arab');
+        });
+        $this->assertSame('', $result);
+    }
 }

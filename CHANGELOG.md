@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+* PHP 8.1+ "Passing null to parameter" deprecations for a null value (e.g. an empty form field): Zend_Filter_LocalizedToNormalized::filter(), Zend_Locale_Format::getDate(), getTime(), getDateTime() and checkDateFormat() (a null date is parsed like an empty string), Zend_Locale_Format::convertNumerals() and a null parameter of Zend_Controller_Action_Helper_Url::simple(). The results do not change.
+
 ## [1.28.0] - 2026-11-29
 
 ### Added
