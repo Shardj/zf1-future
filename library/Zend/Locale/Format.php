@@ -225,7 +225,7 @@ class Zend_Locale_Format
             $atarget[$x] = iconv_substr($target, $x, 1, 'UTF-8');
         }
 
-        return preg_replace($asource, $atarget, $input);
+        return preg_replace($asource, $atarget, (string) $input);
     }
 
     /**
@@ -847,6 +847,8 @@ class Zend_Locale_Format
                        'X', 'r', 'U', 'G', 'w', 'e', 'a', 'A', 'Z', 'z', 'v'];
 
         $format = $options['date_format'];
+        // null (e.g. an empty form field) is parsed like an empty string
+        $date   = (string) $date;
         $number = $date; // working copy
         $result['date_format'] = $format; // save the format used to normalize $number (convenience)
         $result['locale'] = $options['locale']; // save the locale used to normalize $number (convenience)

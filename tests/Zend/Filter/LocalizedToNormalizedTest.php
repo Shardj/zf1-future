@@ -28,6 +28,9 @@ use Yoast\PHPUnitPolyfills\TestCases\TestCase;
  */
 require_once 'Zend/Filter/LocalizedToNormalized.php';
 
+/** resources_ErrorCapture */
+require_once 'resources/ErrorCapture.php';
+
 /**
  * @category   Zend
  * @package    Zend_Filter
@@ -199,5 +202,22 @@ class Zend_Filter_LocalizedToNormalizedTest extends TestCase
             'day' => '1',
             'month' => '2',
             'year' => '4'], $filter->filter('1,2.4'));
+    }
+
+    /**
+     * null (e.g. an empty form field) passes the filter unchanged, without
+     * "Passing null to parameter" deprecations (PHP 8.1+).
+     *
+     * @return void
+     */
+    public function testNullIsNotFiltered()
+    {
+        $filter = new Zend_Filter_LocalizedToNormalized(['locale' => 'de']);
+
+        $result = false;
+        resources_ErrorCapture::assertTriggersNothing(function () use ($filter, &$result) {
+            $result = $filter->filter(null);
+        });
+        $this->assertNull($result);
     }
 }

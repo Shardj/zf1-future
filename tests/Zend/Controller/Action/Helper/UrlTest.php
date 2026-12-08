@@ -35,6 +35,9 @@ require_once 'Zend/Controller/Action/Helper/Url.php';
 require_once 'Zend/Controller/Front.php';
 require_once 'Zend/Controller/Request/Http.php';
 
+/** resources_ErrorCapture */
+require_once 'resources/ErrorCapture.php';
+
 /**
  * Test class for Zend_Controller_Action_Helper_Url.
  *
@@ -191,6 +194,19 @@ class Zend_Controller_Action_Helper_UrlTest extends TestCase
 
         $url = $this->helper->simple('action', null, null, ['foo' => 'bar']);
         $this->assertEquals('/baseurl/module/controller/action/foo/bar', $url);
+    }
+
+    /**
+     * A null parameter becomes an empty path segment, without a
+     * "Passing null to parameter" deprecation (PHP 8.1+).
+     */
+    public function testSimpleWithNullParam()
+    {
+        $url = null;
+        resources_ErrorCapture::assertTriggersNothing(function () use (&$url) {
+            $url = $this->helper->simple('baz', 'bar', 'foo', ['bat' => null, 'ho' => 'hum']);
+        });
+        $this->assertEquals('/foo/bar/baz/bat//ho/hum', $url);
     }
 }
 
